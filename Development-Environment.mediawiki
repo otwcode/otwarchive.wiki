@@ -298,15 +298,9 @@ This will load your Rails console in the development environment. You then need 
 
 = Share Your Work with Others =
 
-== Show Your Copy of the Archive to Others ==
-
 * Make sure your Vagrant Archive is started and responding on port 8081 as explained above.
-* Create an account at [http://vagrantcloud.com vagrantcloud.com].
+* [https://atlas.hashicorp.com/account/new Create an account at Atlas by HashiCorp].
 * On the command line, go to your Archive Vagrant folder, type in '''vagrant login''' and enter the details you set up at step 2.
-* Type '''vagrant share --http 8081''' to enable sharing. It will allocate a URL based on some random name and number to your box. You should be able to access your copy of the Archive over the Internet.
-
-Notes: The share is actually running in the command line/Terminal window where you started it in step 4 -- the share will expire if you terminate the command or close the window. Otherwise, it expires after one hour. You can view any running shares on your account page at vagrantcloud.com and terminate them there.
-
-== Share Your Vagrant via SSH ==
-
-Please see the [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing instructions at VagrantUp]. Sharing your box via ssh will allow you to collaborate directly with other coders, or enable Systems to troubleshoot problems on your box.
+* Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]
+** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others
+** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable Systems to troubleshoot problems on your box
