@@ -157,10 +157,6 @@ You will see:
    Your bundle is complete!
    Use `bundle show [gemname]` to see where a bundled gem is installed.
 
-=== Update your database ===
-
-  bundle exec rake db:migrate
-
 === Start Your Unicorns ===
 
 After connecting with '''vagrant ssh''':
@@ -180,6 +176,10 @@ copying config database.yml local.yml redis.yml
  
 vagrant@ubuntu:/vagrant/otwarchive$
 </pre>
+
+=== Update your database ===
+
+  bundle exec rake db:migrate
 
 === Cache the Skins ===
 
