@@ -45,7 +45,7 @@ Run <code>rake cucumber</code> frequently: the sooner you discover you broke som
 Every method should have at least one short comment directly above the function definition. This comment should be edited if the function is changed to reflect that change. For example,
 <pre>
 # This cool comment will automatically turn into 
-# HTML documentation (when rake app:doc is run).
+# HTML documentation (when rake doc:app is run).
 def awesome_method
   "Look how awesome I am"
 end
