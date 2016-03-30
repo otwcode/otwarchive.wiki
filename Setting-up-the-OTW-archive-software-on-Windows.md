@@ -8,10 +8,10 @@ This document assumes that you are comfortable with the Windows command line and
 
 ## Top level process
 To install the Archive, you will need to install the following (preferably in this order):
-* **Ruby 1.9.3 - http://rubyinstaller.org/**  
+* **Ruby 2.0 - http://rubyinstaller.org/**  
 This is the bit that “runs” the code.
 
-* **MySQL - http://dev.mysql.com/downloads/**  
+* **MySQL 5.6 - http://dev.mysql.com/downloads/**  
 The Archive keeps all its data in a MySQL database, and also needs one for the tests.   
 Run it as a service on its default port 3306.
 
@@ -22,12 +22,12 @@ Run it as a service on its default port 3306.
 * **Java JDK 1.7 - http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html**   
   This is required for Elasticsearch, which is a Java application. Make sure JAVA_HOME is set to the JDK root folder in your Environment Variables.
 
-* **Elasticsearch – http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html**  
+* **Elasticsearch 0.90 – http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html**  
   This is the search engine that powers most of the lists you see on the Archive (eg: Works or Bookmark listings).  
   Run it as a service on its default port range 9200-9300.
 
 * **ImageMagick - http://www.imagemagick.org/script/binary-releases.php**  
-  This is a dependency  for one of the Gems we use. The tests won’t run without it.
+  This is a dependency for one of the Gems we use. The tests won’t run without it.
 
 * **Memcache (optional) – http://zurmo.org/wiki/installing-memcache-on-windows**  
   You will need this if you want to work on caching-related features, but it is not required to run the Archive and hasn't yet been tested on Windows.
