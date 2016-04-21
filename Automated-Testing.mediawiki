@@ -6,7 +6,7 @@ Ideally, you will first write tests for your code, and '''then''' write your cod
 
 Use RSpec for unit testing Ruby code. Unit tests match to code functionality and not to features, and run quickly. They are helpful to ensure that you're not changing behavior accidentally when refactoring or adding new functionality, and that your code is working the way you'd expect it to. 
 
-Writing unit tests makes it easier to catch mistakes before checking them in, and reduces the burden on manual testing (human tester volunteers). 
+Writing unit tests makes it easier to catch mistakes before committing them and reduces the burden on our human testing volunteers. 
 
 Resources on writing good tests with RSpec:
 
