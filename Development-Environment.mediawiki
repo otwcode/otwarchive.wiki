@@ -96,12 +96,13 @@ if [ -d ~/.rvm ] ; then
   mv ~/.rvm ~/.rvm-`date +%F-%H-%M-%N`
 fi
 
-sudo sed -i 's/us.archive.ubuntu/old-releases.ubuntu/' /etc/apt/sources.list
-
 gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 \curl -L https://get.rvm.io | bash -s stable
 [[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"
 
+rvm gemset create global
+rvm reload
+rvm autolibs enable
 rvm autolibs read-fail
 rvm install ruby-2.0.0-p643
 rvm --default use 2.0.0-p643
