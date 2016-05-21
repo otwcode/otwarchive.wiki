@@ -10,6 +10,7 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 ## Workflow overview
 [[images/Archive-Workflow-Oct-2015.png]]
 
+## Status guide
 | Status | Meaning | Triggered by | Who puts an issue into this state |
 |------|-------------|------------|-----------------------|
 | *To Do* | An issue which has been approved for work (see [Creating issues](#creating-issues) below) but is waiting for someone to work on it | The creation of a new issue in JIRA | AD&T |
@@ -22,6 +23,7 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 
 See below for "smart commits" that can trigger automatic workflow changes.
 
+### Additional statuses
 For issues which do not involve development or don't require a release to the live Archive, or which are not valid to begin with, there are two extra statuses:
 
 | Status | Meaning |
@@ -30,7 +32,7 @@ For issues which do not involve development or don't require a release to the li
 | *Closed* | An issue which does not need to be worked on and/or completed (for example, because it is invalid or a duplicate of another issue |
 
 ## Creating issues
-Only official AO3 volunteers can do this. If you would like to work on an issue which is not already logged in JIRA, please open an issue here on Github first, explaining the problem you want to solve and how you intend to go about it. If it sounds like something we want to integrate to the Archive, we will create an issue and you can start work.
+Only official AO3 volunteers can do this. If you would like to work on an issue which is not already logged in JIRA, please open an issue here on GitHub first, explaining the problem you want to solve and how you intend to go about it. If it sounds like something we want to integrate to the Archive, we will create an issue and you can start work.
 
 ## "Smart" commits
 ### Commit messages
@@ -51,4 +53,4 @@ AO3-98999 #merged
 This will add a link to the merge commit in the JIRA issue and also set its status to Merged.
 
 ## AD&T Instructions
-Enabling the connection to Github
+Enabling the connection to GitHub
