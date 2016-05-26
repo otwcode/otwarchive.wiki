@@ -106,8 +106,8 @@ sudo aptitude update
 rvm gemset create global
 rvm reload
 rvm autolibs enable
-rvm install ruby-2.0.0-p643
-rvm --default use 2.0.0-p643
+rvm install ruby-2.0.0-p648
+rvm --default use 2.0.0-p648
 rvm gemset use global 
 gem install rvm-capistrano
 gem install bundler
