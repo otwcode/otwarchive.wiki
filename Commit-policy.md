@@ -7,7 +7,7 @@
 
 ## Commit Rules
 
-* Start every commit message with the id of [the Jira issue](https://otwarchive.atlassian.net/projects/AO3/issues) you are working on, e.g.: `AO3-99999 Fix typo in work.rb`.
+* Start every commit message with the id of [the JIRA issue](https://otwarchive.atlassian.net/projects/AO3/issues) you are working on, e.g.: `AO3-99999 Fix typo in work.rb`.
 * One thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
 * Make sure that you are committing only the files you need.
 * Make sure your code matches the [[Coding Standards]].
