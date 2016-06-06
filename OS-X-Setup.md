@@ -1,5 +1,3 @@
-# Setting up the OTW archive software on OS X Lion
-
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [Xcode](https://developer.apple.com/xcode/) and therefore have the GNU toolchain. None of this needs to be run as root.
 
 __1.__ Install [Homebrew](http://brew.sh) or some other package manager. These instructions assume you have installed brew. To get brew:
