@@ -1,9 +1,9 @@
 = Set up the software =
 
 First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our [[Development-Environment|Vagrant development environment]], but experienced developers can also install and run the software locally:
-* [[OS X setup|Set up the Archive on OS X using Homebrew]] 
+* [[OS X Setup|Set up the Archive on OS X using Homebrew]] 
 * [[Linux Setup|Set up the Archive on Linux]]
-* [[Setting up the OTW archive software on Windows|Set up the Archive on Windows]] (not recommended)
+* [[Windows Setup|Set up the Archive on Windows]] (not recommended)
 
 = Download and configure a text editor =
 
