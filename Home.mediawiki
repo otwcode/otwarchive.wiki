@@ -4,8 +4,8 @@ You are very welcome to submit drive-by patches/pull requests for the AO3 softwa
 
 We recommend using our [[Development-Environment|Vagrant development environment]] to work on the Archive, but we also provide instructions for installing the otwarchive software on the OS of your choice:
 
-* [[OS X setup|Set up the Archive on OS X using Homebrew]] 
+* [[OS X Setup|Set up the Archive on OS X using Homebrew]] 
 * [[Linux Setup|Set up the Archive on Linux]]
-* [[Setting up the OTW archive software on Windows|Set up the Archive on Windows]]
+* [[Windows Setup|Set up the Archive on Windows]]
 
 We also offer web-based development environments to official OTW volunteers. Open positions will be listed on the [http://transformativeworks.org/how-you-can-help/volunteer Volunteer page at the Organization for Transformative Works' website].
