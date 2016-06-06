@@ -3,10 +3,10 @@
 * [[Getting Started Guide]]
 * Set Up Instructions
 ** [[Linux Setup|Linux]]
-** [[OS X setup|OS X]]
+** [[OS X Setup|OS X]]
 ** [[Development Environment|Vagrant]] (All platforms)
-** [[Setting up the OTW archive software on Windows|Windows]]
+** [[Windows Setup|Windows]]
 * Writing and Tracking Code
-** [[Issue Tracking with Jira|Issue Tracking with JIRA]]
+** [[Issue Tracking with JIRA]]
 ** [[Coding Standards]]
 ** [[Commit Policy]]
