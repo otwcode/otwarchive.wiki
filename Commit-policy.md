@@ -31,7 +31,7 @@
 
 * When submitting the pull request, include the issue number in the subject line and a link to the Jira issue.
 
-* The Jira issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the *Workflow* dropdown on the issue) and its status should change to In Review.
+* The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the *Workflow* dropdown on the issue) and its status should change to In Review.
 
 * Do something nice for yourself! :)
 
