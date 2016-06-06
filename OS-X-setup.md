@@ -6,13 +6,13 @@ __1.__ Install [Homebrew](http://brew.sh) or some other package manager. These i
 
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
 
-__2.__ You'll need a more recent Ruby than the one Lion comes with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/sstephenson/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install via brew:
+__2.__ You'll need a more recent Ruby than the one Lion comes with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
 
 	brew install rbenv rbenv-gemset ruby-build
 
-Follow the setup instructions on the rbenv page to get it into your shell environment. Then run rbenv to install a recent Ruby. We currently use 2.0.0, so you will probably want to use that to avoid any compatibility issues:
+Follow the setup instructions on the rbenv page to get it into your shell environment. Then run rbenv to install a recent Ruby. We currently use 2.1.9, so you will probably want to use that to avoid any compatibility issues:
 
-	rbenv install 2.0.0-p451
+	rbenv install 2.1.9
 	rbenv rehash
 
 __3.__ Install git and some other software prerequisites:
