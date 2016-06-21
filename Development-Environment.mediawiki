@@ -106,8 +106,8 @@ sudo aptitude update
 rvm gemset create global
 rvm reload
 rvm autolibs enable
-rvm install ruby-2.1.9-p490
-rvm --default use 2.1.9-p490
+rvm install ruby-2.1.9
+rvm --default use 2.1.9
 rvm gemset use global 
 gem install rvm-capistrano
 gem install bundler
