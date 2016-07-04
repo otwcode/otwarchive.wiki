@@ -197,7 +197,7 @@ After connecting with '''vagrant ssh''', start a console with:
 
 In the console paste the command: 
 
-   1.9.3-p545 :001 > Skin.where("skins.cached = true and not  ( `skins`.`id` = 887 or `skins`.`id` = 890 or id=928 or id=929 ) ").each{|skin| skin.cache!}
+   Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
 
 === Filter counts ===
 
