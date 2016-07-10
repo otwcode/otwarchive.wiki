@@ -7,8 +7,8 @@
 
 = Commit Rules =
 
-* Your branch name should include the id of the JIRA issue, e.g. <code>AO3-1234</code> or <code>AO3-1234_short_description</code>
-* Start every commit message with the id of [https://otwarchive.atlassian.net/projects/AO3/issues the JIRA issue] you are working on, and include [http://chris.beams.io/posts/git-commit/ a meaningful explanation] of the changes in your commit, e.g. <code>AO3-1234 Fix typo in work.rb</code>
+* Your branch name should include the id of [https://otwarchive.atlassian.net/projects/AO3/issues the JIRA issue] you are working on, e.g. <code>AO3-1234</code> or <code>AO3-1234_short_description</code>
+* Start every commit message with the issue id and include [http://chris.beams.io/posts/git-commit/ a meaningful explanation] of the changes in your commit, e.g. <code>AO3-1234 Fix typo in work.rb</code>
 * Commit only one thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
 * Make sure that you are committing only the files you need.
 * Make sure your code matches the [[Coding Standards]].
@@ -29,7 +29,7 @@
    bundle exec rspec spec
 
 * When submitting the pull request, include the issue number in the subject line and a link to the JIRA issue in your comment.
-** The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the *Workflow* dropdown on the issue) and its status should change to In Review.
+** The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the '''Workflow''' dropdown on the issue) and its status should change to In Review.
 
 * Do something nice for yourself! :)
 
