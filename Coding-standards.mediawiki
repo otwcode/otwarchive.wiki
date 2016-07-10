@@ -16,6 +16,11 @@ We follow whatever is the most popular convention listed in the [http://github.c
 * If you have any "complicated" arguments to a function, put the parameter list inside parentheses. Stick the opening parenthesis of the parameter list up tight against the name of the method, i.e., <code>Math.sqrt(2 + 2)</code> and not <code>Math.sqrt (2 + 2)</code>.
 
 == OTW-Specific standards ==
+
+=== Front end ===
+
+Refer to [http://sarken.github.io/docs/front_end_coding/coding-standards Front End Coding Standards] for help formatting CSS and HTML.
+
 === Translations ===
 
 Any string in a view should have the translation function tacked on. That is, instead of:
