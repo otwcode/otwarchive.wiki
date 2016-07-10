@@ -37,8 +37,7 @@
 
 * Merge with the master branch frequently to catch any conflicts early
 * If you are fixing or changing something without an issue, open one so that your change can be tested and tracked.
-* After you have created a migration and it has been tested, run <code>rake schema:dump</code>
-and commit the resultant db/schema.rb file
+* After you have created a migration and it has been tested, run <code>rake schema:dump</code> and commit the resultant db/schema.rb file
 
 = Merging =
 
