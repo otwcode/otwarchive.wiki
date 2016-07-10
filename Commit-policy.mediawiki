@@ -1,13 +1,14 @@
-## Scary Legal Stuff
+= Scary Legal Stuff = 
 
-* Please be aware that any code you commit to our projects becomes the property of the OTW and will be licensed under [The GNU General Public License](http://creativecommons.org/licenses/GPL/2.0/). No take-backs. :) Don't commit code if you're not willing for it to be shared forever! 
+* Please be aware that any code you commit to our projects becomes the property of the OTW and will be licensed under [http://creativecommons.org/licenses/GPL/2.0/ The GNU General Public License]). No take-backs. :) Don't commit code if you're not willing for it to be shared forever! 
 * Never commit code you didn't write yourself or code that doesn't have a suitable license. If you are adding code written by someone else (for instance a third-party Rails plugin), it must have been released under a license that is the same or *more* permissive than our own license. Please do specify in your commit message how the plugin is licensed. 
 * Never remove licensing info from code.
 * Never use a decompiler or disassembler to look at proprietary code.
 
-## Commit Rules
+= Commit Rules =
 
-* Start every commit message with the id of [the JIRA issue](https://otwarchive.atlassian.net/projects/AO3/issues) you are working on, and include [a meaningful explanation](http://chris.beams.io/posts/git-commit/) of the changes in your commit, e.g.: `AO3-1234 Fix typo in work.rb`.
+* Your branch name should include the id of the JIRA issue, e.g. <code>AO3-1234</code> or <code>AO3-1234_short_description</code>
+* Start every commit message with the id of [https://otwarchive.atlassian.net/projects/AO3/issues the JIRA issue] you are working on, and include [http://chris.beams.io/posts/git-commit/ a meaningful explanation] of the changes in your commit, e.g. <code>AO3-1234 Fix typo in work.rb</code>
 * Commit only one thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
 * Make sure that you are committing only the files you need.
 * Make sure your code matches the [[Coding Standards]].
@@ -36,8 +37,7 @@
 
 * Merge with the master branch frequently to catch any conflicts early
 * If you are fixing or changing something without an issue, open one so that your change can be tested and tracked.
-* After you have created a migration and it has been tested, run
- rake schema:dump
+* After you have created a migration and it has been tested, run <code>rake schema:dump</code>
 and commit the resultant db/schema.rb file
 
 ## Merging
