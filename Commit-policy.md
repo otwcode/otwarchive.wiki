@@ -7,8 +7,8 @@
 
 ## Commit Rules
 
-* Start every commit message with the id of [the JIRA issue](https://otwarchive.atlassian.net/projects/AO3/issues) you are working on, e.g.: `AO3-99999 Fix typo in work.rb`.
-* One thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
+* Start every commit message with the id of [the JIRA issue](https://otwarchive.atlassian.net/projects/AO3/issues) you are working on, and include [a meaningful explanation](http://chris.beams.io/posts/git-commit/) of the changes in your commit, e.g.: `AO3-1234 Fix typo in work.rb`.
+* Commit only one thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
 * Make sure that you are committing only the files you need.
 * Make sure your code matches the [[Coding Standards]].
 * Send in your code as a pull request on GitHub.
@@ -27,11 +27,8 @@
    bundle exec cucumber features
    bundle exec rspec spec
 
-* When committing, include the [issue number](https://otwarchive.atlassian.net/projects/AO3/issues) and [a meaningful explanation](http://chris.beams.io/posts/git-commit/).
-
-* When submitting the pull request, include the issue number in the subject line and a link to the Jira issue.
-
-* The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the *Workflow* dropdown on the issue) and its status should change to In Review.
+* When submitting the pull request, include the issue number in the subject line and a link to the JIRA issue in your comment.
+** The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the *Workflow* dropdown on the issue) and its status should change to In Review.
 
 * Do something nice for yourself! :)
 
