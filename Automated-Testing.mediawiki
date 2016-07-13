@@ -1,6 +1,12 @@
-It is critical to write automated tests for as much of your back-end code as possible. We use [http://rspec.info RSpec] and [http://cucumber.io Cucumber] tests. The RSpec tests are in the spec folder and the Cucumber tests are in the features folder. 
+We strive to practice Test-Driven Development (TDD) -- that means we try to write our tests ''first'', and ''then'' write our code. While we don't always live up to this ideal, we do write automated tests for as much of our back-end code as possible, and in most cases, we do not accept pull requests for code changes that aren't covered by automated tests.
 
-Ideally, you will first write tests for your code, and '''then''' write your code. This is called Test-Driven Development (TDD). 
+We use [http://rspec.info RSpec] unit tests (located in the spec folder) and [http://cucumber.io Cucumber] integration tests (locked in the features folder). 
+
+In addition to running tests on our development environments, we also run them using two continuous integration services:
+
+* '''[https://travis-ci.org Travis-CI]''' runs our tests when a pull request is submitted or merged
+* '''[https://codeship.com Codeship]''' also runs tests when a pull request is merged, and in addition to that, it deploys the new code to our staging environment
+
 
 = Unit Tests =
 
@@ -19,7 +25,9 @@ We write specification in Cucumber. These specify behavior and are easy to under
 They run much more slowly than RSpec; don't introduce too many unnecessary steps, and be mindful of unnecessary database calls!
 
 Resources on writing good tests with Cucumber:
-* Coming Soon!
+
+* [http://sauceio.com/index.php/2016/03/write-great-cucumber-tests/ Write Great Cucumber Tests]
+* [https://robots.thoughtbot.com/writing-better-cucumber-scenarios-or-why-were Writing Better Cucumber Scenarios; or, Why We're Deprecating FactoryGirl's Cucumber Steps]
 
 = Running Tests =
 
@@ -30,8 +38,6 @@ Before you run the automated tests, you may need to prepare your test database u
 * Run all Cucumber tests: <code>bundle exec cucumber features</code>
 * Run a specific Cucumber test: <code>bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
-
-We use [https://travis-ci.com/ Travis CI] to run tests automatically on pull requests before and after they're merged. Code that is merged is also tested automatically on [https://codeship.com Codeship] before being automatically deployed to our staging environment. 
 
 = Known Test Failures =
 
@@ -59,7 +65,7 @@ Other tests fail intermittently, particularly when run on Travis:
 
 = Pending Tests =
 
-Mark failing tests pending if you need to merge something urgently, a test is written but isn't working for known reasons, and you don't want to break the build. 
+Mark failing tests pending if a test is written but isn't working for known reasons, or if you need to merge something urgently and don't want to break the build. 
 
 In RSpec, do this using <code>xit</code>:
 <pre>
