@@ -7,22 +7,26 @@
 * Install version 4.3.8 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
 * Install version 1.5.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
+=== Upgrading Vagrant ===
+
+NOTE: if you are installing a new vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile run:
+
+   vagrant destroy
+
+and then proceed with the below instructions. 
+
 == First Run == 
 
-In a command window, make a new directory for the project and in that directory in a command window.
+In a command window, make a new directory for the project and in that directory in a command window run:
 
     vagrant init aooo/ao3_1; vagrant up --provider virtualbox
 
-This step will first download and then boot the virtual machine. 
+This will download and boot the virtual machine. 
 
 '''Note:''' The download can take a long time -- make sure to set your computer not to go to sleep or else the download will be interrupted. 
 
 The output will look something like:
 
-    A `Vagrantfile` has been placed in this directory. You are now
-    ready to `vagrant up` your first virtual environment! Please read
-    the comments in the Vagrantfile as well as documentation on
-    `vagrantup.com` for more information on using Vagrant.
     Bringing machine 'default' up with 'virtualbox' provider...
     ==> default: Importing base box 'aooo/ao3_1'...
     ==> default: Matching MAC address for NAT networking...
@@ -66,66 +70,6 @@ You can keep your Vagrant install up to date with fixes and improvements by runn
 
 in the same directory as the Vagrantfile, after running '''vagrant up'''. 
 
-=== Reset RVM === 
-
-This step is temporarily needed until we update the vagrant box. 
-
-Connect to the virtual machine with
-  
-    vagrant ssh
-
-
-( Not needed at present, with new image ) Edit the file bin/reset_rvm2 and paste in the following script
-
-<pre>
-#!/bin/bash
-if [ "$1" != "force" ] 
- then
-
-cat <<EOT
-
-This script resets the rvm enviroment, downloading and reinstalling 
-ruby and the gems to a known good state.
-
-EOT
- read -p "Are you sure? " -n 1
- if [[ ! $REPLY =~ ^[Yy]$ ]]
- then
-    echo
-    exit 1
- fi
-fi
-
-if [ -d ~/.rvm ] ; then
-  mv ~/.rvm ~/.rvm-`date +%F-%H-%M-%N`
-fi
-
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-\curl -L https://get.rvm.io | bash -s stable
-[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"
-cd 
-rvm autolibs read-fail
-rvm install ruby-2.2.5
-rvm --default use 2.2.5
-rvm gemset use global 
-gem install rvm-capistrano
-gem install bundler
-gem install god
-gem install unicorn
-rvm rvmrc warning ignore /home/ao3app/app/current/Gemfile
-cd ~/app/current
-bundle install
-</pre>
-
-Save the script and make it runnable with
-
-    chmod u+x bin/reset_rvm2
-
-Run the script
-
-    bin/reset_rvm2
-
-This will set up Ruby 2.2 correctly. 
 
 === Clone the GitHub Repository ===
 
@@ -150,11 +94,37 @@ Once you have cloned the repository, add the release version of the Archive upst
   git remote add upstream git://github.com/otwcode/otwarchive.git
   git fetch upstream
 
-=== bundle install ===
+=== Install Necessary Gems ===
 
-After connecting with '''vagrant ssh''':
+After connecting with '''vagrant ssh''' you want to change into the directory on the vagrant machine that mirrors the directory you just set up:
 
    cd /vagrant/otwarchive/
+
+You will now be in the archive directory with the current master branch checked out. 
+
+==== Update Ruby and gems ====
+
+IF the archive's version of ruby has changed since the last time the vagrant was updated, you may need to install a new version of ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
+
+  ruby-2.2.5 is not installed
+
+If so, update ruby: 
+
+  rvm install ruby-2.2.5 # or whatever version is needed
+
+After you update ruby, you will need to install some additional gems:
+
+  rvm --default use 2.2.5
+  rvm gemset use global 
+  gem install rvm-capistrano
+  gem install bundler
+  gem install god
+  gem install unicorn
+
+==== bundle install ====
+
+Once ruby and the gems are all updated if necessary:  
+
    bundle install
 
 You will see:
@@ -163,6 +133,10 @@ You will see:
    ...[long list of gems]...
    Your bundle is complete!
    Use `bundle show [gemname]` to see where a bundled gem is installed.
+
+=== Update your database ===
+
+  bundle exec rake db:migrate
 
 === Start Your Unicorns ===
 
@@ -183,10 +157,6 @@ copying config database.yml local.yml redis.yml
  
 vagrant@ubuntu:/vagrant/otwarchive$
 </pre>
-
-=== Update your database ===
-
-  bundle exec rake db:migrate
 
 === Cache the Skins ===
 
@@ -212,7 +182,7 @@ If you get a "connection denied" message, check your Vagrantfile contains:
   
   config.vm.network "forwarded_port", guest: 8081, host: 8081
 
-If you get a "connection denied" message, you may need to configure VirtualBox to forward your port. (This has been an issue under OS X Yosemite in at least one case.) 
+If you get a "connection denied" message, you may need to configure VirtualBox to forward your port. (This has been an issue under OS X in at least one case.) 
 
 * Open VirtualBox on your computer
 * Right-click on the AO3 box in the list of boxes and choose '''Settings'''
