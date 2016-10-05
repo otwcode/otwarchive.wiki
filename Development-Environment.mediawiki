@@ -134,6 +134,10 @@ You will see:
    Your bundle is complete!
    Use `bundle show [gemname]` to see where a bundled gem is installed.
 
+=== Copy vagrant specific config files ===
+
+   cp ~/conf/* /vagrant/otwarchive/config/
+
 === Update your database ===
 
   bundle exec rake db:migrate
