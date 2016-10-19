@@ -8,9 +8,9 @@ __2.__ You'll need a more recent Ruby than the one Lion comes with. There are tw
 
 	brew install rbenv rbenv-gemset ruby-build
 
-Follow the setup instructions on the rbenv page to get it into your shell environment. Then run rbenv to install a recent Ruby. We currently use 2.1.9, so you will probably want to use that to avoid any compatibility issues:
+Follow the setup instructions on the rbenv page to get it into your shell environment. Then run rbenv to install a recent Ruby. We currently use 2.2.5, so you will probably want to use that to avoid any compatibility issues:
 
-	rbenv install 2.1.9
+	rbenv install 2.2.5
 	rbenv rehash
 
 __3.__ Install git and some other software prerequisites:
