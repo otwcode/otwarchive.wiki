@@ -12,10 +12,9 @@ You can also [set up Travis-CI to work with your copy of the otwarchive repo](#T
 
 **Last updated 13 July 2016.**
 
-Should all else be lost, you can use these steps in order to set up a fresh copy of otwarchive so that it integrates itself with Travis-CI. Changes to pre-existing files have been marked in red.
+Should all else be lost, you can use these steps in order to set up a fresh copy of otwarchive so that it integrates itself with Travis-CI. Changes to pre-existing files have been marked in **bold**.
 
 * Create the <code>.travis.yml</code> file in the root directory:
-
 ```
 language: ruby
 sudo: required
@@ -83,39 +82,39 @@ notifications:
     test: localhost:6379
 ```
 * Edit <code>/config/initializers/gem-plugin_config/redis.rb</code> as follows:
-```
+<pre>
   require 'redis_test_setup'
   include RedisTestSetup
   
-  <span style="color:red">if ENV['TRAVIS']
+  <strong>if ENV['TRAVIS']
     rails_root = ENV['TRAVIS_BUILD_DIR']
     rails_env = 'test'
-  else</span>
+  else</strong>
     rails_root = ENV['RAILS_ROOT'] || File.dirname(__FILE__) + '/../../..'
     rails_env = ENV['RAILS_ENV'] || 'development'
-  <span style="color:red">end</span>
+  <strong>end</strong>
   
-  <span style="color:red;">unless ENV['TRAVIS']</span>
+  <strong>unless ENV['TRAVIS']</strong>
     if rails_env == "test"
       # https://gist.github.com/441072
       start_redis!(rails_root, :cucumber)
     end
-  <span style="color:red;">end</span>
+  <strong>end</strong>
   redis_config = YAML.load_file(rails_root + '/config/redis.yml')
   redis_host, redis_port = redis_config[rails_env].split(":")
   $redis = Redis.new(:host => redis_host, :port => redis_port)
-```
-* Edit <code>config/initializers/gem-plugin_config/resque.rb</code> as follows:
-```
+</pre>
+* Edit <code>config/initializers/gem-plugin_config/resque.rb</code> as follows: 
+<pre>
   require 'resque'
   
-  <span style="color:red">if ENV['TRAVIS']
+  <strong>if ENV['TRAVIS']
     rails_root = ENV['TRAVIS_BUILD_DIR']
     rails_env = 'test'
-  else</span>
+  else</strong>
     rails_root = ENV['RAILS_ROOT'] || File.dirname(__FILE__) + '/../../..'
     rails_env = ENV['RAILS_ENV'] || 'development'
-  <span style="color:red">end</span>
+  <strong>end</strong>
   
   redis_config = YAML.load_file(rails_root + '/config/redis.yml')
   Resque.redis = redis_config[rails_env]
@@ -126,7 +125,7 @@ notifications:
   Resque.after_fork do
     Resque.redis.client.reconnect
   end
-```
+</pre>
 
 
 
