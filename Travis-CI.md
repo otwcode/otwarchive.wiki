@@ -12,7 +12,7 @@ You can also [set up Travis-CI to work with your copy of the otwarchive repo](#T
 
 Should all else be lost, you can use these steps in order to set up a fresh copy of otwarchive so that it integrates itself with Travis-CI. Changes to pre-existing files have been marked in **bold**.
 
-* Create the <code>.travis.yml</code> file in the root directory:
+* Create the `.travis.yml` file in the root directory:
 ```
 language: ruby
 sudo: required
@@ -60,7 +60,7 @@ notifications:
    on_success: change
    on_failure: change
 ```   
-* Create the <code>/config/database.travis.yml</code> file:
+* Create the `/config/database.travis.yml` file:
 ```
   test:
     adapter: mysql2
@@ -68,7 +68,7 @@ notifications:
     username: root
     encoding: utf8
 ```
-* Create the <code>/config/redis.travis.example</code> file:
+* Create the `/config/redis.travis.example` file:
 ```
   redis_resque:
     test: localhost:6379
@@ -79,7 +79,7 @@ notifications:
   redis_rollout:
     test: localhost:6379
 ```
-* Edit <code>/config/initializers/gem-plugin_config/redis.rb</code> as follows:
+* Edit `/config/initializers/gem-plugin_config/redis.rb` as follows:
 <pre>
   require 'redis_test_setup'
   include RedisTestSetup
@@ -102,7 +102,7 @@ notifications:
   redis_host, redis_port = redis_config[rails_env].split(":")
   $redis = Redis.new(:host => redis_host, :port => redis_port)
 </pre>
-* Edit <code>config/initializers/gem-plugin_config/resque.rb</code> as follows: 
+* Edit `config/initializers/gem-plugin_config/resque.rb` as follows: 
 <pre>
   require 'resque'
   
@@ -135,15 +135,15 @@ notifications:
       * If you're not signed in to GitHub, you'll need to enter your GitHub credentials
 2. **Get a list of your repositories**
    1. Hover over your name in the upper right corner of the page and select 'Accounts', or go straight to [your Travis-CI profile](https://travis-ci.org/profile)
-   2. Choose 'Sync account' to grab a list of your repositories.
+   2. Choose 'Sync account' to grab a list of your repositories
 3. **Turn on and set up Travis-CI for your otwarchive repository**
-   1. Use the switch next to YOUR_GITHUB_USERNAME/otwarchive to turn on Travis-CI
-   2. Select the name of your repository to go to its page on GitHub, e.g. https://github.com/YOUR_GITHUB_USERNAME/otwarchive
-   3. Go to your repository's settings page by choosing the the 'Settings' link/gear icon link or go directly to https://github.com/YOUR_GITHUB_USERNAME/otwarchive/settings on your repo's page
-   4. Go to the 'Webhooks & services' section of your settings, i.e. https://github.com/YOUR_GITHUB_USERNAME/otwarchive/settings/hooks
+   1. Use the switch next to `YOUR_GITHUB_USERNAME/otwarchive` to turn on Travis-CI
+   2. Select the name of your repository to go to its page on GitHub, e.g. `https://github.com/YOUR_GITHUB_USERNAME/otwarchive`
+   3. Go to your repository's settings page by choosing the the 'Settings' link/gear icon link or go directly to `https://github.com/YOUR_GITHUB_USERNAME/otwarchive/settings` on your repo's page
+   4. Go to the 'Webhooks & services' section of your settings, i.e. `https://github.com/YOUR_GITHUB_USERNAME/otwarchive/settings/hooks`
    5. Find and click the 'Travis CI' hook. You should see that the settings have already been filled in for Travis.
       * If for some reason the settings are not correct, enter your **GitHub username** in the 'User' section and the token from [your Travis-CI profile](https://travis-ci.org/profile) in the 'Token' and choose 'Update service'
-      * At this point, you can now merge in the code changes from the **Code Setup** section above and Travis-CI will automatically see that you have merged something and look for your .travis.yml file. Once it finds it, your tests will run!
+      * At this point, you can now merge in the code changes from the **Code Setup** section above and Travis-CI will automatically see that you have merged something and look for your `.travis.yml` file. Once it finds it, your tests will run!
 
 
 
