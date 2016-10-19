@@ -119,3 +119,24 @@ __12.__ To set up your test database, run
 You'll need to edit `redis-cucumber.yml` to get redis to work with cucumber tests. Remove the line that says
 
         dbfilename log/redis-cucumber-dump.rdb   
+
+# Known Issues
+
+### Install Nokogiri 1.6.8 - October 2016
+if you’re using a MacBook and it won’t `bundle install` the `nokogiri` v.1.6.8 gem, you need to follow these instructions from http://john.hu/node/89:
+
+Check your version of libxml2:
+
+    brew list libxml2
+
+If it is not installed and/or isn't libxml2 2.9.4, please use the following commands to upgrade it:
+
+    brew update
+    brew upgrade libxml2
+
+After that, if you cannot install nokogiri 1.6.8 with the same error, you may also need to upgrade `code-selected`:
+
+    xcode-select --install
+
+
+Then run `bundle install` again.
