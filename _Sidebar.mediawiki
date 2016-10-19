@@ -10,3 +10,5 @@
 ** [[Issue Tracking with JIRA]]
 ** [[Coding Standards]]
 ** [[Commit Policy]]
+* [[Automated Testing]]
+** [[Travis-CI]]
