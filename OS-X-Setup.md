@@ -2,7 +2,7 @@ These instructions assume you are comfortable with your shell of choice. They al
 
 __1.__ Install [Homebrew](http://brew.sh) or some other package manager. These instructions assume you have installed brew. To get brew:
 
-	/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
+	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 __2.__ You'll need a more recent Ruby than the one Lion comes with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
 
