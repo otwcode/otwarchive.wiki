@@ -21,12 +21,22 @@ __3.__ Install git and some other software prerequisites:
 
 	brew install git imagemagick sphinx redis mysql elasticsearch090
 
-Follow the brew startup instructions for redis, Elasticsearch & MySQL -- just copy and paste to set up the launch control daemon configs. These will look something like this:
+Follow the brew startup instructions for redis, Elasticsearch & MySQL -- just copy and paste the commands. These will look something like this:
 
-	To have launchd start mysql at login:
-    	ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents
-        Then to load mysql now:
-        launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist
+	To have launchd start redis now and restart at login:
+  	brew services start redis
+	Or, if you don't want/need a background service you can just run:
+  	redis-server /usr/local/etc/redis.conf
+
+	To have launchd start mysql now and restart at login:
+  	brew services start mysql
+	Or, if you don't want/need a background service you can just run:
+  	mysql.server start
+
+	To start elasticsearch:
+  	brew services start elasticsearch
+	Or, if you don't want/need a background service you can just run:
+  	elasticsearch
 
 Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL.
 
