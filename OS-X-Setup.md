@@ -19,9 +19,9 @@ If running `ruby -v` does not return the Ruby version you have set, you may stil
 
 __3.__ Install git and some other software prerequisites:
 
-	brew install git imagemagick sphinx redis mysql elasticsearch090
+	brew install git imagemagick sphinx redis mysql elasticsearch
 
-Follow the brew startup instructions for redis, Elasticsearch & MySQL -- just copy and paste the commands. These will look something like this:
+Follow the brew startup instructions for redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
 
 	To have launchd start redis now and restart at login:
   	brew services start redis
@@ -38,7 +38,7 @@ Follow the brew startup instructions for redis, Elasticsearch & MySQL -- just co
 	Or, if you don't want/need a background service you can just run:
   	elasticsearch
 
-Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL.
+Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
 
 __4.__ You can now simply clone the source if you want:
 
@@ -61,7 +61,7 @@ __6.__ Configure MySQL.
 
 	cp config/database.example config/database.yml
 
-Edit the `database.yml` file and give it the MySQL user/pass combo you'd like it to use. Test that your setup is working by running the rake tasks to build the db tables:
+Edit the `database.yml` file and give it the MySQL userername and password combo you used earlier. Test that your setup is working by running the rake tasks to build the db tables:
 
 	bundle exec rake db:create:all
 	bundle exec rake db:schema:load
@@ -105,7 +105,7 @@ __9.__ Run the app:
 
 	bundle exec rails server
 
-If you're on Yosemite (OS X 10.10), you may need to use `bundle exec rails server -d`
+If you're on Yosemite (OS X 10.10) or newer, you will need to use `bundle exec rails server -d`.
 
 You might now need to fix a YAML engine problem. If Rails eventually exits with a yaml/psych parse error, edit `config/boot.rb` and add this line after Bundler.setup:
 
@@ -136,7 +136,7 @@ You'll need to edit `redis-cucumber.yml` to get redis to work with cucumber test
 
 # Known Issues
 
-### Install Nokogiri 1.6.8 - October 2016
+## Install Nokogiri 1.6.8 - October 2016
 if you’re using a MacBook and it won’t `bundle install` the `nokogiri` v.1.6.8 gem, you need to follow these instructions from http://john.hu/node/89:
 
 Check your version of libxml2:
