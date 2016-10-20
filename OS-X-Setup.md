@@ -11,9 +11,9 @@ __2.__ You'll need a more recent Ruby than the one OS X comes with. There are tw
 Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv#homebrew-on-mac-os-x) to get it into your shell environment. Then run rbenv to install and set a recent Ruby. We currently use 2.2.5, so you will probably want to use that to avoid any compatibility issues:
 
 	rbenv install 2.2.5
-        rbenv global 2.2.5
+	rbenv global 2.2.5
 	rbenv rehash
-        ruby -v
+	ruby -v
 
 If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.12-sierra#ruby).
 
