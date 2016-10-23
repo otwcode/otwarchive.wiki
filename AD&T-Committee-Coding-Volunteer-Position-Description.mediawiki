@@ -46,8 +46,6 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
       <li>[http://redis.io/ Redis]</li>
       <li>[https://github.com/defunkt/resque Resque]</li>
       <li>[http://memcached.org/ Memcached]</li>
-      <li>[http://www.squid-cache.org/ Squid]</li>
-      <li>[http://nginx.org/ Nginx]</li>
     </ul>
   </li>
   <li><b>Automated testing technologies</b><br/>
@@ -79,4 +77,4 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
 
 
 '''Training:'''
-Coding volunteers will be trained in the tools and tasks required for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
+Coding volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
