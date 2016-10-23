@@ -18,7 +18,8 @@ Accessibility, Design, & Technology Committee
 AD&T Committee Chair(s), AD&T Committee Staff
 
 
-'''Minimum time requirements:''' 
+'''Minimum time requirements:'''
+Following the initial training period:
 * 4 hours of chat every month
 * 1 pull request every 2 months
 
@@ -79,4 +80,4 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
 
 
 '''Training:'''
-Coding volunteers will be trained in the tools, skills, and tasks required for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
+Coding volunteers will be trained in the tools and tasks required for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
