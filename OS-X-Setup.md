@@ -19,7 +19,7 @@ If running `ruby -v` does not return the Ruby version you have set, you may stil
 
 __3.__ Install git and some other software prerequisites:
 
-	brew install git imagemagick sphinx redis mysql elasticsearch
+	brew install git imagemagick sphinx redis mysql elasticsearch phantomjs
 
 Follow the brew startup instructions for redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
 
@@ -137,7 +137,8 @@ You'll need to edit `redis-cucumber.yml` to get redis to work with cucumber test
 # Known Issues
 
 ## Install Nokogiri 1.6.8 - October 2016
-if you’re using a MacBook and it won’t `bundle install` the `nokogiri` v.1.6.8 gem, you need to follow these instructions from http://john.hu/node/89:
+
+If you’re using a MacBook and it won’t `bundle install` the `nokogiri` v.1.6.8 gem, you need to follow these instructions from http://john.hu/node/89:
 
 Check your version of libxml2:
 
@@ -154,3 +155,19 @@ After that, if you cannot install nokogiri 1.6.8 with the same error, you may al
 
 
 Then run `bundle install` again.
+
+## MySQL sql_mode=only_full_group_by error
+
+If you receive an error like the following:
+
+    Mysql2::Error: Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'otwarchive_development.subscriptions.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by: SELECT `subscriptions`.* FROM `subscriptions`  WHERE ((subscribable_id = 1677550 AND subscribable_type = 'Work') 
+            OR (subscribable_id IN (202514) AND subscribable_type = 'User')
+            OR (subscribable_id IN (NULL) AND subscribable_type = 'Series')) GROUP BY user_id
+
+You made need to edit your MySQL config settings as described in Anuj Gakhar's ["MySQL Error caused by sql_mode=only_full_group_by" blog post](http://www.anujgakhar.com/2015/12/23/mysql-error-caused-by-sql_modeonly_full_group_by/).
+
+_1._ Copy the default config file:
+    sudo cp $(brew --prefix mysql)/support-files/my-default.cnf /etc/my.cnf
+
+_2._ Edit the file to remove to remove `ONLY_FULL_GROUP_BY` and `STRICT_TRANS_TABLES` from `sql_mode` (you may only have one of these):
+    sudo nano /etc/my.cnf
