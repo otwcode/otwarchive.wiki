@@ -1,6 +1,6 @@
 We strive to practice Test-Driven Development (TDD) -- that means we try to write our tests ''first'', and ''then'' write our code. While we don't always live up to this ideal, we do write automated tests for as much of our back-end code as possible, and in most cases, we do not accept pull requests for code changes that aren't covered by automated tests.
 
-We use [http://rspec.info RSpec] unit tests (located in the spec folder) and [http://cucumber.io Cucumber] integration tests (locked in the features folder). 
+We use [http://rspec.info RSpec] unit tests (located in the [https://github.com/otwcode/otwarchive/tree/master/spec spec folder]) and [http://cucumber.io Cucumber] integration tests (in the [https://github.com/otwcode/otwarchive/tree/master/features features folder]). 
 
 In addition to running tests on our development environments, we also run them using two continuous integration services:
 
