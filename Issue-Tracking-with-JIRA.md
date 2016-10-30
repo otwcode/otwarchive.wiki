@@ -32,7 +32,7 @@ For issues which do not involve development or don't require a release to the li
 | *Closed* | An issue which does not need to be worked on and/or completed (for example, because it is invalid or a duplicate of another issue |
 
 ## Creating issues
-Only official AO3 volunteers can do this. If you would like to work on an issue which is not already logged in JIRA, please open an issue here on GitHub first, explaining the problem you want to solve and how you intend to go about it. If it sounds like something we want to integrate to the Archive, we will create an issue and you can start work.
+Only official AO3 volunteers can do this. If you would like to work on an issue which is not already logged in JIRA, please email otw-coders@transformativeworks.org, explaining the problem you want to solve and how you intend to go about it. If it sounds like something we want to integrate to the Archive, we will create an issue and you can start work.
 
 ## "Smart" commits
 ### Commit messages
