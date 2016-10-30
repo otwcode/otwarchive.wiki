@@ -31,6 +31,8 @@ Resources on writing good tests with Cucumber:
 
 = Running Tests =
 
+The instructions below are for a local install. If you are using Vagrant, please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#tests the testing instructions on our Vagrant page].
+
 Before you run the automated tests, you may need to prepare your test database using <code>bundle exec rake db:test:prepare</code>. This is usually only necessary the first time you run tests or after running a migration.
 
 * Run all RSpec tests: <code>bundle exec rspec spec</code>
