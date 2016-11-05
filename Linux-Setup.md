@@ -135,7 +135,7 @@ Edit 'config/redis.yml' to point to localhost:[the port Redis is running on] for
 Were you to start the archive now, it would run, but without much in the way of formatting. ImageMagick is required to use the archive's skins. On Ubuntu, ImageMagick can be installed via the package manager, using 
 
 ```
-sudo apt-get install libmagickwand-dev imagemagick
+sudo apt-get install imagemagick
 ```
 
 It can also be [installed from source](http://www.imagemagick.org/script/download.php). 
