@@ -21,6 +21,3 @@ If you want to be able to upload user icons locally, you will need to install [h
 
 Note: You can install ImageMagick on Ubuntu/Debian Linux distributions by running the command
 sudo apt-get install imagemagick
-
-=== Skins ===
-To load all the standard skins, you'll need to have ImageMagick installed, and you'll need to have an existing user with login "lim". Then run bundle exec rake skins:load_site_skins and skins:load_user_skins, and select n for replacing existing skins. These skins are automatically in the latest seed data, but anyone creating a new local install will need this.
