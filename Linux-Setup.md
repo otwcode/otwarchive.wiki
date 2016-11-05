@@ -80,7 +80,16 @@ As normal user, go to the otwarchive-read-only directory. You should see a file 
 password: secret
 ```
 
-If you have stuck to default settings, it won't be necessary, but if you run into difficulties you may need to specify the socket in this file as well. Now you need to create the database schema in the database:
+If you have stuck to default settings, it won't be necessary, but if you run into difficulties you may need to specify the socket in this file as well. 
+
+You'll also need to create a direct copy of other config files:
+
+```
+cp config/config.yml config/local.yml
+cp config/redis.example config/redis.yml
+```
+
+Now you need to create the database schema in the database:
 
 ```
 rake1.9.1 db:create:all
@@ -94,6 +103,8 @@ To start with an empty databse, use
 rake db:schema:load
 ```
  
+Note: MySQL 5.7 does not support null defaults for primary keys. This means that if your local MySQL version is 5.7 or higher, you'll need to override the default for primary keys, as described in [this StackOverflow link](http://stackoverflow.com/questions/33742967/primary-key-issue-with-creating-tables-in-rails-using-rake-dbmigrate-command-wi). Placing the file in the directory described by that answer (there will not be a preexisting file) should allow the schema load to run without issues.
+
 *(TODO: Can you still use the seed data? rake db:otwseed used to work, but we haven't tried it in a while)*
 
 To create an admin account, run
@@ -109,8 +120,37 @@ script/create_admin.rb
 ```
 )
 
+Finally, start Redis (the ampersand will start it as a detached process):
 
+```
+redis-server &
+```
 
+Edit 'config/redis.yml' to point to localhost:[the port Redis is running on] for all development instances of Redis.
+
+(Note: the Redis process can be killed and the archive will still load; however, it does need an initial local start, or you'll see a controller error on launch.)
+
+## Skins
+
+Were you to start the archive now, it would run, but without much in the way of formatting. ImageMagick is required to use the archive's skins. On Ubuntu, ImageMagick can be installed via the package manager, using 
+
+```
+sudo apt-get install libmagickwand-dev imagemagick
+```
+
+It can also be [installed from source](http://www.imagemagick.org/script/download.php). 
+
+After install, create a user with username 'lim' using, again, script/create_admin.rb. Run the following commands:
+
+```
+bundle exec rake skins:load_site_skins
+```
+
+```
+bundle exec rake skins:load_user_skins
+```
+
+Select 'N' for 'replace existing skins'. You may see an iteration error during the second rake; this will not prevent the default skin from being used.
 
 ## Starting the archive
 
@@ -133,7 +173,9 @@ You should see the following output:
 [2010-12-30 12:48:50] INFO  WEBrick::HTTPServer#start: pid=3789 port=3000
 ```
 
-Now open up a browser and visit http://localhost:3000/, you should see the archive's front page! You can login to your new admin account using the URL http://localhost:3000/admin/login. BTW, most of the archive configuration can be found in config/config.yml of which one should make a copy called `local.yml`, it is quite self-explanatory.
+You will also likely see errors related to Elasticsearch and Memcached connectivity - both of which are beyond the scope of this page, but neither of which should prevent basic launch.
+
+Now open up a browser and visit http://localhost:3000/, you should see the archive's front page! You can login to your new admin account using the URL http://localhost:3000/admin/login. BTW, most of the archive configuration can be found in config/config.yml, which you should now have copied into config/local.yml.
 
 Note that the archive will run in development mode by default. This will give you additional debug information and will cause Rails to reload the source code on every request so that you don't have to restart the archive on code changes. On the downside, it will slow down the archive quite a bit.
 
