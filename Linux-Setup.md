@@ -1,3 +1,5 @@
+**Note:** We strongly encourage use of our [[Vagrant package|Development Environment]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
+
 This guide is intended for people who who want to set up the archive software for development purposes and who are experienced with Linux; i.e. know how to use the package manager and the command line. It was tested on Debian Squeeze; package names might differ sligthly for other Linux distributions.
 
 
