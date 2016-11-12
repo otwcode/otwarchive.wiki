@@ -1,4 +1,4 @@
-**Note:** We strongly encourage use of our [[Development Environment|Vagrant package]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
+**Note:** We strongly encourage use of our [[Vagrant package|Development Environment]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [Xcode](https://developer.apple.com/xcode/) and therefore have the GNU toolchain. None of this needs to be run as root.
 
