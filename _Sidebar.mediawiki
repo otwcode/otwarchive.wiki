@@ -12,4 +12,5 @@
 ** [[Commit Policy]]
 * [[Automated Testing]]
 ** [[Travis-CI]]
+** [[Codeship]]
 ** [[Coveralls]]
