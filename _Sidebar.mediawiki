@@ -12,3 +12,4 @@
 ** [[Commit Policy]]
 * [[Automated Testing]]
 ** [[Travis-CI]]
+** [[Coveralls]]
