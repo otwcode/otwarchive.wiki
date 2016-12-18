@@ -24,18 +24,16 @@ These instructions assume you have already [signed up for Coveralls](https://cov
 
 5. In the "Project Settings" menu, choose "Test Settings."
 
-6. On the "Configure Your Tests" page, enter the following under "Setup Commands":
-
-```
+6. On the "Configure Your Tests" page, enter the following under "Setup Commands": 
+    ```
 RUBY_DEV=$(cat .ruby_version)
 rvm install $RUBY_DEV
 rvm use $RUBY_DEV
 gem install bundler
-```
+    ```
 
-7. On the same page, enter the following under "Configure Test Pipelines" (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text):
-
-```
+7. On the same page, enter the following under "Configure Test Pipelines" (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
+    ```
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
 bash ./script/try_command.sh rspec "bundle exec rspec spec "
@@ -57,7 +55,7 @@ bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber -f progres
 bash ./script/try_command.sh users              "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
 bash ./script/try_command.sh works              "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
 bundle exec rake coveralls:push
-```
+    ```
 
 8. Choose "Save Changes" to save your configuration.
 
