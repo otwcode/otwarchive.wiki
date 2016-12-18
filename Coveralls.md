@@ -1,6 +1,6 @@
 **Note: This page is a work in progress!**
 
-We use [Coveralls](https://coveralls.io/) to tell us how much of our code (and which lines!) is covered by our [Cucumber and Rspec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing). It updates whenever we merge new code and our tests finish running on [Codeship](https://codeship.com). (Because Coveralls requires running tests either sequentially or in parallel with a shared filesystem, it's easier to set it up with Codeship than Travis-CI.)
+We use [Coveralls](https://coveralls.io/) to tell us how much of our code (and which lines!) is covered by our [Cucumber and Rspec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing). It updates whenever we merge new code and our tests finish running on [Codeship](https://codeship.com). (We've set it up with Codeship rather than Travis-CI because it requires that tests be run either sequentially or in parallel with a shared filesystem.)
 
 It's a good idea to run Coveralls on your own copy of the otwarchive repository to make sure your changes have test coverage before you submit a pull request. You can set it up using the following instructions.
 
