@@ -9,7 +9,7 @@
 
 === Upgrading Vagrant ===
 
-NOTE: if you are installing a new vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile run:
+NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
 
    vagrant destroy
 
@@ -73,7 +73,7 @@ in the same directory as the Vagrantfile, after running '''vagrant up'''.
 
 === Clone the GitHub Repository ===
 
-Next, you need to check out a copy of the Archive from GitHub. If you don't have a GitHub account, see [http://wiki.transformativeworks.org/mediawiki/Getting_Started_With_AO3_Coding#Get_a_Github_account Get a GitHub account].
+Next, you need to check out a copy of the Archive from GitHub. (If you don't have a GitHub account, [https://github.com/join join GitHub] and then [https://help.github.com/articles/set-up-git install Git on your own computer].)
 
 If you intend to edit the Archive files using tools on your host machine, then perform the following step in the folder where you downloaded the Vagrantfile. The files will then be mirrored in the /vagrant folder on the Vagrant guest machine (note the leading slash in /vagrant).
 
@@ -89,22 +89,22 @@ If you intend to edit the Archive files using tools on your host machine, then p
 
 If you are going to edit the Archive files directly on the guest virtual machine, you can place them wherever is convenient.
 
-Once you have cloned the repository, add the release version of the Archive upstream so you can keep up to date. 
+Once you have cloned the repository, add the release version of the Archive upstream so you can keep up to date: 
 
   git remote add upstream git://github.com/otwcode/otwarchive.git
   git fetch upstream
 
 === Install Necessary Gems ===
 
-After connecting with '''vagrant ssh''' you want to change into the directory on the vagrant machine that mirrors the directory you just set up:
+After connecting with '''vagrant ssh''' you want to change into the directory on the Vagrant machine that mirrors the directory you just set up:
 
    cd /vagrant/otwarchive/
 
-You will now be in the archive directory with the current master branch checked out. 
+You will now be in the Archive directory with the current master branch checked out. 
 
 ==== Update Ruby and gems ====
 
-IF the archive's version of ruby has changed since the last time the vagrant was updated, you may need to install a new version of ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
+If the Archive's version of Ruby has changed since the last time the Vagrant was updated, you may need to install a new version of Ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
 
   ruby-2.2.5 is not installed
 
@@ -112,7 +112,7 @@ If so, update ruby:
 
   rvm install ruby-2.2.5 # or whatever version is needed
 
-After you update ruby, you will need to install some additional gems:
+After you update Ruby, you will need to install some additional gems:
 
   rvm --default use 2.2.5
   rvm gemset use global 
@@ -123,7 +123,7 @@ After you update ruby, you will need to install some additional gems:
 
 ==== bundle install ====
 
-Once ruby and the gems are all updated if necessary:  
+Once Ruby and the gems are all updated if necessary:  
 
    bundle install
 
