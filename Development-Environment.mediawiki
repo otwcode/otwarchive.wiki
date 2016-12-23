@@ -7,7 +7,7 @@
 * Install version 4.3.8 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
 * Install version 1.5.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
-== Upgrading Vagrant ==
+== Reinstalling Vagrant ==
 
 NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
 
