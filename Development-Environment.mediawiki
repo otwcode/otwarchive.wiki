@@ -1,13 +1,13 @@
 [https://www.vagrantup.com Vagrant] is a tool that allows us to easily create and install a fully-configured development environment.
 
-== System Requirements ==
+= System Requirements =
 
-== Initial Setup ==
+= Initial Setup =
 
 * Install version 4.3.8 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
 * Install version 1.5.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
-=== Upgrading Vagrant ===
+== Upgrading Vagrant ==
 
 NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
 
@@ -15,7 +15,7 @@ NOTE: If you are installing a new Vagrant, completely remove the old one and ins
 
 and then proceed with the below instructions. 
 
-== First Run == 
+= First Run = 
 
 In a command window, make a new directory for the project and in that directory in a command window run:
 
@@ -62,16 +62,7 @@ Now you have downloaded the Vagrant virtual machine, you can connect to it using
 
 This will connect you to the Ubuntu virtual machine as the user "vagrant".
 
-=== Keeping Up To Date (vagrant provision) ===
-
-You can keep your Vagrant install up to date with fixes and improvements by running 
- 
-    vagrant provision
-
-in the same directory as the Vagrantfile, after running '''vagrant up'''. 
-
-
-=== Clone the GitHub Repository ===
+== Clone the GitHub Repository ==
 
 Next, you need to check out a copy of the Archive from GitHub. (If you don't have a GitHub account, [https://github.com/join join GitHub] and then [https://help.github.com/articles/set-up-git install Git on your own computer].)
 
@@ -94,7 +85,7 @@ Once you have cloned the repository, add the release version of the Archive upst
   git remote add upstream git://github.com/otwcode/otwarchive.git
   git fetch upstream
 
-=== Install Necessary Gems ===
+== Install Necessary Gems ==
 
 After connecting with '''vagrant ssh''' you want to change into the directory on the Vagrant machine that mirrors the directory you just set up:
 
@@ -102,7 +93,7 @@ After connecting with '''vagrant ssh''' you want to change into the directory on
 
 You will now be in the Archive directory with the current master branch checked out. 
 
-==== Update Ruby and gems ====
+=== Update Ruby and gems ===
 
 If the Archive's version of Ruby has changed since the last time the Vagrant was updated, you may need to install a new version of Ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
 
@@ -121,7 +112,7 @@ After you update Ruby, you will need to install some additional gems:
   gem install god
   gem install unicorn
 
-==== bundle install ====
+=== bundle install ===
 
 Once Ruby and the gems are all updated if necessary:  
 
@@ -134,15 +125,15 @@ You will see:
    Your bundle is complete!
    Use `bundle show [gemname]` to see where a bundled gem is installed.
 
-=== Copy vagrant specific config files ===
+== Copy vagrant specific config files ==
 
    cp ~/conf/* /vagrant/otwarchive/config/
 
-=== Update your database ===
+== Update your database ==
 
   bundle exec rake db:migrate
 
-=== Start Your Unicorns ===
+== Start Your Unicorns ==
 
 After connecting with '''vagrant ssh''':
 
@@ -162,7 +153,7 @@ copying config database.yml local.yml redis.yml
 vagrant@ubuntu:/vagrant/otwarchive$
 </pre>
 
-=== Cache the Skins ===
+== Cache the Skins ==
 
 In order to have the Archive skins available, you have to cache them. 
 
@@ -174,11 +165,11 @@ In the console paste the command:
 
    Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
 
-=== Filter counts ===
+== Filter counts ==
 
   bundle exec rake Tag:reset_filter_counts
 
-=== Browse the Archive ===
+== Browse the Archive ==
 
 Point your browser to http://127.0.0.1:8081/
 
@@ -196,7 +187,7 @@ If you get a "connection denied" message, you may need to configure VirtualBox t
 
 If you continue to have issues, make sure that your version of VirtualBox matches the version of the Guest Additions installed in the vagrant box (you should be notified when you run vagrant up if it doesn't). If not, download an older version of VirtualBox from their site. 
 
-=== Load Autocomplete Data ===
+== Load Autocomplete Data ==
 
 To load the autocomplete data into redis, you have to use the rake task. After connecting with '''vagrant ssh''':
 
@@ -204,7 +195,16 @@ To load the autocomplete data into redis, you have to use the rake task. After c
 
 This will take some time to complete. You can continue working on the Archive in the meantime.
 
+= Keeping Up To Date (vagrant provision) =
+
+You can keep your Vagrant install up to date with fixes and improvements by running 
+ 
+    vagrant provision
+
+in the same directory as the Vagrantfile, after running '''vagrant up'''. 
+
 = Starting and Stopping the App = 
+
 == Starting ==
 
   start_my_unicorns
