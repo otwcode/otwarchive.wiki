@@ -78,7 +78,9 @@ Now you'll need to fork the otwarchive repository:
 * Go to the [https://github.com/otwcode/otwarchive otwarchive page on GitHub] 
 * [https://help.github.com/articles/fork-a-repo/#fork-an-example-repository Fork the repository] using the "Fork" button in the upper right corner
 
-And now it's time to clone the files from your fork onto your machine so you can work with them. If you intend to edit the Archive files using tools on your host machine, then perform the following step in the folder where you downloaded the Vagrantfile. The files will then be mirrored in the /vagrant folder on the Vagrant guest machine (note the leading slash in /vagrant).
+And now it's time to clone the files from your fork onto your machine so you can work with them. 
+
+If you intend to edit the Archive files using tools on your host machine, then perform the following step in the folder where you downloaded the Vagrantfile. The files will then be mirrored in the /vagrant folder on the Vagrant guest machine (note the leading slash in /vagrant).
 
 
    git clone git@github.com:YOURUSERNAME/otwarchive.git
