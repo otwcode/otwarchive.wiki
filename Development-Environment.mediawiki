@@ -64,7 +64,8 @@ This will connect you to the Ubuntu virtual machine as the user "vagrant".
 
 == Clone the GitHub Repository ==
 
-Next, you need to check out a copy of the Archive from GitHub. (If you don't have a GitHub account, [https://github.com/join join GitHub] and then [https://help.github.com/articles/set-up-git install Git on your own computer].)
+Next, you need to check out a copy of the Archive code from GitHub. (If you don't have a GitHub account, [https://github.com/join join GitHub] and then [https://help.github.com/articles/set-up-git install Git on your own computer].)
+
 
 If you intend to edit the Archive files using tools on your host machine, then perform the following step in the folder where you downloaded the Vagrantfile. The files will then be mirrored in the /vagrant folder on the Vagrant guest machine (note the leading slash in /vagrant).
 
