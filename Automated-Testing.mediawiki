@@ -17,6 +17,7 @@ Writing unit tests makes it easier to catch mistakes before committing them and 
 Resources on writing good tests with RSpec:
 
 * [http://everydayrails.com/2012/03/12/testing-series-intro.html Everyday Rails Testing with RSpec]
+* [http://betterspecs.org Better Specs]
 
 = Integration Tests =
 
