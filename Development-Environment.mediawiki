@@ -19,7 +19,8 @@ and then proceed with the below instructions.
 
 In a command window, make a new directory for the project and in that directory in a command window run:
 
-    vagrant init aooo/ao3_1; vagrant up --provider virtualbox
+    vagrant init aooo/ao3_1 https://media.archiveofourown.org/ao3/new_vagrant/2016-09-13.box; 
+    vagrant up --provider virtualbox
 
 This will download and boot the virtual machine. 
 
