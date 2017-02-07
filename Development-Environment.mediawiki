@@ -97,8 +97,9 @@ If you intend to edit the Archive files using tools on your host machine, then p
 
 If you are going to edit the Archive files directly on the guest virtual machine, you can place them wherever is convenient.
 
-Once you have cloned the repository, add the release version of the Archive upstream so you can keep up to date: 
+Once you have cloned the repository, initialize git and add the release version of the Archive upstream so you can keep up to date: 
 
+  git init
   git remote add upstream git://github.com/otwcode/otwarchive.git
   git fetch upstream
 
