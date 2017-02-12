@@ -183,6 +183,8 @@ In the console paste the command:
 
    Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
 
+Exit console with '''exit'''
+
 == Filter counts ==
 
   bundle exec rake Tag:reset_filter_counts
