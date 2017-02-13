@@ -297,6 +297,18 @@ This will load your Rails console in the development environment. You then need 
 
   Rails.cache.clear
 
+== Stylesheet 404s ==
+
+If you notice the layout on your dev environment does not adjust for smaller screen sizes or if you get an error like the following:
+
+  131 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/25-role-handheld.css"):
+  131 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/26-role-aural.css"):
+  129 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/27-role-print.css"):
+
+You may need to reload the skins:
+
+  rake skins:load_site_skins
+
 = Share Your Work with Others =
 
 * Make sure your Vagrant Archive is started and responding on port 8081 as explained above.
