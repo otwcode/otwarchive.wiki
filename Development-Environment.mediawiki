@@ -170,6 +170,9 @@ copying config database.yml local.yml redis.yml
  
 vagrant@ubuntu:/vagrant/otwarchive$
 </pre>
+== Update the skins from the css ==
+
+   rake skins:load_site_skins
 
 == Cache the Skins ==
 
