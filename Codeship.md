@@ -44,6 +44,7 @@ bash ./script/try_command.sh prompt_memes_c     "bundle exec cucumber -f pro
 bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
 bash ./script/try_command.sh users              "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
 bash ./script/try_command.sh works              "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
+bundle exec rake coveralls:push
     ```
 
 8. Choose "Save Changes" to save your configuration.
