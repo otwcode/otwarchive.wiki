@@ -41,6 +41,7 @@ bash ./script/try_command.sh other_b            "bundle exec cucumber --tags ~@b
 bash ./script/try_command.sh prompt_memes_a     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh prompt_memes_b     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh prompt_memes_c     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/try_command.sh tag_sets "bundle exec cucumber -f progress -r features features/\$TEST_RUN"
 bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh users              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh works              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
