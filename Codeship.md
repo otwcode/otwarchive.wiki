@@ -23,7 +23,7 @@ gem install bundler
 ```
 
 7. On the same page, enter the following under "Configure Test Pipelines" (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
-    ```
+```
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
 bash ./script/try_command.sh rspec "bundle exec rspec spec "
@@ -46,7 +46,7 @@ bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber --tags ~@b
 bash ./script/try_command.sh users              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh works              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bundle exec rake coveralls:push
-    ```
+```
 
 8. Choose "Save Changes" to save your configuration.
 
