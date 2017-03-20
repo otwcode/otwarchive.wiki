@@ -15,7 +15,7 @@ We use [Codeship](https://codeship.com) to run our tests on code we've merged, a
 5. In the "Project Settings" menu, choose "Test Settings."
 
 6. On the "Configure Your Tests" page, delete the suggested commands and enter the following under "Setup Commands": 
-```
+```bash
 RUBY_DEV=$(cat .ruby_version)
 rvm install $RUBY_DEV
 rvm use $RUBY_DEV
@@ -23,7 +23,7 @@ gem install bundler
 ```
 
 7. On the same page, enter the following under "Configure Test Pipelines" (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
-```
+```bash
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
 bash ./script/try_command.sh rspec "bundle exec rspec spec "
