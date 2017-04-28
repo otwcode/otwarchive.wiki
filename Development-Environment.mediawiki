@@ -268,28 +268,9 @@ After connecting with '''vagrant ssh''', to run all tests, use:
 
   run_cucumber
 
-This will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests. This will take a while. Instead, once the system is set up by '''run_cucumber''', you can run individual tests.
+This script will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests.
 
-  # All RSpec tests
-  RAILS_ENV=test bundle exec rspec spec
-  # A specific RSpec test
-  RAILS_ENV=test bundle exec rspec spec/<folder, or folder/filename, or folder/filename:line-number>
-  # All Cucumber tests
-  RAILS_ENV=test bundle exec cucumber features
-  # A specific Cucumber test
-  bundle exec cucumber -f progress -r features features/<folder, or folder/filename, or folder/filename:line-number>
-
-If you need to generate coverage reports for a test run, you can use the '''TEST_LOCAL''' environment variable:
-
-  RAILS_ENV=test TEST_LOCAL=yes bundle exec cucumber -f progress -r features features/my_archive_process.feature
-  # Coverage results will be at coverage/index.html, which can be viewed in a browser
-
-If there are new model/database changes, you will need to recreate the test database, either by running '''run_cucumber''' or these specific commands inside:
-
-  mysql -e "drop database vagrant_test;"
-  mysql -e "create database vagrant_test DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;"
-  bundle exec rake db:schema:load
-  bundle exec rake db:migrate
+This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#running-tests run individual tests].
 
 = Troubleshooting = 
 
