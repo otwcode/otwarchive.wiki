@@ -36,7 +36,7 @@ Resources on writing good tests with Cucumber:
 
 The instructions below are for a local install. If you are using Vagrant, please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#tests the testing instructions on our Vagrant page].
 
-== Prepare the database
+== Prepare the database ==
 
 Before you run the automated tests, you may need to prepare your test database. This is usually only necessary the first time you run tests or after running a migration:
 
@@ -49,7 +49,7 @@ Failing that, you can recreate the test database altogether:
   bundle exec rake db:schema:load
   bundle exec rake db:migrate
 
-== Run tests
+== Run tests ==
 
 * Run all RSpec tests: <code>RAILS_ENV=test bundle exec rspec spec</code>
 * Run a specific RSpec test: <code>RAILS_ENV=test bundle exec rspec spec/my_model_spec.rb</code>
@@ -57,7 +57,7 @@ Failing that, you can recreate the test database altogether:
 * Run a specific Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 
-== Generate coverage
+== Generate coverage ==
 
 If you need to generate coverage reports for a test run, you can use the <code>TEST_LOCAL</code> environment variable:
 
@@ -65,7 +65,7 @@ If you need to generate coverage reports for a test run, you can use the <code>T
 
 Coverage results will be at coverage/index.html, which can be viewed in a browser.
 
-See also [https://github.com/otwcode/otwarchive/wiki/Coveralls the setup guide for Coveralls], if you need to see coverage after the entire test suite.
+You should also check out [https://github.com/otwcode/otwarchive/wiki/Coveralls the setup guide for Coveralls], if you need to generate coverage after the entire test suite.
 
 = Known Test Failures =
 
