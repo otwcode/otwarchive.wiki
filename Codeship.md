@@ -12,9 +12,9 @@ We use [Codeship](https://codeship.com) to run our tests on code we've merged, a
 
 4. Follow [Codeship's instructions to create a new project](https://documentation.codeship.com/general/projects/getting-started/#create-a-project) using your fork of the otwarchive repository.
 
-5. In the "Project Settings" menu, choose "Test Settings."
+5. For the "Configure Project" step, make sure "Select your technology to prepopulate basic commands" is set to "I want to create my own custom commands." 
 
-6. On the "Configure Your Tests" page, delete the suggested commands and enter the following under "Setup Commands": 
+6. Under "Setup Commands," delete the suggested commands and enter the following: 
 ```bash
 RUBY_DEV=$(cat .ruby_version)
 rvm install $RUBY_DEV
@@ -22,7 +22,7 @@ rvm use $RUBY_DEV
 gem install bundler
 ```
 
-7. On the same page, enter the following under "Configure Test Pipelines" (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
+7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
 ```bash
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
@@ -48,6 +48,6 @@ bash ./script/try_command.sh works              "bundle exec cucumber --tags ~@b
 bundle exec rake coveralls:push
 ```
 
-8. Choose "Save Changes" to save your configuration.
+8. Choose "Save and go to dashboard" to save your configuration.
 
 Next time you push to a branch on your repository, Codeship will run your tests!
