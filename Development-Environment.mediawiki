@@ -270,7 +270,7 @@ After connecting with '''vagrant ssh''', to run all tests, use:
 
 This script will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests.
 
-This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#running-tests run individual tests].
+This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
 = Troubleshooting = 
 
