@@ -44,6 +44,11 @@ Before you run the automated tests, you may need to prepare your test database u
 * Run a specific Cucumber test: <code>bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 
+If you need to generate coverage reports for a test run, you can use the TEST_LOCAL environment variable:
+
+  TEST_LOCAL=yes bundle exec cucumber -f progress -r features features/my_archive_process.feature
+  # Coverage results will be at coverage/index.html, which can be viewed in a browser
+
 = Known Test Failures =
 
 Some tests currently fail when run locally, but not in CI, due to environment differences. These include:
