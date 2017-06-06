@@ -63,7 +63,7 @@ __6.__ Configure MySQL.
 
 	cp config/database.example config/database.yml
 
-Edit the `database.yml` file and give it the MySQL userername and password combo you used earlier. Test that your setup is working by running the rake tasks to build the db tables:
+Edit the `database.yml` file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake tasks to build the db tables:
 
 	bundle exec rake db:create:all
 	bundle exec rake db:schema:load
