@@ -23,7 +23,7 @@ These instructions assume you have already [signed up for Coveralls](https://cov
 4. In the "Project Settings" menu, choose "Test Settings."
 
 5. On the "Configure Your Tests" page, under "Configure Test Pipelines," add the following at the bottom of your configuration: 
-    ```
+    ```sh
     bundle exec rake coveralls:push
     ```
 
