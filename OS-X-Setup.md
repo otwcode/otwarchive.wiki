@@ -123,7 +123,7 @@ __10.__ To seed your database and load the site styles, run
 	bundle exec rake work:missing_stat_counters
 	bundle exec rake skins:load_site_skins
 
-You may need to add a persistence_token with a placeholder value to the entries in `admin.yml` and `users.yml`. You may also wish to [[Development Data|create additional admin and user accounts]].
+You may need to add a persistence_token with a placeholder value to the entries in `admin.yml` and `users.yml`. You may also wish to [[create additional admin and user accounts|Development Data]].
 
 __11.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.dev/. Recommended for anybody working on more than one rack app project at a time.
 
