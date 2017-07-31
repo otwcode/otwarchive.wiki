@@ -218,6 +218,10 @@ To load the autocomplete data into redis, you have to use the rake task. After c
 
 This will take some time to complete. You can continue working on the Archive in the meantime.
 
+== Create User and Admin Accounts ==
+
+Refer to [[Development Data]] for help with creating admin and user accounts to use on your development environment.
+
 = Keeping Up To Date (vagrant provision) =
 
 You can keep your Vagrant install up to date with fixes and improvements by running 
