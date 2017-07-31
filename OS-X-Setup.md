@@ -168,10 +168,10 @@ If you receive an error like the following:
 
 You made need to edit your MySQL config settings as described in Anuj Gakhar's ["MySQL Error caused by sql_mode=only_full_group_by" blog post](http://www.anujgakhar.com/2015/12/23/mysql-error-caused-by-sql_modeonly_full_group_by/).
 
-_1._ Copy the default config file:
+__1.__ Copy the default config file:
 
 	sudo cp $(brew --prefix mysql)/support-files/my-default.cnf /etc/my.cnf
 
-_2._ Edit the file to remove to remove `ONLY_FULL_GROUP_BY` and `STRICT_TRANS_TABLES` from `sql_mode` (you may only have one of these):
+__2.__ Edit the file to remove to remove `ONLY_FULL_GROUP_BY` and `STRICT_TRANS_TABLES` from `sql_mode` (you may only have one of these):
 
 	sudo nano /etc/my.cnf
