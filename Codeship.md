@@ -27,6 +27,7 @@ gem install bundler
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
 bash ./script/try_command.sh rspec "bundle exec rspec spec "
+bin/rails db:environment:set RAILS_ENV=test
 bundle exec rake db:drop
 bash ./script/prepare_codeship.sh
 # This rune forces something to succeed. "|| :"
