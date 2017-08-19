@@ -15,6 +15,18 @@ We follow whatever is the most popular convention listed in the [http://github.c
 * Use curly braces for one-line blocks, use <code>do...end</code> for multi-line blocks.
 * If you have any "complicated" arguments to a function, put the parameter list inside parentheses. Stick the opening parenthesis of the parameter list up tight against the name of the method, i.e., <code>Math.sqrt(2 + 2)</code> and not <code>Math.sqrt (2 + 2)</code>.
 
+=== Previewing Hound comments ===
+
+You can check for style violations locally, without waiting until you have a pull request for [http://houndci.com Hound] to look at. You need to install RuboCop:
+
+    gem install rubocop
+
+Then you can run it on any .rb file:
+
+    rubocop -c config/.rubocop.yml app/controllers/works_controller.rb
+
+where [https://github.com/otwcode/otwarchive/blob/master/config/.rubocop.yml config/.rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above rubocop command checks the whole file, while Hound only looks at the lines you change.
+
 == OTW-Specific standards ==
 
 === Front end ===
