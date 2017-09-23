@@ -115,15 +115,15 @@ You will now be in the Archive directory with the current master branch checked 
 
 If the Archive's version of Ruby has changed since the last time the Vagrant was updated, you may need to install a new version of Ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
 
-  ruby-2.2.5 is not installed
+  ruby-2.3.4 is not installed
 
 If so, update Ruby: 
 
-  rvm install ruby-2.2.5 # or whatever version is needed
+  rvm install ruby-2.3.4 # or whatever version is needed
 
 After you update Ruby, you will need to install some additional gems:
 
-  rvm --default use 2.2.5
+  rvm --default use 2.3.4
   rvm gemset use global 
   gem install rvm-capistrano
   gem install bundler
