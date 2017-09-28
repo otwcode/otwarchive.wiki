@@ -56,6 +56,7 @@ Failing that, you can recreate the test database altogether:
 * Run all Cucumber tests: <code>RAILS_ENV=test bundle exec cucumber features</code>
 * Run a specific Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
+* See verbose output: add <code>--format pretty</code> ([https://stackoverflow.com/questions/3232856/cucumber-errors-suppressed-not-displayed-fully more info])
 
 == Generate coverage ==
 
