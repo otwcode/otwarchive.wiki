@@ -276,6 +276,8 @@ This script will set up local settings files required to run tests, recreate the
 
 This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
+If you find that all Cucumber tests are failing immediately, and you see <code>uninitialized constant REDIS_AUTOCOMPLETE</code> in the verbose test output, you can fix it with [https://github.com/otwcode/ao3_vagrant/pull/1/files this change] to <code>redis.yml</code>.
+
 = Troubleshooting = 
 
 == Elasticsearch Problems ==
@@ -307,6 +309,12 @@ If you notice the layout on your dev environment does not adjust for smaller scr
 You may need to reload the skins:
 
   rake skins:load_site_skins
+
+== Mangled JS or CSS files ==
+
+If you are saving JS or CSS files on the host machine and you notice they are being served truncated, or with bad characters, you can fix it by editing <code>/etc/nginx/nginx.conf</code> in the Vagrant machine. 
+
+Change the line that contains <code>sendfile on;</code> to <code>sendfile off;</code>. ([https://stackoverflow.com/questions/12782946/js-and-css-files-in-vagrant-not-properly-encoded-when-saved-outside-of-the-vm source])
 
 = Share Your Work with Others =
 
