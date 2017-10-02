@@ -30,7 +30,7 @@ AD&T Committee Chair(s), AD&T Committee Staff
 '''Role overview and responsibilities:'''
 Coding volunteers work on the otwarchive software that powers the Archive of Our Own. They develop features, fix bugs, and write tests in accordance with priorities set by AD&T staff. To keep up-to-date with these priorities, they participate in chat and review minutes from committee meetings.
 
-Reliable coding volunteers who demonstrate a high level of commitment and wish to have more input and take on more responsibilities may be recruited to committee staff.
+Coders are expected to communicate with chairs regarding their availability and with fellow committee members regarding their progress on coding projects. Reliable coding volunteers who demonstrate a high level of commitment and wish to have more input and take on more responsibilities may be recruited to committee staff.
 
 
 '''Skills, experience, and attributes:'''
