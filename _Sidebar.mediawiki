@@ -13,4 +13,4 @@
 * [[Automated Testing]]
 ** [[Travis-CI]]
 ** [[Codeship]]
-** [[Coveralls]]
+** [[Codecov]]
