@@ -1,6 +1,6 @@
 **Note: This page is a work in progress!**
 
-We use [Codeship](https://codeship.com) to run our tests on code we've merged, and after the tests pass, it sets information to [Coveralls](https://github.com/otwcode/otwarchive/wiki/Coveralls) and deploys the code to our staging environment so we can manually test it. We have it configured to retry feature groups three times if they fail.
+We use [Codeship](https://codeship.com) to run our tests on code we've merged, and after the tests pass, it deploys the code to our staging environment so we can manually test it. We have it configured to retry feature groups three times if they fail.
 
 # How to set up Codeship
 
@@ -47,7 +47,6 @@ bash ./script/try_command.sh tag_sets           "bundle exec cucumber --tags ~@b
 bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh users              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh works              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bundle exec rake coveralls:push
 ```
 
 8. Choose "Save and go to dashboard" to save your configuration.
