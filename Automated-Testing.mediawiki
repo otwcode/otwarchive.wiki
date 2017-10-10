@@ -60,13 +60,9 @@ Failing that, you can recreate the test database altogether:
 
 == Generate coverage ==
 
-If you need to generate coverage reports for a test run, you can use the <code>TEST_LOCAL</code> environment variable:
+Whenever you run a test, coverage results will be at coverage/index.html, which can be viewed in a browser.
 
-  RAILS_ENV=test TEST_LOCAL=yes bundle exec cucumber -f progress -r features features/my_archive_process.feature
-
-Coverage results will be at coverage/index.html, which can be viewed in a browser.
-
-You should also check out [https://github.com/otwcode/otwarchive/wiki/Coveralls the setup guide for Coveralls], if you need to generate coverage after the entire test suite.
+You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Codecov], if you need to generate coverage for the entire test suite.
 
 = Known Test Failures =
 
