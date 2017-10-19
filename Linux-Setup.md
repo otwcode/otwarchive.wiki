@@ -99,7 +99,7 @@ rake1.9.1 db:create:all
 
 (Again, you can omit the version number if your default Ruby version is the right one.)
 
-To start with an empty databse, use
+To start with an empty database, use
 
 ```
 rake db:schema:load
