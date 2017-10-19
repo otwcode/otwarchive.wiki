@@ -103,6 +103,7 @@ To start with an empty databse, use
 
 ```
 rake db:schema:load
+rake db:schema:migrate
 ```
  
 Note: MySQL 5.7 does not support null defaults for primary keys. This means that if your local MySQL version is 5.7 or higher, you'll need to override the default for primary keys, as described in [this StackOverflow link](http://stackoverflow.com/questions/33742967/primary-key-issue-with-creating-tables-in-rails-using-rake-dbmigrate-command-wi). Placing the file in the directory described by that answer (there will not be a preexisting file) should allow the schema load to run without issues.
