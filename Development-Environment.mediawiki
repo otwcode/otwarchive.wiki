@@ -230,6 +230,19 @@ You can keep your Vagrant install up to date with fixes and improvements by runn
 
 in the same directory as the Vagrantfile, after running '''vagrant up'''. 
 
+= Updating Your Checkout =
+
+Vagrant provision won't update your git tree with new upstream data - you'll need to do this yourself. You'll also need to run a few bundle commands after executing the pull operation. This is the general flow for updating your source tree (do this from your vagrant directory):
+    
+    vagrant ssh
+    cd /vagrant/otwarchive
+    git pull upstream master
+    bundle install
+    bundle exec rake db:migrate
+    bundle exec rake After 
+
+Once you've done this, your git tree will be in sync with the upstream otwarchive, and your ready to start your unicorns. 
+
 = Starting and Stopping the App = 
 
 == Starting ==
