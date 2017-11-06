@@ -20,7 +20,7 @@ AD&T Committee Chair(s), AD&T Committee Staff
 
 '''Minimum time requirements:''' Following the initial training period:
 * 4 hours of chat every month
-* 1 pull request every 2 months
+* 1 pull request every 2 months, for an issue of at least moderate difficulty
 
 
 '''Term:'''<br/>
