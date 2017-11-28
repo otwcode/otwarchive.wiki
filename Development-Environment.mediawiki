@@ -291,6 +291,18 @@ This will take a while. Instead, once the system is set up by '''run_cucumber'''
 
 If you find that all Cucumber tests are failing immediately, and you see <code>uninitialized constant REDIS_AUTOCOMPLETE</code> in the verbose test output, you can fix it with [https://github.com/otwcode/ao3_vagrant/pull/1/files this change] to <code>redis.yml</code>.
 
+= Vagrant Snapshots =
+
+After setting up the environment properly, you can run
+
+    vagrant snapshot push
+
+This will save snapshot of the current vagrant VM. You may revert to it using
+
+    vagrant snapshot pop
+
+It can save you the time of recreating the entire VM in case you manage to ruin your working environment.
+
 = Troubleshooting = 
 
 == Elasticsearch Problems ==
