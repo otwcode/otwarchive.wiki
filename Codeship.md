@@ -20,6 +20,8 @@ RUBY_DEV=$(cat .ruby_version)
 rvm install $RUBY_DEV
 rvm use $RUBY_DEV
 gem install bundler
+jdk_switcher home oraclejdk8
+jdk_switcher use oraclejdk8
 ```
 
 7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
