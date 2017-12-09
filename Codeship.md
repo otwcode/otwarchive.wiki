@@ -32,7 +32,8 @@ bash ./script/try_command.sh rspec "bundle exec rspec spec "
 bin/rails db:environment:set RAILS_ENV=test
 bundle exec rake db:drop
 bash ./script/prepare_codeship.sh
-# This rune forces something to succeed. "|| :"
+# Adding "|| :" to the end of a command will force it to succeed,
+# useful for skipping tests
 bash ./script/try_command.sh admins             "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh bookmarks          "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 bash ./script/try_command.sh collections        "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
