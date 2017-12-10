@@ -241,7 +241,7 @@ Vagrant provision won't update your git tree with new upstream data - you'll nee
     bundle exec rake db:migrate
     bundle exec rake After 
 
-Once you've done this, your git tree will be in sync with the upstream otwarchive, and your ready to start your unicorns. 
+Once you've done this, your git tree will be in sync with the upstream otwarchive, and you're ready to start your unicorns.
 
 = Starting and Stopping the App = 
 
