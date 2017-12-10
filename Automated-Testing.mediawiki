@@ -46,8 +46,8 @@ Failing that, you can recreate the test database altogether:
 
   mysql -e "drop database vagrant_test;"
   mysql -e "create database vagrant_test DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;"
-  bundle exec rake db:schema:load
-  bundle exec rake db:migrate
+  RAILS_ENV=test bundle exec rake db:schema:load
+  RAILS_ENV=test bundle exec rake db:migrate
 
 == Run tests ==
 
