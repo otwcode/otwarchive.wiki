@@ -1,11 +1,11 @@
 **Note:** We strongly encourage use of our [[Vagrant package|Development Environment]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
-This guide is intended for people who who want to set up the archive software for development purposes and who are experienced with Linux; i.e. know how to use the package manager and the command line. It was tested on Debian Squeeze; package names might differ sligthly for other Linux distributions.
+This guide is intended for people who who want to set up the archive software for development purposes and who are experienced with Linux; i.e. know how to use the package manager and the command line. It was tested on Debian Squeeze; package names might differ slightly for other Linux distributions.
 
 
 ## Getting the source code
 
-First of all, we need to get the sourcecode; it is located at Github and managed by a version control system which is called git. To download the sourcecode, you need to install a git client. As root, execute
+First of all, we need to get the source code; it is located at GitHub and managed by a version control system which is called git. To download the source code, you need to install a git client. As root, execute
 
 ```
 aptitude install git
@@ -30,7 +30,7 @@ The following packages need to be installed (as root):
 aptitude install git ruby1.9.1 ruby1.9.1-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
 ```
 
-(If your distribution's default Ruby version is 1.9.1 or higher, you can omit the version number and go with whatever your distribution provides. On Debian Squeeze, however, 1.8 is the default and you might not be able to deinstall it if other installed programs depend on it, and 1.9.1 is the latest version. In this case, you have to be careful always to use the right Ruby version, i.e. >= 1.9.1)
+(If your distribution's default Ruby version is 1.9.1 or higher, you can omit the version number and go with whatever your distribution provides. On Debian Squeeze, however, 1.8 is the default and you might not be able to uninstall it if other installed programs depend on it, and 1.9.1 is the latest version. In this case, you have to be careful always to use the right Ruby version, i.e. >= 1.9.1)
 
 (If for some reason your Linux distribution doesn't provide a suitable Ruby version, you'll have to compile Ruby yourself, see _Appendix: Compiling Ruby_.)
 
@@ -76,7 +76,7 @@ bundle install
 
 ## Configuring the archive
 
-As normal user, go to the otwarchive-read-only directory. You should see a file config/database.example, open it with an Editor and save it to `config/database.yml`. At the top of the file there's a line where you should enter the root password you had to choose when installing MySQL; the line should look something like this:
+As normal user, go to the `otwarchive-read-only` directory. You should see a file `config/database.example`, open it with an Editor and save it to `config/database.yml`. At the top of the file there's a line where you should enter the root password you had to choose when installing MySQL; the line should look something like this:
 
 ```
 password: secret
