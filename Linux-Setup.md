@@ -62,7 +62,7 @@ Adjust the path names to your rails and bundler version number; however, 1.9.1 m
 instead of
 
 ```
-  #!/usr/bin/env ruby
+#!/usr/bin/env ruby
 ```
 )
 
@@ -129,7 +129,7 @@ Finally, start Redis (the ampersand will start it as a detached process):
 redis-server &
 ```
 
-Edit 'config/redis.yml' to point to localhost:[the port Redis is running on] for all development instances of Redis.
+Edit `config/redis.yml` to point to localhost:[the port Redis is running on] for all development instances of Redis.
 
 (Note: the Redis process can be killed and the archive will still load; however, it does need an initial local start, or you'll see a controller error on launch.)
 
@@ -143,7 +143,7 @@ sudo apt-get install imagemagick
 
 It can also be [installed from source](http://www.imagemagick.org/script/download.php). 
 
-After install, create a user with username 'lim' using, again, script/create_admin.rb. Run the following commands:
+After install, create a user with username 'lim' using, again, `script/create_admin.rb`. Run the following commands:
 
 ```
 bundle exec rake skins:load_site_skins
@@ -178,7 +178,7 @@ You should see the following output:
 
 You will also likely see errors related to Elasticsearch and Memcached connectivity - both of which are beyond the scope of this page, but neither of which should prevent basic launch.
 
-Now open up a browser and visit http://localhost:3000/, you should see the archive's front page! You can login to your new admin account using the URL http://localhost:3000/admin/login. BTW, most of the archive configuration can be found in config/config.yml, which you should now have copied into config/local.yml.
+Now open up a browser and visit http://localhost:3000/, you should see the archive's front page! You can login to your new admin account using the URL http://localhost:3000/admin/login. BTW, most of the archive configuration can be found in `config/config.yml`, which you should now have copied into `config/local.yml`.
 
 Note that the archive will run in development mode by default. This will give you additional debug information and will cause Rails to reload the source code on every request so that you don't have to restart the archive on code changes. On the downside, it will slow down the archive quite a bit.
 
@@ -206,7 +206,7 @@ rake1.9.1 after
 
 ## Appendix: Compiling Ruby
 
-It's preferable to use Ruby packages that come with your Linux distro, but if for some reason those cause problems (too old, bugs, ...), you'll have to compile Ruby yourself.
+It's preferable to use Ruby packages that come with your Linux distribution, but if for some reason those cause problems (too old, bugs, ...), you'll have to compile Ruby yourself.
 
 Download `ruby-1.9.2-p0.tar.gz` (or whatever the latest version is) from the ruby download page and unpack it:
 
@@ -214,12 +214,12 @@ Download `ruby-1.9.2-p0.tar.gz` (or whatever the latest version is) from the rub
 tar xzfv ruby-1.9.2-p0.tar.gz
 ```
 
-Note that Ruby's makefile doesn't come with an uninstall task, so it's not advisable to install Ruby into the default `/usr` or `/usr/local` directory, as it would be very hard to remove all Ruby files from there. One possibility is to install it locally into you home directory, which has also the advantage that everything can be done as a normal user (i.e. not as root).
+Note that Ruby's Makefile doesn't come with an uninstall task, so it's not advisable to install Ruby into the default `/usr` or `/usr/local` directory, as it would be very hard to remove all Ruby files from there. One possibility is to install it locally into you home directory, which has also the advantage that everything can be done as a normal user (i.e. not as root).
 
 So create a new directory for your final installation (e.g. `/home/rebecca/ruby1.9.2-p0`), change into the unpacked directory and run configure like this:
 
 ```
-./configure --prefix=/home/USERNAME/ruby1.9.2-p0
+./configure --prefix=$HOME/ruby1.9.2-p0
 ```
 
 This ensures that everything (even additional gems) will be installed in the directory you specified, and you can 'uninstall' by simply removing that directory.
@@ -231,7 +231,7 @@ make
 make install
 ```
 
-If the configure or make command fail, you probably need to install additional packages that are needed to build Ruby. One Debian and Ubuntu, you can run
+If the configure or make command fails, you probably need to install additional packages that are needed to build Ruby. One Debian and Ubuntu, you can run
 
 ```
 apt-get build-dep ruby
@@ -249,7 +249,7 @@ ln -s ~/rake1.9.2-p0/bin/ruby ~/bin/rake1.9.2
 ln -s ~/gem1.9.2-p0/bin/ruby ~/bin/gem1.9.2
 ```
 
-Now, if you have `~/bin` in your `$PATH` environment variable, you can just type ruby1.9.2 wherever you are, and you can still access your original Ruby installation by just typing ruby.
+Now, if you have `~/bin` in your `$PATH` environment variable, you can just type `ruby1.9.2` wherever you are, and you can still access your original Ruby installation by just typing `ruby`.
 
 Now you can proceed with the above installation of the archive software, Rails etc. Just follow the advice about non-default Ruby versions. The executable for rails and bundle will end up in in `~/ruby1.9.2-p0/bin/rails` and `~/ruby1.9.2-p0/bin/bundle`.
 
