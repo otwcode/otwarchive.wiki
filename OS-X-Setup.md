@@ -125,7 +125,7 @@ __10.__ To seed your database and load the site styles, run
 
 You may need to add a persistence_token with a placeholder value to the entries in `admin.yml` and `users.yml`. You may also wish to [[create additional admin and user accounts|Development Data]].
 
-__11.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.dev/. Recommended for anybody working on more than one rack app project at a time.
+__11.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
 
 
 __12.__ To set up your test database, run
