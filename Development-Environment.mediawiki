@@ -7,6 +7,19 @@
 * Install version 4.3.8 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox] (Vagrant supports up to 5.1)
 * Install version 1.5.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
+== Changing the used resources ==
+
+In the folder with your Vagrantfile, edit the Vagrantfile as follows:
+
+  Vagrant.configure(2) do |config|
+    config.vm.provider "virtualbox" do |vb|
+      vb.customize ["modifyvm", :id, "--memory", "4096"]
+      vb.customize ["modifyvm", :id, "--cpus", "2"]
+    end
+  end
+
+This for example would change the resource usage to 4GB and 2 cores.
+
 == Reinstalling Vagrant ==
 
 NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
