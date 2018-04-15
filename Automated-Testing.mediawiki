@@ -83,6 +83,8 @@ Other tests fail intermittently, particularly when run on Travis:
 ** <code>cucumber features/other_b/series.feature:7</code> # Scenario: Three ways to add a work to a series
 ** <code>cucumber features/other_b/series.feature:96</code> # Scenario: Three ways to add a work to a series: a user with more than one pseud
 ** <code>cucumber features/other_b/subscriptions_fandoms.feature:57</code> # Scenario: Author of anonymous work is not shown in feed
+* Tags and Wrangling
+** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
 * Users
 ** <code>cucumber features/users/user_dashboard.feature:70</code> # Scenario: When a user has more works, series, or bookmarks than the maximum displayed on dashboards (5), the "Recent" listbox for that type of item should contain a link to that user's page for that type of item (e.g. Works (6), Bookmarks (10)). The link should go to the user's works, series, or bookmarks page. That link should not exist for any pseuds belonging to that user until the pseud has 5 or more works/series/bookmarks, and then the pseud's link should go to the works/series/bookmarks page for that pseud.
 
