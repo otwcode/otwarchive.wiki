@@ -39,8 +39,8 @@ Only official AO3 volunteers can do this. If you would like to work on an issue 
 When coding, always include the reference of the issue you are working on in the commit messages, e.g.:
 
 ```
-AO3-98999 - Fixed work skin
-AO3-98999 - Refactored work.rb
+AO3-98999 Fixed work skin
+AO3-98999 Refactored work.rb
 ```
 
 ### Merge messages
