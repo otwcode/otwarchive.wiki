@@ -7,12 +7,13 @@ A lot of these standards are enforced by Rails and its automatic generation, whi
 We follow whatever is the most popular convention listed in the [http://github.com/styleguide/ruby Ruby Styleguide].
 
 * 2 space indents
+* Double quotes for strings
 * Generally minimize parentheses and brackets
 * CONSTANTS_USE_UPPER_CASE
 * ClassesUsePascalCase
 ** Note: Acronyms should be kept capitalized: <code>MyXMLClass</code> not <code>MyXmlClass</code>
 * methods, local_variables, @instance_variables, and @@class_variables all use_lower_case_and_underscores
-* Use curly braces for one-line blocks, use <code>do...end</code> for multi-line blocks.
+* Use curly braces for one-line blocks and <code>do...end</code> for multi-line blocks.
 * If you have any "complicated" arguments to a function, put the parameter list inside parentheses. Stick the opening parenthesis of the parameter list up tight against the name of the method, i.e., <code>Math.sqrt(2 + 2)</code> and not <code>Math.sqrt (2 + 2)</code>.
 
 === Previewing Hound comments ===
@@ -71,7 +72,7 @@ end
 == Database standards ==
 
 * All database access should go through Rails and the ActiveRecord models it uses, unless raw SQL is absolutely required.
-* A Rails ActiveRecord model corresponds to a table in the database. Every model name should be a singular noun (eg "User" or "Work"), and the corresponding table in the database should be a plural noun (eg "users" or "works"). Use the automatic Rails generators and they will handle this for you! 
+* A Rails ActiveRecord model corresponds to a table in the database. Every model name should be a singular noun (e.g. "User" or "Work"), and the corresponding table in the database should be a plural noun (e.g. "users" or "works"). Use the automatic Rails generators and they will handle this for you! 
 * We will generally use the term "model" here since you'll be working primarily in Rails. You only need to think about tables if you actually have to manually do work on the database through MySQL. 
 * Tables which exist solely to join two other tables together are named for the concept or for both tables (an underscore separates words, only the last word should be plural). Mostly you will not need to create these kinds of tables yourself because Rails hides them from you invisibly using the <code>has_many</code>, <code>has_one</code>, and <code>belongs_to</code> types of relationships. 
 * Every table will have a numeric column named <code>id</code> as its primary key. 
