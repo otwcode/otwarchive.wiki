@@ -16,6 +16,8 @@ We follow whatever is the most popular convention listed in the [http://github.c
 * Use curly braces for one-line blocks and <code>do...end</code> for multi-line blocks.
 * If you have any "complicated" arguments to a function, put the parameter list inside parentheses. Stick the opening parenthesis of the parameter list up tight against the name of the method, i.e., <code>Math.sqrt(2 + 2)</code> and not <code>Math.sqrt (2 + 2)</code>.
 
+Refer to the [[Automated Testing]] page for test-specific standards.
+
 === Previewing Hound comments ===
 
 You can check for style violations locally, without waiting until you have a pull request for [http://houndci.com Hound] to look at. You need to install RuboCop:
