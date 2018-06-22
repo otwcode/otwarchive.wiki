@@ -35,22 +35,13 @@ For issues which do not involve development or don't require a release to the li
 Only official AO3 volunteers can do this. If you would like to work on an issue which is not already logged in JIRA, please email otw-coders@transformativeworks.org, explaining the problem you want to solve and how you intend to go about it. If it sounds like something we want to integrate to the Archive, we will create an issue and you can start work.
 
 ## "Smart" commits
-### Commit messages
-When coding, always include the reference of the issue you are working on in the commit messages, e.g.:
+
+When coding, always include the number of the issue you are working on in the commit messages, e.g.:
 
 ```
-AO3-98999 Fixed work skin
-AO3-98999 Refactored work.rb
+AO3-98999 Fix work skin
+AO3-98999 Refactor work.rb
 ```
-
-### Merge messages
-When merging a pull request, amend the default commit message to the following format: `<issue number> #merged`, for example:
-
-```
-AO3-98999 #merged
-```
-
-This will add a link to the merge commit in the JIRA issue and also set its status to Merged.
 
 ## AD&T Instructions
 Enabling the connection to GitHub
