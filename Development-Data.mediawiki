@@ -16,6 +16,7 @@ If you'd like to make it possible to create user accounts through your dev envir
 
   setting = AdminSetting.first
   setting.account_creation_enabled = true
+  setting.last_updated_by = 1
   setting.save
 
 A "Create an Account!" link should now appear on your dev environment's homepage, or you can visit the new user path directly: /users/new.
