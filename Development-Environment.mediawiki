@@ -231,6 +231,12 @@ To load the autocomplete data into redis, you have to use the rake task. After c
 
 This will take some time to complete. You can continue working on the Archive in the meantime.
 
+You will also need to modify ~/conf/redis.yml to include the following: 
+   redis_autocomplete:
+     test: 127.0.0.1:6398
+     development: 127.0.0.1:6379
+     production: redis.ao3.org:6379
+
 == Create User and Admin Accounts ==
 
 Refer to [[Development Data]] for help with creating admin and user accounts to use on your development environment.
