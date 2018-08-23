@@ -156,9 +156,15 @@ You will see:
    Your bundle is complete!
    Use `bundle show [gemname]` to see where a bundled gem is installed.
 
-== Copy vagrant specific config files ==
+== Copy Vagrant specific config files ==
 
    cp ~/conf/* /vagrant/otwarchive/config/
+
+You will also need to modify ~/conf/redis.yml to include the following: 
+   redis_autocomplete:
+     test: 127.0.0.1:6398
+     development: 127.0.0.1:6379
+     production: redis.ao3.org:6379
 
 == Update your database ==
 
@@ -230,12 +236,6 @@ To load the autocomplete data into redis, you have to use the rake task. After c
    bundle exec rake autocomplete:load_data
 
 This will take some time to complete. You can continue working on the Archive in the meantime.
-
-You will also need to modify ~/conf/redis.yml to include the following: 
-   redis_autocomplete:
-     test: 127.0.0.1:6398
-     development: 127.0.0.1:6379
-     production: redis.ao3.org:6379
 
 == Create User and Admin Accounts ==
 
