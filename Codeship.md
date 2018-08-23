@@ -31,7 +31,10 @@ jdk_switcher use oraclejdk8
 # each stage is useful.
 export RAILS_ENV=test
 bash ./script/prepare_codeship.sh
-bash ./script/try_command.sh rspec "bundle exec rspec spec "
+# bash ./script/try_command.sh rspec "bundle exec rspec spec"
+bash ./script/try_command.sh rspec "bundle exec rspec spec/controllers"
+bash ./script/try_command.sh rspec "bundle exec rspec spec/miscellaneous"
+bash ./script/try_command.sh rspec "bundle exec rspec spec/models"
 bin/rails db:environment:set RAILS_ENV=test
 bundle exec rake db:drop
 bash ./script/prepare_codeship.sh
