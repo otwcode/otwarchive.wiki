@@ -158,13 +158,20 @@ You will see:
 
 == Copy Vagrant specific config files ==
 
-   cp ~/conf/* /vagrant/otwarchive/config/
+You will need to modify ~/conf/redis.yml to include the following: 
 
-You will also need to modify ~/conf/redis.yml to include the following: 
-   redis_autocomplete:
-     test: 127.0.0.1:6398
-     development: 127.0.0.1:6379
-     production: redis.ao3.org:6379
+ redis_autocomplete:
+   test: 127.0.0.1:6398
+   development: 127.0.0.1:6379
+   production: redis.ao3.org:6379
+
+and ~/conf/local.yml to include:
+
+ ES_URL: 'http://127.0.0.1:9204'
+
+Then:
+
+ cp ~/conf/* /vagrant/otwarchive/config/
 
 == Update your database ==
 
