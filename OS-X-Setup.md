@@ -59,6 +59,8 @@ __5.__ `cd` to the project directory. You're now looking at a typical Rails app.
 	rbenv rehash
 	bundle install
 
+If you find that bundle install fails when installing MySQL2, you may have installed a newer and incompatible version of MySQL, such as version 8.x. Try installing v5.6.x. 
+
 __6.__ Configure MySQL.
 
 	cp config/database.example config/database.yml
