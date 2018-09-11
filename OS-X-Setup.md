@@ -71,7 +71,7 @@ Edit the `database.yml` file and give it the MySQL username and password combo y
 	bundle exec rake db:schema:load
 	bundle exec rake db:migrate	
 
-__7.__ Configure redis.
+__7.__ Configure Redis.
 
 	cp config/redis.example config/redis.yml
 	
@@ -127,10 +127,17 @@ __10.__ To seed your database and load the site styles, run
 
 You may also wish to [[create additional admin and user accounts|Development Data]].
 
-__11.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
+__11.__ To create your Elasticsearch indexes (and fill them with data), run the tasks in [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
+
+	bundle exec rake search:index_tags
+	bundle exec rake search:index_works
+	bundle exec rake search:index_pseuds
+	bundle exec rake search:index_bookmarks
+
+__12.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
 
 
-__12.__ To set up your test database, run
+__13.__ To set up your test database, run
 
 	bundle exec rake db:test:prepare
 
