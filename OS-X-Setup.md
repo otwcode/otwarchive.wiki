@@ -21,7 +21,7 @@ If running `ruby -v` does not return the Ruby version you have set, you may stil
 
 __3.__ Install git and some other software prerequisites:
 
-	brew install git imagemagick redis mysql@5.6 elasticsearch
+	brew install git imagemagick redis mysql@5.7 elasticsearch
 	brew tap homebrew/cask
 	brew cask install phantomjs
 
