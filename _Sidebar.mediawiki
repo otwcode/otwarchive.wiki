@@ -11,6 +11,6 @@
 ** [[Coding Standards]]
 ** [[Commit Policy]]
 * [[Automated Testing]]
-** [[Travis-CI]]
+** [[Travis CI]]
 ** [[Codeship]]
 ** [[Codecov]]
