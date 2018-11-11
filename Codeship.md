@@ -16,7 +16,7 @@ We use [Codeship](https://codeship.com) to run our tests on code we've merged, a
 
 6. Under "Setup Commands," delete the suggested commands and enter the following: 
 ```bash
-RUBY_DEV=$(cat .ruby_version)
+RUBY_DEV=$(cat .ruby-version)
 rvm install $RUBY_DEV
 rvm use $RUBY_DEV
 gem install bundler
