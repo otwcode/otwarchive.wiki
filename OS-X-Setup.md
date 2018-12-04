@@ -73,7 +73,10 @@ Edit the `database.yml` file and give it the MySQL username and password combo y
 	bundle exec rake db:schema:load
 	bundle exec rake db:migrate
 
-Note: if you're getting an error on `schema:load`, you may need to comment out `factory_girl` and `factory_girl_rails` in the Gemfile, bundle, and try running `bundle exec rake db:schema:load` again.
+**Note:** if you're getting an error on `schema:load`, you may need to either:
+* Comment out `factory_girl` and `factory_girl_rails` in the Gemfile, bundle, and try running `bundle exec rake db:schema:load` again.
+* Or, if getting `No such file or directory: redis.yml` Run **Step 7.** first, `cp config/redis.example config/redis.yml` then try running `bundle exec rake db:schema:load` again.
+
 
 __7.__ Configure Redis.
 
