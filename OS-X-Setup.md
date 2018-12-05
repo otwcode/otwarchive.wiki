@@ -190,6 +190,15 @@ __1.__ Copy the default config file:
 
 	sudo cp $(brew --prefix mysql)/support-files/my-default.cnf /etc/my.cnf
 
+If `my-default.cnf` is missing, try: 
+
+	sudo cp /usr/local/etc/my.cnf /etc/my.cnf
+
 __2.__ Edit the file to remove to remove `ONLY_FULL_GROUP_BY` and `STRICT_TRANS_TABLES` from `sql_mode` (you may only have one of these):
 
 	sudo nano /etc/my.cnf
+
+Example addition to `my.cnf`:
+`sql_mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION`
+
+__3.__ After updating `my.cnf`, restart your mysql server.
