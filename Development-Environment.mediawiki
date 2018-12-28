@@ -161,8 +161,8 @@ You will see:
 You will need to modify ~/conf/redis.yml to include the following: 
 
  redis_autocomplete:
-   test: 127.0.0.1:6398
-   development: 127.0.0.1:6379
+   test: 127.0.0.1:6381
+   development: 127.0.0.1:6381
    production: redis.ao3.org:6379
 
 and ~/conf/local.yml to include:
@@ -314,8 +314,6 @@ After connecting with '''vagrant ssh''', to run all tests, use:
 This script will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests.
 
 This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
-
-If you find that all Cucumber tests are failing immediately, and you see <code>uninitialized constant REDIS_AUTOCOMPLETE</code> in the verbose test output, you can fix it with [https://github.com/otwcode/ao3_vagrant/pull/1/files this change] to <code>redis.yml</code>.
 
 = Vagrant Snapshots =
 
