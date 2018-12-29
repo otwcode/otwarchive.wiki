@@ -335,13 +335,11 @@ If your Vagrant copy of Elasticsearch has problems and the Archive can't connect
 
 After connecting with '''vagrant ssh''':
 
-  sudo /etc/init.d/elasticsearch restart
+ systemctl restart elasticsearch-6
 
-During the Elasticsearch upgrade, you can pick a version:
+Older Elasticsearch processes can be stopped to avoid using up memory. You can check which ones are running:
 
-  systemctl restart elasticsearch-1
-  systemctl restart elasticsearch-5
-  systemctl restart elasticsearch-6
+ systemctl status elasticsearch*
 
 == Clear Memcached ==
 
