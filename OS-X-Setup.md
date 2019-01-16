@@ -32,6 +32,10 @@ Follow the brew startup instructions for redis, Elasticsearch, and MySQL -- just
 	Or, if you don't want/need a background service you can just run:
   	redis-server /usr/local/etc/redis.conf
 
+
+        If you haven't already installed mysql, you need
+        brew install mysql
+        before you launchd start mysql
 	To have launchd start mysql now and restart at login:
   	brew services start mysql
 	Or, if you don't want/need a background service you can just run:
