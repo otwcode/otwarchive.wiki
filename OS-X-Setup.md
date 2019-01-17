@@ -19,27 +19,27 @@ Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv
 
 If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.12-sierra#ruby).
 
-__3.__ Install git and some other software prerequisites:
+__3.__ Install git and some other software prerequisites (Redis, Elasticsearch, MySQL, etc.):
 
 	brew install git imagemagick redis mysql@5.7 elasticsearch
 	brew tap homebrew/cask
 	brew cask install phantomjs
 
-Follow the brew startup instructions for redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
+Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
 
-	To have launchd start redis now and restart at login:
+	# To have launchd start redis now and restart at login:
   	brew services start redis
-	Or, if you don't want/need a background service you can just run:
+	# Or, if you don't want/need a background service you can just run:
   	redis-server /usr/local/etc/redis.conf
 
-	To have launchd start mysql now and restart at login:
+	# To have launchd start mysql now and restart at login:
   	brew services start mysql
-	Or, if you don't want/need a background service you can just run:
+	# Or, if you don't want/need a background service you can just run:
   	mysql.server start
 
-	To start elasticsearch:
+	# To start elasticsearch:
   	brew services start elasticsearch
-	Or, if you don't want/need a background service you can just run:
+	# Or, if you don't want/need a background service you can just run:
   	elasticsearch
 
 Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
