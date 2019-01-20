@@ -1,3 +1,5 @@
+Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines].
+
 = Scary Legal Stuff = 
 
 * Please be aware that any code you commit to our projects becomes the property of the OTW and will be licensed under [http://creativecommons.org/licenses/GPL/2.0/ The GNU General Public License]). No take-backs. :) Don't commit code if you're not willing for it to be shared forever! 
@@ -13,6 +15,7 @@
 * Make sure that you are committing only the files you need.
 * Make sure your code matches the [[Coding Standards]].
 * Send in your code as a pull request on GitHub.
+** Make sure to use the template provided!
 
 = Commit Steps =
 
