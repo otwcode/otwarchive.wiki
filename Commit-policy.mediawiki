@@ -32,7 +32,7 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
    bundle exec rspec spec
 
 * When submitting the pull request, include the issue number in the subject line and a link to the JIRA issue in your comment.
-** The JIRA issue will update automatically (within an hour) when you submit a pull request to the otwcode/otwarchive repo. If this doesn't happen for some reason, set the issue manually to "Pull Request Submitted" (in the '''Workflow''' dropdown on the issue) and its status should change to In Review.
+** If you set the JIRA issue status to In Progress when you started worked, it will automatically update to In Review within an hour of your pull request submission. If this doesn't happen or you've forgotten to set the issue to In Progress, set the issue manually to In Review.
 
 * Do something nice for yourself! :)
 
