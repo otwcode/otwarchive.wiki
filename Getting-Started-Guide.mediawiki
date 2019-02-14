@@ -9,7 +9,7 @@ First, you'll need to set up a copy of the otwarchive software. The easiest way 
 
 You will need a good text editor on your computer to edit the code. There are many freeware and cheap options:
 * '''Linux:''' gedit, kedit (both free, already installed in most cases)
-* '''Mac OS X:''' [http://www.barebones.com/products/textwrangler/ TextWrangler] (free), [http://macromates.com/ TextMate] (~$60)
+* '''Mac OS X:''' [http://www.barebones.com/products/bbedit/ BBEdit] (~$50, free option), [http://macromates.com/ TextMate] (~$60)
 * '''Windows:''' [https://notepad-plus-plus.org Notepad++] (free)
 * '''All Platforms:''' [http://www.sublimetext.com/ Sublime Text] (free never-ending trial, $70 to get rid of license reminder)
 * '''All Platforms:''' Official OTW volunteers can also use the Archive's OpenSource license for [https://www.jetbrains.com/ruby/ JetBrains' RubyMine], a full-fledged IDE which allows you to debug code, manage remote repositories and Git, all from within one package.
@@ -41,4 +41,4 @@ There are also a variety of resources that can help you familiarize (or re-famil
 
 = Submitting code =
 
-If you're ready to write and submit some code, don't forget to adhere to our [[coding standards]] and review our [[commit policy]].
+If you're ready to write and submit some code, don't forget to adhere to our [[coding standards]] and review our [[commit policy]] and [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines].
