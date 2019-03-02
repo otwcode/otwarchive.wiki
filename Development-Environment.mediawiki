@@ -2,38 +2,16 @@
 
 = System Requirements =
 
-= Initial Setup =
+* Version 2.2.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant] with  [https://www.virtualbox.org/wiki/Downloads VirtualBox]
 
-* Install version 4.3.8 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox] (Vagrant supports up to 5.1)
-* Install version 1.5.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
-
-== Changing the used resources ==
-
-In the folder with your Vagrantfile, edit the Vagrantfile as follows:
-
-  Vagrant.configure(2) do |config|
-    config.vm.provider "virtualbox" do |vb|
-      vb.customize ["modifyvm", :id, "--memory", "4096"]
-      vb.customize ["modifyvm", :id, "--cpus", "2"]
-    end
-  end
-
-This for example would change the resource usage to 4GB and 2 cores.
-
-== Reinstalling Vagrant ==
-
-NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
-
-   vagrant destroy
-
-and then proceed with the below instructions. 
+See [Changing the used resources] at the end of this post for instructions on allocating more resources to the AO3 Vagrant image once it's set up
 
 = First Run = 
 
 In a command window, make a new directory for the project and in that directory in a command window run:
 
-    vagrant init aooo/ao3_1 
-    vagrant up --provider virtualbox
+    vagrant init aooo/ao3_1 --box-version=0.0.8
+    vagrant up
 
 This will download and boot the virtual machine. 
 
@@ -88,13 +66,11 @@ First, if you're new to Git and GitHub:
 
 Now you'll need to fork the otwarchive repository:
 
-
 * Make sure you are logged in to GitHub 
 * Go to the [https://github.com/otwcode/otwarchive otwarchive page on GitHub] 
 * [https://help.github.com/articles/fork-a-repo/#fork-an-example-repository Fork the repository] using the "Fork" button in the upper right corner
 
 And now it's time to clone the files from your fork onto your machine so you can work with them. 
-
 
 If you intend to edit the Archive files using tools on your host machine, then perform the following step in the folder where you downloaded the Vagrantfile. The files will then be mirrored in the /vagrant folder on the Vagrant guest machine (note the leading slash in /vagrant).
 
@@ -377,3 +353,26 @@ Change the line that contains <code>sendfile on;</code> to <code>sendfile off;</
 * Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]
 ** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others
 ** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable Systems to troubleshoot problems on your box
+
+= Vagrant resources and other tasks =
+
+== Changing the used resources ==
+
+In the folder with your Vagrantfile, edit the Vagrantfile as follows:
+
+  Vagrant.configure(2) do |config|
+    config.vm.provider "virtualbox" do |vb|
+      vb.customize ["modifyvm", :id, "--memory", "4096"]
+      vb.customize ["modifyvm", :id, "--cpus", "2"]
+    end
+  end
+
+This for example would change the resource usage to 4GB and 2 cores.
+
+== Reinstalling Vagrant ==
+
+NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
+
+   vagrant destroy
+
+and then proceed with the below instructions. 
