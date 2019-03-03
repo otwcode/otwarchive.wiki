@@ -2,9 +2,12 @@
 
 = System Requirements =
 
-* Version 2.2.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant] with  [https://www.virtualbox.org/wiki/Downloads VirtualBox]
+* Version 5.2.0 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
+* Version 2.2.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
-See [Changing the used resources] at the end of this post for instructions on allocating more resources to the AO3 Vagrant image once it's set up
+*Warning* On Windows, VirtualBox requires Hyper-V to be turned off. However, Hyper-V is required by Docker, so if you are using Docker, you may find you have to [https://superuser.com/a/643650 turn Hyper-V off manually and reboot].
+
+See [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Vagrant_resources_and_other_tasks Changing the used resources] at the end of this post for instructions on allocating more resources to the AO3 Vagrant image once it's set up
 
 = First Run = 
 
