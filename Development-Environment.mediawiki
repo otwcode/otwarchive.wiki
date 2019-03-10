@@ -15,17 +15,20 @@ Make a new directory for the project.
 All commands in the setup section will be run inside this directory.
 In the end, your directory structure should look like this:
 
- otwarchive_vagrant/   <-- the project directory, you can name it whatever
- ├── otwarchive/       <-- a clone of your fork of the GitHub repository
- │   ├── app/
- │   ├── config/
- │   ├── db/
- │   └── ...
- └── Vagrantfile       <-- created by 'vagrant init'
+<pre>
+otwarchive_vagrant/   <-- the project directory, you can name it whatever
+├── otwarchive/       <-- a clone of your fork of the GitHub repository
+│   ├── app/
+│   ├── config/
+│   ├── db/
+│   └── ...
+└── Vagrantfile       <-- created by 'vagrant init'
+</pre>
 
 == Create the virtual machine ==
 
 In a terminal, create a Vagrantfile:
+
 <pre>
 cd otwarchive_vagrant
 vagrant init aooo/ao3_1 --box-version=0.0.8
@@ -34,58 +37,64 @@ vagrant init aooo/ao3_1 --box-version=0.0.8
 You can edit this file to give your development environment more computing resources,
 for example, 4GB and 2 cores:
 
- Vagrant.configure(2) do |config|
-   config.vm.provider "virtualbox" do |vb|
-     vb.customize ["modifyvm", :id, "--memory", "4096"]
-     vb.customize ["modifyvm", :id, "--cpus", "2"]
-   end
+<pre>
+Vagrant.configure(2) do |config|
+ config.vm.provider "virtualbox" do |vb|
+   vb.customize ["modifyvm", :id, "--memory", "4096"]
+   vb.customize ["modifyvm", :id, "--cpus", "2"]
  end
+end
+</pre>
 
 Download and boot the machine:
 
- vagrant up
+<pre>
+vagrant up
+</pre>
 
 '''Note:''' The download can take a long time -- make sure to set your computer not to go to sleep or the download will be interrupted.
 
 The output will look like:
 
- Bringing machine 'default' up with 'virtualbox' provider...
- ==> default: Importing base box 'aooo/ao3_1'...
- ==> default: Matching MAC address for NAT networking...
- ==> default: Checking if box 'aooo/ao3_1' version '0.0.8' is up to date...
- ==> default: Setting the name of the VM: otwarchive_vagrant_default_1552239500513_47299
- ==> default: Clearing any previously set network interfaces...
- ==> default: Preparing network interfaces based on configuration...
-     default: Adapter 1: nat
- ==> default: Forwarding ports...
-     default: 8208 (guest) => 8080 (host) (adapter 1)
-     default: 7000 (guest) => 7000 (host) (adapter 1)
-     default: 9091 (guest) => 9091 (host) (adapter 1)
-     default: 8201 (guest) => 8021 (host) (adapter 1)
-     default: 1025 (guest) => 1025 (host) (adapter 1)
-     default: 22 (guest) => 2222 (host) (adapter 1)
- ==> default: Running 'pre-boot' VM customizations...
- ==> default: Booting VM...
- ==> default: Waiting for machine to boot. This may take a few minutes...
-     default: SSH address: 127.0.0.1:2222
-     default: SSH username: vagrant
-     default: SSH auth method: private key
-     default: Warning: Connection reset. Retrying...
-     default: Warning: Connection aborted. Retrying...
-     default: Warning: Remote connection disconnect. Retrying...
-     default: Warning: Connection aborted. Retrying...
-     default: Warning: Connection reset. Retrying...
-     default:
-     default: Vagrant insecure key detected. Vagrant will automatically replace
-     default: this with a newly generated keypair for better security.
-     default:
-     default: Inserting generated public key within guest...
-     default: Removing insecure key from the guest if its present...
-     default: Key inserted! Disconnecting and reconnecting using new SSH key...
- ==> default: Machine booted and ready!
- ==> default: Checking for guest additions in VM...
- ==> default: Mounting shared folders...
-     default: /vagrant => C:/Users/red/Documents/otwarchive_vagrant
+<pre>
+Bringing machine 'default' up with 'virtualbox' provider...
+==> default: Importing base box 'aooo/ao3_1'...
+==> default: Matching MAC address for NAT networking...
+==> default: Checking if box 'aooo/ao3_1' version '0.0.8' is up to date...
+==> default: Setting the name of the VM: otwarchive_vagrant_default_1552239500513_47299
+==> default: Clearing any previously set network interfaces...
+==> default: Preparing network interfaces based on configuration...
+    default: Adapter 1: nat
+==> default: Forwarding ports...
+    default: 8208 (guest) => 8080 (host) (adapter 1)
+    default: 7000 (guest) => 7000 (host) (adapter 1)
+    default: 9091 (guest) => 9091 (host) (adapter 1)
+    default: 8201 (guest) => 8021 (host) (adapter 1)
+    default: 1025 (guest) => 1025 (host) (adapter 1)
+    default: 22 (guest) => 2222 (host) (adapter 1)
+==> default: Running 'pre-boot' VM customizations...
+==> default: Booting VM...
+==> default: Waiting for machine to boot. This may take a few minutes...
+    default: SSH address: 127.0.0.1:2222
+    default: SSH username: vagrant
+    default: SSH auth method: private key
+    default: Warning: Connection reset. Retrying...
+    default: Warning: Connection aborted. Retrying...
+    default: Warning: Remote connection disconnect. Retrying...
+    default: Warning: Connection aborted. Retrying...
+    default: Warning: Connection reset. Retrying...
+    default:
+    default: Vagrant insecure key detected. Vagrant will automatically replace
+    default: this with a newly generated keypair for better security.
+    default:
+    default: Inserting generated public key within guest...
+    default: Removing insecure key from the guest if its present...
+    default: Key inserted! Disconnecting and reconnecting using new SSH key...
+==> default: Machine booted and ready!
+==> default: Checking for guest additions in VM...
+==> default: Mounting shared folders...
+    default: /vagrant => C:/Users/red/Documents/otwarchive_vagrant
+</pre>
 
 == Clone the GitHub repository ==
 
@@ -103,28 +112,36 @@ You need to fork the otwarchive repository:
 
 Finally, clone your new fork onto your machine.
 
- cd otwarchive_vagrant
- git clone git@github.com:YOURUSERNAME/otwarchive.git
+<pre>
+cd otwarchive_vagrant
+git clone git@github.com:YOURUSERNAME/otwarchive.git
+</pre>
 
 The output will look like:
 
- Cloning into 'otwarchive'...
- remote: Reusing existing pack: 78163, done.
- remote: Counting objects: 15, done.
- remote: Compressing objects: 100% (12/12), done.
- remote: Total 78178 (delta 5), reused 7 (delta 3)
- Receiving objects: 100% (78178/78178), 41.37 MiB | 745 KiB/s, done.
- Resolving deltas: 100% (56038/56038), done.
+<pre>
+Cloning into 'otwarchive'...
+remote: Reusing existing pack: 78163, done.
+remote: Counting objects: 15, done.
+remote: Compressing objects: 100% (12/12), done.
+remote: Total 78178 (delta 5), reused 7 (delta 3)
+Receiving objects: 100% (78178/78178), 41.37 MiB | 745 KiB/s, done.
+Resolving deltas: 100% (56038/56038), done.
+</pre>
 
 Add a reference to the original, or upstream, repository,
 [so you can get new changes to your fork](https://help.github.com/en/articles/fork-a-repo#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository):
 
- cd otwarchive
- git remote add upstream git://github.com/otwcode/otwarchive.git
+<pre>
+cd otwarchive
+git remote add upstream git://github.com/otwcode/otwarchive.git
+</pre>
 
 Now you can connect to your virtual machine (as the default user "vagrant") by running:
 
- vagrant ssh
+<pre>
+vagrant ssh
+</pre>
 
 By default, Vagrant will share your project directory (the directory with the Vagrantfile)
 on the host machine to <code>/vagrant</code> on the virtual machine.
