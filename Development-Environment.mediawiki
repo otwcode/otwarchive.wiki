@@ -104,14 +104,13 @@ If you're new to Git and GitHub:
 * '''[https://help.github.com/articles/set-up-git Install Git on your own computer]''' following GitHub's instructions for your operating system
 ** If you're on Windows, you may want to [https://help.github.com/desktop/guides/getting-started/basic-settings/#platform-windows set up your GitHub client] to use Git Bash as your default shell
 
-
-You need to fork the otwarchive repository:
+<p>You need to fork the otwarchive repository:</p>
 
 * Make sure you are logged in to GitHub
 * Go to the [https://github.com/otwcode/otwarchive otwarchive repository on GitHub]
 * [https://help.github.com/articles/fork-a-repo/#fork-an-example-repository Fork the repository] using the "Fork" button in the upper right corner
 
-Clone your new fork onto your machine.
+<p>Clone your new fork onto your machine.</p>
 
 <pre>
 cd otwarchive_vagrant
