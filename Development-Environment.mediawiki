@@ -4,7 +4,7 @@
 
 = System requirements =
 
-* Version 5.2.0 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
+* Version 6.0.0 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
 * Version 2.2.0 or greater of [http://www.vagrantup.com/downloads.html Vagrant]
 
 '''Warning:''' On Windows, VirtualBox requires Hyper-V to be turned off. However, Hyper-V is required by Docker, so if you are using Docker, you may find you have to [https://superuser.com/a/643650 turn Hyper-V off manually and reboot].
@@ -172,7 +172,9 @@ then refresh a bunch of things...
 
 == Update gems ==
 
+<pre>
 bundle install
+</pre>
 
 You will see:
 
@@ -231,27 +233,11 @@ In the console, run:
 Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
 </pre>
 
-Exit the console by running <code>exit</code>
+Exit the console by running <code>exit</code>.
 
 = Browse the Archive =
 
-== Browse the Archive ==
-
 Point your browser to http://127.0.0.1:8081/
-
-If you get a "connection denied" message, check your Vagrantfile contains:
-  
-  config.vm.network "forwarded_port", guest: 8081, host: 8081
-
-If you get a "connection denied" message, you may need to configure VirtualBox to forward your port. (This has been an issue under OS X in at least one case.) 
-
-* Open VirtualBox on your computer
-* Right-click on the AO3 box in the list of boxes and choose '''Settings'''
-* Click on '''Network'''
-* Click on the '''Port Forwarding''' button
-* Forward host port 8081 to guest port 8081 and OK
-
-If you continue to have issues, make sure that your version of VirtualBox matches the version of the Guest Additions installed in the vagrant box (you should be notified when you run vagrant up if it doesn't). If not, download an older version of VirtualBox from their site. 
 
 == Load Autocomplete Data ==
 
