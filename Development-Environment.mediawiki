@@ -110,15 +110,12 @@ You need to fork the otwarchive repository:
 * Go to the [https://github.com/otwcode/otwarchive otwarchive repository on GitHub]
 * [https://help.github.com/articles/fork-a-repo/#fork-an-example-repository Fork the repository] using the "Fork" button in the upper right corner
 
-Finally, clone your new fork onto your machine.
+Clone your new fork onto your machine.
 
 <pre>
 cd otwarchive_vagrant
 git clone git@github.com:YOURUSERNAME/otwarchive.git
 </pre>
-
-The output will look like:
-
 <pre>
 Cloning into 'otwarchive'...
 remote: Reusing existing pack: 78163, done.
@@ -130,7 +127,7 @@ Resolving deltas: 100% (56038/56038), done.
 </pre>
 
 Add a reference to the original, or upstream, repository,
-[so you can get new changes to your fork](https://help.github.com/en/articles/fork-a-repo#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository):
+[https://help.github.com/en/articles/fork-a-repo#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository so you can get new changes to your fork]:
 
 <pre>
 cd otwarchive
