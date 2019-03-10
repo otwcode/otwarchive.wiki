@@ -186,7 +186,7 @@ Bundle complete! 86 Gemfile dependencies, 192 gems now installed.
 Use `bundle info [gemname]` to see where a bundled gem is installed.
 </pre>
 
-== Update Vagrant-specific configuration files ==
+== Update local configuration files ==
 
 <pre>
 cp ~/conf/* /vagrant/otwarchive/config/
@@ -307,41 +307,30 @@ If you need to wipe the cache:
 bundle exec rails runner "Rails.cache.clear"
 </pre>
 
-== Stylesheet 404s ==
-
-If you notice the layout on your dev environment does not adjust for smaller screen sizes or if you get an error like the following:
-
-  131 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/25-role-handheld.css"):
-  131 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/26-role-aural.css"):
-  129 ActionController::RoutingError (No route matches [GET] "/stylesheets/site/2.0/27-role-print.css"):
-
-You may need to reload the skins:
-
-  rake skins:load_site_skins
-
 == Mangled JS or CSS files ==
 
-If you are saving JS or CSS files on the host machine and you notice they are being served truncated, or with bad characters, you can fix it by editing <code>/etc/nginx/nginx.conf</code> in the Vagrant machine. 
+If you edit JS or CSS files on the host machine and you notice [https://stackoverflow.com/questions/12782946/js-and-css-files-in-vagrant-not-properly-encoded-when-saved-outside-of-the-vm they are served truncated, or with bad characters],
+you can fix it by editing <code>/etc/nginx/nginx.conf</code> in the virtual machine.
 
-Change the line that contains <code>sendfile on;</code> to <code>sendfile off;</code>. ([https://stackoverflow.com/questions/12782946/js-and-css-files-in-vagrant-not-properly-encoded-when-saved-outside-of-the-vm source])
+Change the line <code>sendfile on;</code> to <code>sendfile off;</code>.
 
 = More on Vagrant =
 
 == Use snapshots ==
 
-After setting up the environment properly, you can run:
+After setting up the environment properly, you can save a snapshot of the current VM:
 
 <pre>
 vagrant snapshot push
 </pre>
 
-This will save a snapshot of the current VM. You can revert to it later, using:
+You can revert to it later, using:
 
 <pre>
 vagrant snapshot pop
 </pre>
 
-It can save you from recreating the entire VM, in case you ruin your working environment.
+This saves you from recreating the entire VM, in case you ruin your working environment.
 
 == Share your work ==
 
