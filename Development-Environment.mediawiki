@@ -146,7 +146,7 @@ vagrant ssh
 By default, Vagrant will share your project directory (the directory with the Vagrantfile)
 on the host machine to <code>/vagrant</code> on the virtual machine.
 
-= Update the virtual machine
+= Update the virtual machine =
 
 When there are changes to the upstream repository, you need to download them to your clone,
 then refresh your development environment. In your clone:
@@ -233,7 +233,7 @@ Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:
 
 Exit the console by running <code>exit</code>
 
-= Browse the Archive
+= Browse the Archive =
 
 == Browse the Archive ==
 
