@@ -8,7 +8,7 @@ To create and activate a user account, first launch the [Rails console](http://g
 
 Then you can create and activate a user account by entering the following, replacing the values as desired:
 
-    User.new(login: "desired_username", email: "example@foo.com", password: "desired_password", password_confirmation: "desired_password", age_over_13: "1", terms_of_service: "1").activate
+    User.new(login: "desired_username", email: "user@example.com", password: "desired_password", password_confirmation: "desired_password", age_over_13: "1", terms_of_service: "1").activate
 
 If you'd like to make it possible to create user accounts through your local archive website, enter the following commands:
 
