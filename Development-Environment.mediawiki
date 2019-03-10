@@ -308,18 +308,6 @@ This script will set up local settings files required to run tests, recreate the
 
 This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
-= Vagrant Snapshots =
-
-After setting up the environment properly, you can run
-
-    vagrant snapshot push
-
-This will save snapshot of the current vagrant VM. You may revert to it using
-
-    vagrant snapshot pop
-
-It can save you the time of recreating the entire VM in case you manage to ruin your working environment.
-
 = Troubleshooting = 
 
 == Elasticsearch Problems ==
@@ -364,19 +352,36 @@ Change the line that contains <code>sendfile on;</code> to <code>sendfile off;</
 
 = Vagrant =
 
+== Use snapshots ==
+
+After setting up the environment properly, you can run:
+
+<pre>
+vagrant snapshot push
+</pre>
+
+This will save a snapshot of the current VM. You can revert to it later, using:
+
+<pre>
+vagrant snapshot pop
+</pre>
+
+It can save you from recreating the entire VM, in case you ruin your working environment.
+
 == Share your work ==
 
-* Make sure your Vagrant Archive is started and responding on port 8081 as explained above.
-* [https://atlas.hashicorp.com/account/new Create an account at Atlas by HashiCorp].
+* Make sure your VM is started and responding on port 8081.
+* [https://atlas.hashicorp.com/account/new Create an account at HashiCorp].
 * On the command line, go to your Archive Vagrant folder, type in '''vagrant login''' and enter the details you set up at step 2.
-* Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]
-** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others
-** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable Systems to troubleshoot problems on your box
+* Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]:
+** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others.
+** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable them to troubleshoot problems on your box.
 
-== Reinstalling Vagrant ==
+== Reinstall Vagrant ==
 
-NOTE: If you are installing a new Vagrant, completely remove the old one and install from scratch. In the folder with your Vagrantfile, run:
+If you are installing a new Vagrant version, completely remove the old virtual machine and start from scratch.
+In the folder with your Vagrantfile, run:
 
- vagrant destroy
-
-and then proceed with the below instructions. 
+<pre>
+vagrant destroy
+</pre>
