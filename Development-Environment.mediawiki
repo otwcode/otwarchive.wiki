@@ -186,6 +186,12 @@ Bundle complete! 86 Gemfile dependencies, 192 gems now installed.
 Use `bundle info [gemname]` to see where a bundled gem is installed.
 </pre>
 
+== Update Vagrant-specific configuration files ==
+
+<pre>
+cp ~/conf/* /vagrant/otwarchive/config/
+</pre>
+
 == Update the database ==
 
 Run all pending migrations:
@@ -267,7 +273,7 @@ And
 
 '''Note''': The version of the Archive code being run by the Resque jobs will '''not''' automatically reload new code as you write. So if you change the way any background job works, you will have to kill your workers and start them again before the changes will be reflected in your results.
 
-= Tests =
+= Run tests =
 
 After connecting with '''vagrant ssh''', to run all tests, use:
 
@@ -277,35 +283,29 @@ This script will set up local settings files required to run tests, recreate the
 
 This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
-= Troubleshooting = 
+= Troubleshooting =
 
-== Update Vagrant-specific configuration files ==
+== Elasticsearch ==
+
+In the VM, check if Elasticsearch is running:
 
 <pre>
-cp ~/conf/* /vagrant/otwarchive/config/
+systemctl status elasticsearch
 </pre>
 
-== Elasticsearch Problems ==
+Restart:
 
-If your Vagrant copy of Elasticsearch has problems and the Archive can't connect to it, you may need to restart Elasticsearch.
+<pre>
+sudo systemctl restart elasticsearch
+</pre>
 
-After connecting with '''vagrant ssh''':
+== Memcached ==
 
- systemctl restart elasticsearch-6
+If you need to wipe the cache:
 
-Older Elasticsearch processes can be stopped to avoid using up memory. You can check which ones are running:
-
- systemctl status elasticsearch*
-
-== Clear Memcached ==
-
-If you need to dump your Memcached store:
-
-  rails c development
-
-This will load your Rails console in the development environment. You then need to issue the command to dump the store:
-
-  Rails.cache.clear
+<pre>
+bundle exec rails runner "Rails.cache.clear"
+</pre>
 
 == Stylesheet 404s ==
 
@@ -325,7 +325,7 @@ If you are saving JS or CSS files on the host machine and you notice they are be
 
 Change the line that contains <code>sendfile on;</code> to <code>sendfile off;</code>. ([https://stackoverflow.com/questions/12782946/js-and-css-files-in-vagrant-not-properly-encoded-when-saved-outside-of-the-vm source])
 
-= Vagrant =
+= More on Vagrant =
 
 == Use snapshots ==
 
