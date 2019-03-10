@@ -143,8 +143,8 @@ Now you can connect to your virtual machine (as the default user "vagrant") by r
 vagrant ssh
 </pre>
 
-By default, Vagrant will share your project directory (the directory with the Vagrantfile)
-on the host machine to <code>/vagrant</code> on the virtual machine.
+By default, Vagrant will [https://www.vagrantup.com/docs/synced-folders/ share your project directory]
+(the directory with the Vagrantfile) on the host machine to <code>/vagrant</code> on the virtual machine.
 
 = Update the virtual machine =
 
@@ -186,12 +186,6 @@ Bundle complete! 86 Gemfile dependencies, 192 gems now installed.
 Use `bundle info [gemname]` to see where a bundled gem is installed.
 </pre>
 
-== Update local configuration files ==
-
-<pre>
-cp ~/conf/* /vagrant/otwarchive/config/
-</pre>
-
 == Update the database ==
 
 Run all pending migrations:
@@ -212,7 +206,6 @@ You will see:
 <pre>
 starting new unicorn master
 setting /home/vagrant/app/current to /vagrant/otwarchive
-copying config database.yml local.yml redis.yml
   -=t`", /`-.___.
     (_/, `-._.r="
       /|/`--,`}
@@ -243,9 +236,13 @@ Exit the console by running <code>exit</code>.
 
 = Browse the Archive =
 
-Point your browser to http://127.0.0.1:8081/
+Point your browser to http://127.0.0.1:8080/
 
-== Load Autocomplete Data ==
+== Create user and admin accounts ==
+
+See [[Development Data]] for help with creating admin and user accounts to use on your development environment.
+
+== Load autocomplete data ==
 
 To load the autocomplete data into redis, you have to use the rake task. After connecting with '''vagrant ssh''':
 
@@ -256,10 +253,6 @@ This will take some time to complete. You can continue working on the Archive in
 == Filter counts ==
 
   bundle exec rake Tag:reset_filter_counts
-
-== Create User and Admin Accounts ==
-
-Refer to [[Development Data]] for help with creating admin and user accounts to use on your development environment.
 
 == Run Resque Jobs ==
 
@@ -334,7 +327,7 @@ This saves you from recreating the entire VM, in case you ruin your working envi
 
 == Share your work ==
 
-* Make sure your VM is started and responding on port 8081.
+* Make sure your VM is started and responding on port 8080.
 * [https://atlas.hashicorp.com/account/new Create an account at HashiCorp].
 * On the command line, go to your Archive Vagrant folder, type in '''vagrant login''' and enter the details you set up at step 2.
 * Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]:
