@@ -101,34 +101,11 @@ Once you have cloned the repository, initialize git and add the release version 
 
 After connecting with '''vagrant ssh''' you want to change into the directory on the Vagrant machine that mirrors the directory you just set up:
 
-   cd /vagrant/otwarchive/
+ cd /vagrant/otwarchive/
 
-You will now be in the Archive directory with the current master branch checked out. 
+You will now be in the Archive directory with the current master branch checked out. Run:
 
-=== Update Ruby and gems ===
-
-If the Archive's version of Ruby has changed since the last time the Vagrant was updated, you may need to install a new version of Ruby and/or update some gems. You would see an error message like this after cd into the otwarchive directory: 
-
-  ruby-2.3.4 is not installed
-
-If so, update Ruby: 
-
-  rvm install ruby-2.3.4 # or whatever version is needed
-
-After you update Ruby, you will need to install some additional gems:
-
-  rvm --default use 2.3.4
-  rvm gemset use global 
-  gem install rvm-capistrano
-  gem install bundler
-  gem install god
-  gem install unicorn
-
-=== bundle install ===
-
-Once Ruby and the gems are all updated if necessary:  
-
-   bundle install
+ bundle install
 
 You will see:
 
@@ -139,30 +116,15 @@ You will see:
 
 == Copy Vagrant specific config files ==
 
-You will need to modify ~/conf/redis.yml to include the following: 
-
- redis_autocomplete:
-   test: 127.0.0.1:6381
-   development: 127.0.0.1:6381
-   production: redis.ao3.org:6379
-
-and ~/conf/local.yml to include:
-
- ES_URL: 'http://127.0.0.1:9204'
-
-Then:
-
  cp ~/conf/* /vagrant/otwarchive/config/
 
 == Update your database ==
 
-  bundle exec rake db:migrate
+ bundle exec rake db:migrate
 
 == Start Your Unicorns ==
 
-After connecting with '''vagrant ssh''':
-
-   start_my_unicorns
+ start_my_unicorns
 
 You will see:
 
