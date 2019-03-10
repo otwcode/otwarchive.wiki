@@ -116,6 +116,9 @@ Clone your new fork onto your machine.
 cd otwarchive_vagrant
 git clone git@github.com:YOURUSERNAME/otwarchive.git
 </pre>
+
+The output will look like:
+
 <pre>
 Cloning into 'otwarchive'...
 remote: Reusing existing pack: 78163, done.
