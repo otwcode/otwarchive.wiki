@@ -39,10 +39,12 @@ for example, 4GB and 2 cores:
 
 <pre>
 Vagrant.configure(2) do |config|
- config.vm.provider "virtualbox" do |vb|
-   vb.customize ["modifyvm", :id, "--memory", "4096"]
-   vb.customize ["modifyvm", :id, "--cpus", "2"]
- end
+  # default configurations...
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.customize ["modifyvm", :id, "--memory", "4096"]
+    vb.customize ["modifyvm", :id, "--cpus", "2"]
+  end
 end
 </pre>
 
@@ -206,71 +208,68 @@ You will see:
 <pre>
 starting new unicorn master
 setting /home/vagrant/app/current to /vagrant/otwarchive
-  -=t`", /`-.___.
-    (_/, `-._.r="
-      /|/`--,`}
-      \I'  ,//  
+
+   \.
+     \'.      ;.
+      \ '. ,--''-.~-~-'-,
+       \,-' ,-.   '.~-~-~~,
+     ,-'   (###)    \-~'~=-.
+ _,-'       '-'      \=~-"~~',
+/o                    \~-""~=-,
+\__                    \=-,~"-~,
+   """===-----.         \~=-"~-.
+               \         \*=~-"
+                \         "=====----
+                 \
+                  \
 </pre>
 
-== Reload site skins from CSS files ==
+You should be able to browse your archive at http://127.0.0.1:8080/.
 
-<pre>
-bundle exec rake skins:load_site_skins
-</pre>
+= Interact with the local archive =
 
-In order to have the Archive skins appear on the site, you also have to cache them.
-
-Start a console with:
-
-<pre>
-bundle exec rails c
-</pre>
-
-In the console, run:
-
-<pre>
-Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
-</pre>
-
-Exit the console by running <code>exit</code>.
-
-= Browse the Archive =
-
-Point your browser to http://127.0.0.1:8080/
+Connect to the VM, run <code>cd /vagrant/otwarchive/</code>, then you can...
 
 == Create user and admin accounts ==
 
-See [[Development Data]] for help with creating admin and user accounts to use on your development environment.
+See [[Development Data]] for help with creating admin and user accounts in your development environment.
 
 == Load autocomplete data ==
 
-To load the autocomplete data into redis, you have to use the rake task. After connecting with '''vagrant ssh''':
+<pre>
+bundle exec rake autocomplete:load_data
+</pre>
 
-   bundle exec rake autocomplete:load_data
+This will take some time to complete. You can continue working on the archive in the meantime.
 
-This will take some time to complete. You can continue working on the Archive in the meantime.
+== Update filter counts ==
 
-== Filter counts ==
+<pre>
+bundle exec rake Tag:reset_filter_counts
+</pre>
 
-  bundle exec rake Tag:reset_filter_counts
+== Run Resque jobs ==
 
-== Run Resque Jobs ==
+<pre>
+start_my_workers
+</pre>
 
-After connecting with '''vagrant ssh''':
+and:
 
-  start_my_workers
+<pre>
+kill_my_workers
+</pre>
 
-And 
-
-  kill_my_workers
-
-'''Note''': The version of the Archive code being run by the Resque jobs will '''not''' automatically reload new code as you write. So if you change the way any background job works, you will have to kill your workers and start them again before the changes will be reflected in your results.
+'''Note''': the version of the archive code being run by the Resque jobs will '''not''' automatically reload as you write.
+If you change any background jobs, you will have to kill the workers and restart them before your changes show up.
 
 = Run tests =
 
-After connecting with '''vagrant ssh''', to run all tests, use:
+To run all tests, use:
 
-  run_cucumber
+<pre>
+run_cucumber
+</pre>
 
 This script will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests.
 
@@ -299,6 +298,28 @@ If you need to wipe the cache:
 <pre>
 bundle exec rails runner "Rails.cache.clear"
 </pre>
+
+== Missing site skins ==
+
+Reload site skins from CSS files:
+
+<pre>
+bundle exec rake skins:load_site_skins
+</pre>
+
+You also have to cache them. Start a console with:
+
+<pre>
+bundle exec rails c
+</pre>
+
+In the console, run:
+
+<pre>
+Skin.where('cached = true').where('id NOT IN (?)', [887, 890, 928, 929]).each(&:cache!)
+</pre>
+
+Exit the console by running <code>exit</code>.
 
 == Mangled JS or CSS files ==
 
@@ -329,7 +350,7 @@ This saves you from recreating the entire VM, in case you ruin your working envi
 
 * Make sure your VM is started and responding on port 8080.
 * [https://atlas.hashicorp.com/account/new Create an account at HashiCorp].
-* On the command line, go to your Archive Vagrant folder, type in '''vagrant login''' and enter the details you set up at step 2.
+* On the command line, go to your project directory, type in <code>vagrant login</code> and enter the details you set up at step 2.
 * Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]:
 ** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others.
 ** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable them to troubleshoot problems on your box.
