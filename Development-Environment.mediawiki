@@ -224,7 +224,7 @@ setting /home/vagrant/app/current to /vagrant/otwarchive
                   \
 </pre>
 
-You should be able to browse your archive at http://127.0.0.1:8080/.
+You should be able to browse your archive at http://127.0.0.1:7000/.
 
 = Interact with the local archive =
 
@@ -235,6 +235,8 @@ Connect to the VM, run <code>cd /vagrant/otwarchive/</code>, then you can...
 See [[Development Data]] for help with creating admin and user accounts in your development environment.
 
 == Load autocomplete data ==
+
+If the autocomplete fields are not showing results for any existing fandoms, you can run:
 
 <pre>
 bundle exec rake autocomplete:load_data
@@ -348,7 +350,7 @@ This saves you from recreating the entire VM, in case you ruin your working envi
 
 == Share your work ==
 
-* Make sure your VM is started and responding on port 8080.
+* Make sure your VM is started and responding on port 7000.
 * [https://atlas.hashicorp.com/account/new Create an account at HashiCorp].
 * On the command line, go to your project directory, type in <code>vagrant login</code> and enter the details you set up at step 2.
 * Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]:
