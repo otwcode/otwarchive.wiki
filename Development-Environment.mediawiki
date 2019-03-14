@@ -350,12 +350,7 @@ This saves you from recreating the entire VM, in case you ruin your working envi
 
 == Share your work ==
 
-* Make sure your VM is started and responding on port 7000.
-* [https://atlas.hashicorp.com/account/new Create an account at HashiCorp].
-* On the command line, go to your project directory, type in <code>vagrant login</code> and enter the details you set up at step 2.
-* Follow the [http://docs.vagrantup.com/v2/share/index.html Vagrant Share instructions]:
-** [http://docs.vagrantup.com/v2/share/http.html HTTP Sharing your Vagrant environment] will allow you to show your work to others.
-** [http://docs.vagrantup.com/v2/share/ssh.html SSH Sharing your Vagrant environment] will allow you to collaborate directly with other coders, or enable them to troubleshoot problems on your box.
+Make sure your VM is started and responding on port 7000, then follow the [https://www.vagrantup.com/docs/share/ Vagrant Share instructions].
 
 == Reinstall Vagrant ==
 
