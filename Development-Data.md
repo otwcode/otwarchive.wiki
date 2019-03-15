@@ -31,4 +31,4 @@ Please note that the "Log In" option at the top of every page will not allow you
 
 # More information
 
-The [http://archiveofourown.org/faq Archive of Our Own FAQs] may be helpful when creating other types of data through your dev environment's interface.
+The [Archive of Our Own FAQs](http://archiveofourown.org/faq) may be helpful when creating other types of data through your dev environment's interface.
