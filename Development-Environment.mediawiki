@@ -1,5 +1,3 @@
-'''Note: Version 0.0.8 of the Vagrant box aooo/ao3_1 was released. This guide is out of date in places. Updating...'''
-
 [https://www.vagrantup.com Vagrant] is a tool that allows us to easily create and install a fully-configured development environment.
 
 = System requirements =
@@ -31,7 +29,7 @@ In a terminal, create a Vagrantfile:
 
 <pre>
 cd otwarchive_vagrant
-vagrant init aooo/ao3_1 --box-version=0.0.8
+vagrant init aooo/ao3_1 --box-version=0.0.9
 </pre>
 
 You can edit this file to give your development environment more computing resources,
@@ -39,6 +37,8 @@ for example, 4GB and 2 cores:
 
 <pre>
 Vagrant.configure(2) do |config|
+  config.vm.box = "aooo/ao3_1"
+  config.vm.box_version = "0.0.9"
   # default configurations...
 
   config.vm.provider "virtualbox" do |vb|
@@ -62,7 +62,7 @@ The output will look like:
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Importing base box 'aooo/ao3_1'...
 ==> default: Matching MAC address for NAT networking...
-==> default: Checking if box 'aooo/ao3_1' version '0.0.8' is up to date...
+==> default: Checking if box 'aooo/ao3_1' version '0.0.9' is up to date...
 ==> default: Setting the name of the VM: otwarchive_vagrant_default_1552239500513_47299
 ==> default: Clearing any previously set network interfaces...
 ==> default: Preparing network interfaces based on configuration...
@@ -73,6 +73,7 @@ Bringing machine 'default' up with 'virtualbox' provider...
     default: 9091 (guest) => 9091 (host) (adapter 1)
     default: 8201 (guest) => 8021 (host) (adapter 1)
     default: 1025 (guest) => 1025 (host) (adapter 1)
+    default: 3306 (guest) => 3306 (host) (adapter 1)
     default: 22 (guest) => 2222 (host) (adapter 1)
 ==> default: Running 'pre-boot' VM customizations...
 ==> default: Booting VM...
@@ -267,15 +268,13 @@ If you change any background jobs, you will have to kill the workers and restart
 
 = Run tests =
 
-To run all tests, use:
+Set up local settings files required to run tests, recreate the test database, and upgrade the gems:
 
 <pre>
-run_cucumber
+reset_test
 </pre>
 
-This script will set up local settings files required to run tests, recreate the test database, upgrade the gems, run all RSpec tests, and run all Cucumber tests.
-
-This will take a while. Instead, once the system is set up by '''run_cucumber''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
+Once the test environment is set up by '''reset_test''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
 = Troubleshooting =
 
