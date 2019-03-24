@@ -295,7 +295,7 @@ sudo systemctl restart elasticsearch
 </pre>
 
 If Elasticsearch is running, but you're getting '''index_not_found_exception''', you can recreate
-your indexes (and fill them with data) by running the tasks in
+your indexes (and fill them with data, provided you have [[#Run_Resque_jobs|background workers running]]) by running the tasks in
 [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 
 <pre>
