@@ -288,7 +288,7 @@ In the VM, check if Elasticsearch is running:
 systemctl status elasticsearch
 </pre>
 
-Restart:
+Restart if it isn't:
 
 <pre>
 sudo systemctl restart elasticsearch
@@ -306,6 +306,18 @@ bundle exec rake search:index_works
 </pre>
 
 == Memcached ==
+
+In the VM, check if Memcached is running:
+
+<pre>
+systemctl status memcached
+</pre>
+
+Restart if it isn't:
+
+<pre>
+sudo systemctl restart memcached
+</pre>
 
 If you need to wipe the cache:
 
