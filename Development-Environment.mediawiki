@@ -198,8 +198,11 @@ bundle exec rake db:migrate
 </pre>
 If you run into error with db:migrate try these steps:
 
+
 1. Make sure to copy database.example to database.yml:
 <pre>cp config/database.example config/database.yml</pre>
+
+
 2. Change the database.yml username/password to your VM configuration. By default on vagrant init, this could not be set yet. To change root password on MySql 5.7, while ssh'd into vagrant:
 <pre> 
 mysql -u root 
@@ -207,13 +210,20 @@ use mysql;
 update user set authentication_string=password('YOUR-NEW-PASSWORD') where user='root';
 </pre>
 Now update database.yml with the new password.
+
+
 3. If still running errors with db:migrate, then run these commands first:
 <pre>
 bundle exec rake db:create:all
 bundle exec rake db:schema:load
 </pre>
 If you run into an error with db:schema:load, then try:
-- Comment out <pre>factory_girl</pre> and <pre>factory_girl_rails</pre> in the Gemfile, bundle, and try running <pre>bundle exec rake db:schema:load</pre> again.
+
+Comment out factory_girl and factory_girl_rails in the Gemfile, bundle, and try running bundle exec rake db:schema:load again.
+
+
+4. Now run:
+<pre>bundle exec rake db:migrate</pre>
 
 == Restart unicorns ==
 
