@@ -189,6 +189,14 @@ Bundle complete! 86 Gemfile dependencies, 192 gems now installed.
 Use `bundle info [gemname]` to see where a bundled gem is installed.
 </pre>
 
+== Copy Vagrant-specific settings files ==
+
+Vagrant-specific versions of the settings files (e.g. database.yml, redis.yml, etc.) live at ~/conf. Before running anything, you need to copy them to your clone directory:
+
+ cp ~/conf/* /vagrant/otwarchive/config/
+
+They will also be copied over as part of '''start_my_unicorns''' or '''reset_test'''.
+
 == Update the database ==
 
 Run all pending migrations:
@@ -196,31 +204,15 @@ Run all pending migrations:
 <pre>
 bundle exec rake db:migrate
 </pre>
-If you run into error with db:migrate try these steps:
 
+If you run into errors with db:migrate, try these commands first:
 
-1. Make sure to copy database.example to database.yml:
-<pre>cp config/database.example config/database.yml</pre>
-
-
-2. Change the database.yml username/password to your VM configuration. By default on vagrant init, this could not be set yet. To change root password on MySql 5.7, while ssh'd into vagrant:
-<pre> 
-mysql -u root 
-use mysql;
-update user set authentication_string=password('YOUR-NEW-PASSWORD') where user='root';
-</pre>
-Now update database.yml with the new password.
-
-
-3. If still running errors with db:migrate, then run these commands first:
 <pre>
 bundle exec rake db:create:all
 bundle exec rake db:schema:load
 </pre>
-If you run into an error with db:schema:load, then try:
 
-Comment out factory_girl and factory_girl_rails in the Gemfile, bundle, and try running bundle exec rake db:schema:load again.
-
+If you run into errors with db:schema:load, then try commenting out factory_girl and factory_girl_rails in the Gemfile, bundle, and try running bundle exec rake db:schema:load again.
 
 4. Now run:
 <pre>bundle exec rake db:migrate</pre>
