@@ -193,7 +193,9 @@ Use `bundle info [gemname]` to see where a bundled gem is installed.
 
 Vagrant-specific versions of the settings files (e.g. database.yml, redis.yml, etc.) live at ~/conf. Before running anything, you need to copy them to your clone directory:
 
- cp ~/conf/* /vagrant/otwarchive/config/
+<pre>
+cp ~/conf/* /vagrant/otwarchive/config/
+</pre>
 
 They will also be copied over as part of '''start_my_unicorns''' or '''reset_test'''.
 
@@ -204,18 +206,6 @@ Run all pending migrations:
 <pre>
 bundle exec rake db:migrate
 </pre>
-
-If you run into errors with db:migrate, try these commands first:
-
-<pre>
-bundle exec rake db:create:all
-bundle exec rake db:schema:load
-</pre>
-
-If you run into errors with db:schema:load, then try commenting out factory_girl and factory_girl_rails in the Gemfile, bundle, and try running bundle exec rake db:schema:load again.
-
-Now run:
-<pre>bundle exec rake db:migrate</pre>
 
 == Restart unicorns ==
 
