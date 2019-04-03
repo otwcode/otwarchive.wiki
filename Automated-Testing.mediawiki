@@ -87,10 +87,6 @@ Some tests currently fail when run locally, but not in CI, due to environment di
 
 Other tests fail intermittently, particularly when run on Travis:
 
-* Abuse Report Spec
-** <code>rspec ./spec/models/abuse_report_spec.rb:239</code> # AbuseReport alternate url no protocol
-** <code>rspec ./spec/models/abuse_report_spec.rb:245</code> # AbuseReport alternate url dot com
-** <code>rspec ./spec/models/abuse_report_spec.rb:251</code> # AbuseReport alternate url acronym
 * Tags and Wrangling
 ** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
 
