@@ -48,7 +48,7 @@ Resources on writing good tests with Cucumber:
 
 = Running Tests =
 
-The instructions below are for a local install. If you are using Vagrant, please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#tests the testing instructions on our Vagrant page].
+The instructions below are for a local install. If you are using Vagrant, please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Run_tests the testing instructions on our Vagrant page].
 
 == Prepare the database ==
 
@@ -59,7 +59,7 @@ Before you run the automated tests, you may need to prepare your test database. 
 Failing that, you can recreate the test database altogether:
 
   mysql -e "drop database vagrant_test;"
-  mysql -e "create database vagrant_test DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;"
+  mysql -e "create database vagrant_test DEFAULT CHARACTER SET utf8mb4 DEFAULT COLLATE utf8mb4_unicode_ci;"
   RAILS_ENV=test bundle exec rake db:schema:load
   RAILS_ENV=test bundle exec rake db:migrate
 
