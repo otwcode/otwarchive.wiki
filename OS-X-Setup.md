@@ -143,7 +143,7 @@ __11.__ To create your Elasticsearch indexes (and fill them with data), run the 
 
 Note: If the above commands error with `Failed to open TCP connection to 127.0.0.1:9400` you might need to re-config to the port your elasticsearch is running on (i.e. Homebrew uses :9200 by default). Edit the port `ES_URL` in `config.yml`. 
 
-__12.__ Now that you know you have a working install, you can install [Pow](http://pow.cx/) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
+__12.__ Now that you know you have a working install, you can install [Puma-dev](https://github.com/puma/puma-dev) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
 
 
 __13.__ To set up your test database, run
