@@ -2,11 +2,11 @@
 
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [Xcode](https://developer.apple.com/xcode/) and therefore have the GNU toolchain. None of this needs to be run as root.
 
-__1.__ Install [Homebrew](http://brew.sh) or some other package manager. These instructions will assume you have installed brew. To get brew:
+__1. Install [Homebrew](http://brew.sh)__ or some other package manager. These instructions will assume you have installed brew. To get brew:
 
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-__2.__ To avoid compatibility issues, you'll want to use the same version of Ruby we currently use (2.3.4), which is probably different from the one your version of macOS came with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
+__2. Get the right Ruby version__ to avoid compatibility issues. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
 
 	brew install rbenv rbenv-gemset ruby-build
 
@@ -19,7 +19,7 @@ Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv
 
 If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.14-mojave#ruby).
 
-__3.__ Install git and some other software prerequisites (Redis, Elasticsearch, MySQL, etc.):
+__3. Install software prerequisites__ including git, Redis, Elasticsearch, and MySQL:
 
 	brew install git imagemagick redis mysql@5.7 elasticsearch
 	brew tap homebrew/cask
@@ -91,7 +91,7 @@ __5.__ `cd` to the project directory. You're now looking at a typical Rails app.
 	rbenv rehash
 	bundle install
 
-If you find that bundle install fails when installing MySQL2, you may have installed a newer and incompatible version of MySQL, such as version 8.x. Try installing v5.6.x. 
+If you find that bundle install fails when installing MySQL2, you may have installed a newer and incompatible version of MySQL, such as version 8.x. Check your version with `mysql -V`. If it looks like `mysql  Ver 14.14 Distrib 5.7.26, for osx10.14 (x86_64)` or similar, the MySQL version is correct. You may have to [configure Bundler to use Homebrew's openssl directory when install the mysql2 gem](https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580).
 
 __6.__ Configure MySQL.
 
