@@ -25,30 +25,15 @@ __3.__ Install git and some other software prerequisites (Redis, Elasticsearch, 
 	brew tap homebrew/cask
 	brew cask install phantomjs
 
-Note that if you don't have Java installed, you may need to install it for Elasticsearch. Homebrew will give you an error and some instructions; follow them and then try brew install elasticsearch again.
+Note that if you don't have Java installed, you may need to install it for Elasticsearch. Homebrew will give you an error and some instructions; follow them and then try `brew install elasticsearch` again.
 
-Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
+Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands:
 
 	To have launchd start redis now and restart at login:
 	  brew services start redis
 	Or, if you don't want/need a background service you can just run:
 	  redis-server /usr/local/etc/redis.conf
 
-
-	To have launchd start mysql@5.7 now and restart at login:
-	  brew services start mysql@5.7
-	Or, if you don't want/need a background service you can just run:
-	  /usr/local/opt/mysql@5.7/bin/mysql.server start
-
-
-	To have launchd start elasticsearch now and restart at login:
-	  brew services start elasticsearch
-	Or, if you don't want/need a background service you can just run:
-	  elasticsearch
-
-Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
-
-The instructions will look like this:
 
 	We've installed your MySQL database without a root password. To secure it run:
 	    mysql_secure_installation
@@ -70,6 +55,24 @@ The instructions will look like this:
 
 	For pkg-config to find mysql@5.7 you may need to set:
 	  export PKG_CONFIG_PATH="/usr/local/opt/mysql@5.7/lib/pkgconfig"
+
+
+	To have launchd start mysql@5.7 now and restart at login:
+	  brew services start mysql@5.7
+	Or, if you don't want/need a background service you can just run:
+	  /usr/local/opt/mysql@5.7/bin/mysql.server start
+
+
+	To have launchd start elasticsearch now and restart at login:
+	  brew services start elasticsearch
+	Or, if you don't want/need a background service you can just run:
+	  elasticsearch
+
+Because we're on an alternate version of MySQL, we'll need to force a symlink before we can follow the other setup instructions:
+
+	brew link mysql@5.7 --force
+
+Then run `mysql_secure_installation` and follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
 
 __4.__ You can now simply clone the source if you want:
 
