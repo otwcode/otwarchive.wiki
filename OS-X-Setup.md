@@ -2,22 +2,22 @@
 
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [Xcode](https://developer.apple.com/xcode/) and therefore have the GNU toolchain. None of this needs to be run as root.
 
-__1.__ Install [Homebrew](http://brew.sh) or some other package manager. These instructions assume you have installed brew. To get brew:
+__1.__ Install [Homebrew](http://brew.sh) or some other package manager. These instructions will assume you have installed brew. To get brew:
 
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-__2.__ You'll need a more recent Ruby than the one OS X comes with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
+__2.__ To avoid compatibility issues, you'll want to use the same version of Ruby we currently use (2.3.4), which is probably different from the one your version of macOS came with. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
 
 	brew install rbenv rbenv-gemset ruby-build
 
-Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv#homebrew-on-mac-os-x) to get it into your shell environment. Then run rbenv to install and set a recent Ruby. We currently use 2.3.4, so you will probably want to use that to avoid any compatibility issues:
+Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv#homebrew-on-macos) to get it into your shell environment. Then run rbenv to install Ruby 2.3.4:
 
 	rbenv install 2.3.4
 	rbenv global 2.3.4
 	rbenv rehash
 	ruby -v
 
-If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.12-sierra#ruby).
+If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.14-mojave#ruby).
 
 __3.__ Install git and some other software prerequisites (Redis, Elasticsearch, MySQL, etc.):
 
