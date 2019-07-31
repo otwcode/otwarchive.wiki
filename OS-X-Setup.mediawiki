@@ -1,0 +1,262 @@
+'''Note:''' We strongly encourage use of our [[Development Environment|Vagrant package]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
+
+= Setup and installation =
+
+These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [https://developer.apple.com/xcode/ Xcode] and therefore have the GNU toolchain. None of this needs to be run as root.
+
+== 1. Install a package manager ==
+
+These instructions will assume you have installed the package manager [http://brew.sh Homebrew]. To get Homebrew:
+
+  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+== 2. Get Ruby ==
+
+While macOS comes with Ruby pre-installed, you'll want to use the same version as us to avoid compatibility issues. 
+
+There are two competing ways of managing Ruby environments on Unixes these days: [https://github.com/rbenv/rbenv rbenv] and [https://rvm.io/ RVM]. If you're already using one of these, you can set it to Ruby 2.3.4 and you're done. Otherwise, you'll need to install one and get yourself rubied up. 
+
+These instructions will assume you're using rbenv. To install rbenv using Homebrew:
+
+  brew install rbenv rbenv-gemset ruby-build
+
+Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.3.4:
+
+  rbenv install 2.3.4
+  rbenv global 2.3.4
+  rbenv rehash
+  ruby -v
+
+If <code>ruby -v</code> does not return the Ruby version you have set, you may still need to [https://gorails.com/setup/osx/10.14-mojave#ruby add rbenv to bash].
+
+== 3. Install, start, and configure prerequisites ==
+
+  brew install git imagemagick redis mysql@5.7 elasticsearch
+  brew tap homebrew/cask
+  brew cask install phantomjs
+
+If you don't have Java installed, you will need to install it for Elasticsearch. Homebrew will give you an error and some instructions:
+
+  elasticsearch: Java 1.8 is required to install this formula.
+  Install AdoptOpenJDK 8 with Homebrew Cask:
+    brew cask install homebrew/cask-versions/adoptopenjdk8
+  Error: An unsatisfied requirement failed this build.
+
+Follow the instructions and run <code>brew install elasticsearch</code> again.
+
+Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands:
+
+  To have launchd start redis now and restart at login:
+    brew services start redis
+  Or, if you don't want/need a background service you can just run:
+    redis-server /usr/local/etc/redis.conf
+  
+  
+  We've installed your MySQL database without a root password. To secure it run:
+    mysql_secure_installation
+  
+  MySQL is configured to only allow connections from localhost by default
+  
+  To connect run:
+    mysql -uroot
+  
+  mysql@5.7 is keg-only, which means it was not symlinked into /usr/local,
+  because this is an alternate version of another formula.
+  
+  If you need to have mysql@5.7 first in your PATH run:
+    echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
+  
+  For compilers to find mysql@5.7 you may need to set:
+    export LDFLAGS="-L/usr/local/opt/mysql@5.7/lib"
+    export CPPFLAGS="-I/usr/local/opt/mysql@5.7/include"
+  
+  For pkg-config to find mysql@5.7 you may need to set:
+    export PKG_CONFIG_PATH="/usr/local/opt/mysql@5.7/lib/pkgconfig"
+  
+  
+  To have launchd start mysql@5.7 now and restart at login:
+    brew services start mysql@5.7
+  Or, if you don't want/need a background service you can just run:
+    /usr/local/opt/mysql@5.7/bin/mysql.server start
+  
+  
+  To have launchd start elasticsearch now and restart at login:
+    brew services start elasticsearch
+  Or, if you don't want/need a background service you can just run:
+    elasticsearch
+
+Because we're on an alternate version of MySQL, we'll need to force a symlink before we can follow the other setup instructions:
+
+  brew link mysql@5.7 --force
+
+Then run <code>mysql_secure_installation</code> and follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
+
+== 4. Get the source code ==
+
+Now you can simply clone the source:
+
+  git clone https://github.com/otwcode/otwarchive.git
+
+If you want to participate in the project and create pull requests the easy way, you should probably instead make yourself an account here on [https://github.com/ GitHub] if you don't already have one. [https://github.com/otwcode/otwarchive/fork Fork the repo]! Get a copy of your repo locally using either the [https://mac.github.com excellent GitHub for Mac client] or the command line:
+
+  git clone git@github.com:YOURGITHUB/otwarchive.git
+  git remote add upstream git://github.com/otwcode/otwarchive.git
+
+You add the original repository as a remote so you can track changes made to official repo.
+
+== 5. Install the gems ==
+
+<code>cd</code> to the project directory. You're now looking at a typical Rails app. It uses [https://bundler.io Bundler] to manage dependencies, so you can install those easily:
+
+  gem install bundler
+  rbenv rehash
+  bundle install
+
+If you find that <code>bundle install</code> fails when installing the [https://github.com/brianmario/mysql2 Mysql2 gem], you may have installed a newer and incompatible version of MySQL, such as version 8.x. You can check your version with <code>mysql -V</code>. 
+
+If your MySQL version is correct, you may have to [https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580 configure Bundler to use Homebrew's openssl directory when installing Mysql2].
+
+== 6. Configure MySQL ==
+
+  cp config/database.example config/database.yml
+
+Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake tasks to build the db tables:
+
+  bundle exec rake db:create:all
+  bundle exec rake db:schema:load
+  bundle exec rake db:migrate
+
+'''Note:'''If you're getting an error on <code>schema:load</code>, you may need to either:
+* Comment out <code>factory_girl</code> and <code>factory_girl_rails</code> in the Gemfile, bundle, and try running <code>bundle exec rake db:schema:load</code> again.
+* Or, if getting <code>No such file or directory: redis.yml</code>, follow '''Step 7.''' first, and then try running <code>bundle exec rake db:schema:load</code> again.
+
+
+== 7. Configure Redis ==
+
+  cp config/redis.example config/redis.yml
+	
+If you're not already using Redis in other projects, change <code>dev.ao3.org</code> to <code>localhost</code> and move to the next step. If you are, read on.
+
+Unfortunately, the Redis initialization forces you to set up Redis using a <code>hostname:port</code> string instead of just taking a hash like you might expect. This doesn't let you specify which Redis database to use, which if you've already got data in a Redis instance is unacceptable. Let's fix that.
+
+Edit <code>config/initializers/gem-plugin_config/redis.rb</code>. Replace these two lines:
+
+  redis_host, redis_port = redis_config[rails_env].split(":")
+  $redis = Redis.new(:host => redis_host, :port => redis_port)
+
+With this one:
+
+  $redis = Redis.new(redis_config[rails_env])
+
+Put something like this into your <code>redis.yml</code>. Your db numbers might vary.
+
+  test:
+	  :host: localhost
+	  :port: 6379
+	  :db: 17
+  development:
+	  :host: localhost
+	  :port: 6379
+	  :db: 16
+  production:
+	  :host: localhost
+	  :port: 6379
+	  :db: 16
+
+== 8. Update your local config file ==
+
+Edit <code>config/local.yml</code> and add anything to it that you want to change from <code>config/config.yml</code>. The file must be present even if empty.
+
+== 9. Run the app ==
+
+  bundle exec rails server
+
+If you're on Yosemite (OS X 10.10) or newer, you will need to use <code>bundle exec rails server -d</code>.
+
+You might now need to fix a YAML engine problem. If Rails eventually exits with a yaml/psych parse error, edit <code>config/boot.rb</code> and add this line after Bundler.setup:
+
+  YAML::ENGINE.yamler = 'syck'
+
+Newer versions of Ruby are using a YAML engine that doesn't allow symbols in YAML files, and the OTW localization files are full of symbols. The syck engine is tolerant of symbols. Another way to solve this problem is to use rbenv to install an older Ruby. 1.9.0 and 1.9.1 should work, but will have bugs fixed in later versions of Ruby.
+	
+You can now visit [http://localhost:3000/ http://localhost:3000/] in your browser of choice and see an empty local archive.
+
+== 10. Seed your database and load the site styles ==
+
+  bundle exec rake db:otwseed
+  bundle exec rake work:missing_stat_counters
+  bundle exec rake skins:load_site_skins
+
+You may also wish to [[Development Data|create additional admin and user accounts]].
+
+== 11. Create Elasticsearch indexes ==
+
+To create your search indexes (and fill them with data), run the tasks in [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
+
+  bundle exec rake search:index_tags
+  bundle exec rake search:index_works
+  bundle exec rake search:index_pseuds
+  bundle exec rake search:index_bookmarks
+
+'''Note:''' If the above commands error with <code>Failed to open TCP connection to 127.0.0.1:9400</code>, you might need to reconfigure to the port your Elasticsearch is running on (i.e. Homebrew uses :9200 by default). Edit the port <code>ES_URL</code> in <code>config.yml</code>. 
+
+== 12. Get a nicer URL ==
+
+Now that you know you have a working install, you can install [https://github.com/puma/puma-dev Puma-dev] and use prettier URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
+
+== 13. Set up your test database ==
+
+  bundle exec rake db:test:prepare
+
+You'll need to edit <code>redis-cucumber.yml</code> to get Redis to work with cucumber tests. Remove the line that says
+
+  dbfilename log/redis-cucumber-dump.rdb   
+
+= Known Issues =
+
+== Install Nokogiri 1.6.8 - October 2016 ==
+
+If you're using a MacBook and it won't <code>bundle install</code> the <code>nokogiri</code> v.1.6.8 gem, you need to follow these instructions from http://john.hu/node/89:
+
+Check your version of libxml2:
+
+  brew list libxml2
+
+If it is not installed and/or isn't libxml2 2.9.4, please use the following commands to upgrade it:
+
+  brew update
+  brew upgrade libxml2
+
+After that, if you cannot install nokogiri 1.6.8 with the same error, you may also need to upgrade <code>code-selected</code>:
+
+  xcode-select --install
+
+Then run <code>bundle install</code> again.
+
+== MySQL sql_mode=only_full_group_by error ==
+
+If you receive an error like the following:
+
+  Mysql2::Error: Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'otwarchive_development.subscriptions.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by: SELECT `subscriptions`.* FROM `subscriptions`  WHERE ((subscribable_id = 1677550 AND subscribable_type = 'Work') 
+            OR (subscribable_id IN (202514) AND subscribable_type = 'User')
+            OR (subscribable_id IN (NULL) AND subscribable_type = 'Series')) GROUP BY user_id
+
+You made need to edit your MySQL config settings as described in Anuj Gakhar's [http://www.anujgakhar.com/2015/12/23/mysql-error-caused-by-sql_modeonly_full_group_by/ "MySQL Error caused by sql_mode=only_full_group_by" blog post].
+
+'''1.''' Copy the default config file:
+
+  sudo cp $(brew --prefix mysql)/support-files/my-default.cnf /etc/my.cnf
+
+If <code>my-default.cnf</code> is missing, try: 
+
+  sudo cp /usr/local/etc/my.cnf /etc/my.cnf
+
+'''2.''' Edit the file to remove to remove <code>ONLY_FULL_GROUP_BY</code> and <code>STRICT_TRANS_TABLES</code> from <code>sql_mode</code> (you may only have one of these):
+
+  sudo nano /etc/my.cnf
+
+Example addition to <code>my.cnf</code>:
+
+  sql_mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+
+'''3.''' After updating <code>my.cnf</code>, restart your MySQL server.
