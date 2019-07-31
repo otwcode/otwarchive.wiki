@@ -29,20 +29,44 @@ Note that if you don't have Java installed, you may need to install it for Elast
 
 Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
 
-	# To have launchd start redis now and restart at login:
-  	brew services start redis
-	# Or, if you don't want/need a background service you can just run:
-  	redis-server /usr/local/etc/redis.conf
+	To have launchd start redis now and restart at login:
+	  brew services start redis
+	Or, if you don't want/need a background service you can just run:
+	  redis-server /usr/local/etc/redis.conf
 
-	# To have launchd start mysql now and restart at login:
-  	brew services start mysql
-	# Or, if you don't want/need a background service you can just run:
-  	mysql.server start
 
-	# To start elasticsearch:
-  	brew services start elasticsearch
-	# Or, if you don't want/need a background service you can just run:
-  	elasticsearch
+	We've installed your MySQL database without a root password. To secure it run:
+	    mysql_secure_installation
+
+	MySQL is configured to only allow connections from localhost by default
+
+	To connect run:
+	    mysql -uroot
+
+	mysql@5.7 is keg-only, which means it was not symlinked into /usr/local,
+	because this is an alternate version of another formula.
+
+	If you need to have mysql@5.7 first in your PATH run:
+	  echo 'export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"' >> ~/.bash_profile
+
+	For compilers to find mysql@5.7 you may need to set:
+	  export LDFLAGS="-L/usr/local/opt/mysql@5.7/lib"
+	  export CPPFLAGS="-I/usr/local/opt/mysql@5.7/include"
+
+	For pkg-config to find mysql@5.7 you may need to set:
+	  export PKG_CONFIG_PATH="/usr/local/opt/mysql@5.7/lib/pkgconfig"
+
+
+	To have launchd start mysql@5.7 now and restart at login:
+	  brew services start mysql@5.7
+	Or, if you don't want/need a background service you can just run:
+	  /usr/local/opt/mysql@5.7/bin/mysql.server start
+
+
+	To have launchd start elasticsearch now and restart at login:
+	  brew services start elasticsearch
+	Or, if you don't want/need a background service you can just run:
+	  elasticsearch
 
 Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
 
