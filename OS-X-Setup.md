@@ -1,12 +1,22 @@
 **Note:** We strongly encourage use of our [[Vagrant package|Development Environment]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
+# Setup and installation
+
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [Xcode](https://developer.apple.com/xcode/) and therefore have the GNU toolchain. None of this needs to be run as root.
 
-__1. Install [Homebrew](http://brew.sh)__ or some other package manager. These instructions will assume you have installed brew. To get brew:
+## 1. Install a package manager
+
+These instructions will assume you have installed the package manager [Homebrew](http://brew.sh). To get Homebrew:
 
 	/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-__2. Get the right Ruby version__ to avoid compatibility issues. There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you're done. If not, you'll need to install one and get yourself rubied up. These instructions assume you're using rbenv. To install rbenv via brew:
+## 2. Get Ruby
+
+While macOS comes with Ruby pre-installed, you'll want to use the same version as us to avoid compatibility issues. 
+
+There are two competing ways of managing Ruby environments on Unixes these days: [rbenv](https://github.com/rbenv/rbenv) and [RVM](http://rvm.io/). If you're already using one of these, you can set it to Ruby 2.3.4 and you're done. Otherwise, you'll need to install one and get yourself rubied up. 
+
+These instructions will assume you're using rbenv. To install rbenv using Homebrew:
 
 	brew install rbenv rbenv-gemset ruby-build
 
@@ -19,13 +29,20 @@ Follow the [setup instructions on the rbenv page](https://github.com/rbenv/rbenv
 
 If running `ruby -v` does not return the Ruby version you have set, you may still need to [add rbenv to bash](https://gorails.com/setup/osx/10.14-mojave#ruby).
 
-__3. Install software prerequisites__ including git, Redis, Elasticsearch, and MySQL:
+## 3. Install, start, and configure prerequisites
 
 	brew install git imagemagick redis mysql@5.7 elasticsearch
 	brew tap homebrew/cask
 	brew cask install phantomjs
 
-Note that if you don't have Java installed, you may need to install it for Elasticsearch. Homebrew will give you an error and some instructions; follow them and then try `brew install elasticsearch` again.
+If you don't have Java installed, you will need to install it for Elasticsearch. Homebrew will give you an error and some instructions:
+
+	elasticsearch: Java 1.8 is required to install this formula.
+	Install AdoptOpenJDK 8 with Homebrew Cask:
+	  brew cask install homebrew/cask-versions/adoptopenjdk8
+	Error: An unsatisfied requirement failed this build.
+
+Follow the instructions and run `brew install elasticsearch` again.
 
 Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands:
 
@@ -74,26 +91,32 @@ Because we're on an alternate version of MySQL, we'll need to force a symlink be
 
 Then run `mysql_secure_installation` and follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
 
-__4.__ You can now simply clone the source if you want:
+## 4. Get the source code
+
+Now you can simply clone the source:
 
 	git clone https://github.com/otwcode/otwarchive.git
 
-If you want to participate in the project and send pull requests the easy way, you should probably instead make yourself an account on [GitHub](https://github.com/) if you don't already have one. [Fork the repo](https://github.com/otwcode/otwarchive/fork)! Get a copy of your repo locally using either the [excellent GitHub for Mac client](http://mac.github.com/) or the command line:
+If you want to participate in the project and create pull requests the easy way, you should probably instead make yourself an account here on [GitHub](https://github.com/) if you don't already have one. [Fork the repo](https://github.com/otwcode/otwarchive/fork)! Get a copy of your repo locally using either the [excellent GitHub for Mac client](http://mac.github.com/) or the command line:
 
 	git clone git@github.com:YOURGITHUB/otwarchive.git
 	git remote add upstream git://github.com/otwcode/otwarchive.git
 
 You add the original repository as a remote so you can track changes made to official repo.
 
-__5.__ `cd` to the project directory. You're now looking at a typical Rails app. It uses bundler to manage dependencies, so you can install those easily:
+## 5. Install the gems
+
+`cd` to the project directory. You're now looking at a typical Rails app. It uses [Bundler](https://bundler.io) to manage dependencies, so you can install those easily:
 
 	gem install bundler
 	rbenv rehash
 	bundle install
 
-If you find that bundle install fails when installing MySQL2, you may have installed a newer and incompatible version of MySQL, such as version 8.x. Check your version with `mysql -V`. If it looks like `mysql  Ver 14.14 Distrib 5.7.26, for osx10.14 (x86_64)` or similar, the MySQL version is correct. You may have to [configure Bundler to use Homebrew's openssl directory when install the mysql2 gem](https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580).
+If you find that `bundle install` fails when installing the [Mysql2 gem](https://github.com/brianmario/mysql2), you may have installed a newer and incompatible version of MySQL, such as version 8.x. You can check your version with `mysql -V`. 
 
-__6.__ Configure MySQL.
+If your MySQL version is correct, you may have to [configure Bundler to use Homebrew's openssl directory when installing Mysql2](https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580).
+
+## 6. Configure MySQL
 
 	cp config/database.example config/database.yml
 
@@ -103,18 +126,18 @@ Edit the `database.yml` file and give it the MySQL username and password combo y
 	bundle exec rake db:schema:load
 	bundle exec rake db:migrate
 
-**Note:** if you're getting an error on `schema:load`, you may need to either:
+**Note:** If you're getting an error on `schema:load`, you may need to either:
 * Comment out `factory_girl` and `factory_girl_rails` in the Gemfile, bundle, and try running `bundle exec rake db:schema:load` again.
 * Or, if getting `No such file or directory: redis.yml` Run **Step 7.** first, `cp config/redis.example config/redis.yml` then try running `bundle exec rake db:schema:load` again.
 
 
-__7.__ Configure Redis.
+## 7. Configure Redis
 
 	cp config/redis.example config/redis.yml
 	
 If you're not already using redis in other projects, change `dev.ao3.org` to `localhost` and move to the next step. If you are, read on.
 
-Unfortunately, the redis initialization forces you to set up redis using a 'hostname:port' string instead of just taking a hash like you might expect. This doesn't let you specify which redis database to use, which if you're already got data in a redis instance is unacceptable. Let's fix that.
+Unfortunately, the Redis initialization forces you to set up Redis using a 'hostname:port' string instead of just taking a hash like you might expect. This doesn't let you specify which Redis database to use, which if you've already got data in a Redis instance is unacceptable. Let's fix that.
 
 Edit `config/initializers/gem-plugin_config/redis.rb`. Replace these two lines:
 
@@ -140,9 +163,11 @@ Put something like this into your `redis.yml`. Your db numbers might vary.
 		:port: 6379
 		:db: 16
 
-__8.__ Edit `config/local.yml` and add anything to it that you want to change from `config/config.yml`. The file must be present even if empty.
+## 8. Update your local config file
 
-__9.__ Run the app:
+Edit `config/local.yml` and add anything to it that you want to change from `config/config.yml`. The file must be present even if empty.
+
+## 9. Run the app:
 
 	bundle exec rails server
 
@@ -156,7 +181,7 @@ Newer versions of Ruby are using a YAML engine that doesn't allow symbols in YAM
 	
 You can now visit [http://localhost:3000/](http://localhost:3000/) in your browser of choice and see an empty local archive.
 
-__10.__ To seed your database and load the site styles, run
+## 10. Seed your database and load the site styles
 
 	bundle exec rake db:otwseed
 	bundle exec rake work:missing_stat_counters
@@ -164,7 +189,9 @@ __10.__ To seed your database and load the site styles, run
 
 You may also wish to [[create additional admin and user accounts|Development Data]].
 
-__11.__ To create your Elasticsearch indexes (and fill them with data), run the tasks in [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
+## 11. Create Elasticsearch indexes
+
+To create your search indexes (and fill them with data), run the tasks in [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 
 	bundle exec rake search:index_tags
 	bundle exec rake search:index_works
@@ -173,14 +200,15 @@ __11.__ To create your Elasticsearch indexes (and fill them with data), run the 
 
 Note: If the above commands error with `Failed to open TCP connection to 127.0.0.1:9400` you might need to re-config to the port your elasticsearch is running on (i.e. Homebrew uses :9200 by default). Edit the port `ES_URL` in `config.yml`. 
 
-__12.__ Now that you know you have a working install, you can install [Puma-dev](https://github.com/puma/puma-dev) and use nicer URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
+## 12. Get a nicer URL
 
+Now that you know you have a working install, you can install [Puma-dev](https://github.com/puma/puma-dev) and use prettier URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
 
-__13.__ To set up your test database, run
+## 13. Set up your test database
 
 	bundle exec rake db:test:prepare
 
-You'll need to edit `redis-cucumber.yml` to get redis to work with cucumber tests. Remove the line that says
+You'll need to edit `redis-cucumber.yml` to get Redis to work with cucumber tests. Remove the line that says
 
         dbfilename log/redis-cucumber-dump.rdb   
 
