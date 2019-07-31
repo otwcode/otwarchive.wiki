@@ -31,27 +31,31 @@ If <code>ruby -v</code> does not return the Ruby version you have set, you may s
 
 == 3. Install, start, and configure prerequisites ==
 
-  brew install git imagemagick redis mysql@5.7 elasticsearch
-  brew tap homebrew/cask
-  brew cask install phantomjs
+ brew install git imagemagick redis mysql@5.7 elasticsearch
+ brew tap homebrew/cask
+ brew cask install phantomjs
 
 If you don't have Java installed, you will need to install it for Elasticsearch. Homebrew will give you an error and some instructions:
 
-  elasticsearch: Java 1.8 is required to install this formula.
-  Install AdoptOpenJDK 8 with Homebrew Cask:
-    brew cask install homebrew/cask-versions/adoptopenjdk8
-  Error: An unsatisfied requirement failed this build.
+ elasticsearch: Java 1.8 is required to install this formula.
+ Install AdoptOpenJDK 8 with Homebrew Cask:
+   brew cask install homebrew/cask-versions/adoptopenjdk8
+ Error: An unsatisfied requirement failed this build.
 
 Follow the instructions and run <code>brew install elasticsearch</code> again.
 
 Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands:
+  
+ To have launchd start redis now and restart at login:
+   brew services start redis
+ Or, if you don't want/need a background service you can just run:
+   redis-server /usr/local/etc/redis.conf
 
-  To have launchd start redis now and restart at login:
-    brew services start redis
-  Or, if you don't want/need a background service you can just run:
-    redis-server /usr/local/etc/redis.conf
-  
-  
+ To have launchd start elasticsearch now and restart at login:
+   brew services start elasticsearch
+ Or, if you don't want/need a background service you can just run:
+   elasticsearch
+
   We've installed your MySQL database without a root password. To secure it run:
     mysql_secure_installation
   
@@ -73,17 +77,10 @@ Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just
   For pkg-config to find mysql@5.7 you may need to set:
     export PKG_CONFIG_PATH="/usr/local/opt/mysql@5.7/lib/pkgconfig"
   
-  
   To have launchd start mysql@5.7 now and restart at login:
     brew services start mysql@5.7
   Or, if you don't want/need a background service you can just run:
     /usr/local/opt/mysql@5.7/bin/mysql.server start
-  
-  
-  To have launchd start elasticsearch now and restart at login:
-    brew services start elasticsearch
-  Or, if you don't want/need a background service you can just run:
-    elasticsearch
 
 Because we're on an alternate version of MySQL, we'll need to force a symlink before we can follow the other setup instructions:
 
