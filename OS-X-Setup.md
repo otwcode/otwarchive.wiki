@@ -25,6 +25,8 @@ __3.__ Install git and some other software prerequisites (Redis, Elasticsearch, 
 	brew tap homebrew/cask
 	brew cask install phantomjs
 
+Note that if you don't have Java installed, you may need to install it for Elasticsearch. Homebrew will give you an error and some instructions; follow them and then try brew install elasticsearch again.
+
 Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands. These will look something like this:
 
 	# To have launchd start redis now and restart at login:
