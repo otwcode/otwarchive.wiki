@@ -35,6 +35,21 @@ Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just
 	  redis-server /usr/local/etc/redis.conf
 
 
+	To have launchd start mysql@5.7 now and restart at login:
+	  brew services start mysql@5.7
+	Or, if you don't want/need a background service you can just run:
+	  /usr/local/opt/mysql@5.7/bin/mysql.server start
+
+
+	To have launchd start elasticsearch now and restart at login:
+	  brew services start elasticsearch
+	Or, if you don't want/need a background service you can just run:
+	  elasticsearch
+
+Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
+
+The instructions will look like this:
+
 	We've installed your MySQL database without a root password. To secure it run:
 	    mysql_secure_installation
 
@@ -55,20 +70,6 @@ Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just
 
 	For pkg-config to find mysql@5.7 you may need to set:
 	  export PKG_CONFIG_PATH="/usr/local/opt/mysql@5.7/lib/pkgconfig"
-
-
-	To have launchd start mysql@5.7 now and restart at login:
-	  brew services start mysql@5.7
-	Or, if you don't want/need a background service you can just run:
-	  /usr/local/opt/mysql@5.7/bin/mysql.server start
-
-
-	To have launchd start elasticsearch now and restart at login:
-	  brew services start elasticsearch
-	Or, if you don't want/need a background service you can just run:
-	  elasticsearch
-
-Then follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
 
 __4.__ You can now simply clone the source if you want:
 
