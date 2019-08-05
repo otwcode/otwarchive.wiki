@@ -117,15 +117,9 @@ If your MySQL version is correct, you may have to [https://github.com/brianmario
 
   cp config/database.example config/database.yml
 
-Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake tasks to build the db tables:
+Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake tasks to build the database tables:
 
   bundle exec rake db:create:all
-  bundle exec rake db:schema:load
-  bundle exec rake db:migrate
-
-'''Note:'''If you're getting an error on <code>schema:load</code>, you may need to either:
-* Comment out <code>factory_girl</code> and <code>factory_girl_rails</code> in the Gemfile, bundle, and try running <code>bundle exec rake db:schema:load</code> again.
-* Or, if getting <code>No such file or directory: redis.yml</code>, follow '''Step 7.''' first, and then try running <code>bundle exec rake db:schema:load</code> again.
 
 
 == 7. Configure Redis ==
@@ -160,11 +154,18 @@ Put something like this into your <code>redis.yml</code>. Your db numbers might 
         :port: 6379
         :db: 16
 
-== 8. Update your local config file ==
+== 8. Load the database schema ==
+
+  bundle exec rake db:schema:load
+  bundle exec rake db:migrate
+
+'''Note:''' If you're getting an error on <code>schema:load</code>, you may need to comment out <code>factory_girl</code> and <code>factory_girl_rails</code> in the Gemfile, bundle, and try running <code>bundle exec rake db:schema:load</code> again.
+
+== 9. Update your local config file ==
 
 Edit <code>config/local.yml</code> and add anything to it that you want to change from <code>config/config.yml</code>. The file must be present even if empty.
 
-== 9. Run the app ==
+== 10. Run the app ==
 
   bundle exec rails server
 
@@ -178,7 +179,7 @@ Newer versions of Ruby are using a YAML engine that doesn't allow symbols in YAM
 	
 You can now visit [http://localhost:3000/ http://localhost:3000/] in your browser of choice and see an empty local archive.
 
-== 10. Seed your database and load the site styles ==
+== 11. Seed your database and load the site styles ==
 
   bundle exec rake db:otwseed
   bundle exec rake work:missing_stat_counters
@@ -186,7 +187,7 @@ You can now visit [http://localhost:3000/ http://localhost:3000/] in your browse
 
 You may also wish to [[Development Data|create additional admin and user accounts]].
 
-== 11. Create Elasticsearch indexes ==
+== 12. Create Elasticsearch indexes ==
 
 To create your search indexes (and fill them with data), run the tasks in [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 
@@ -197,11 +198,11 @@ To create your search indexes (and fill them with data), run the tasks in [https
 
 '''Note:''' If the above commands error with <code>Failed to open TCP connection to 127.0.0.1:9400</code>, you might need to reconfigure to the port your Elasticsearch is running on (i.e. Homebrew uses :9200 by default). Edit the port <code>ES_URL</code> in <code>config.yml</code>. 
 
-== 12. Get a nicer URL ==
+== 13. Get a nicer URL ==
 
 Now that you know you have a working install, you can install [https://github.com/puma/puma-dev Puma-dev] and use prettier URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
 
-== 13. Set up your test database ==
+== 14. Set up your test database ==
 
   bundle exec rake db:test:prepare
 
