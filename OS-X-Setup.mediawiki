@@ -117,7 +117,7 @@ If your MySQL version is correct, you may have to [https://github.com/brianmario
 
   cp config/database.example config/database.yml
 
-Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake tasks to build the database tables:
+Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake task to build the database tables:
 
   bundle exec rake db:create:all
 
