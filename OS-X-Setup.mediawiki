@@ -159,7 +159,7 @@ Put something like this into your <code>redis.yml</code>. Your db numbers might 
   bundle exec rake db:schema:load
   bundle exec rake db:migrate
 
-'''Note:''' If you're getting an error on <code>schema:load</code>, you may need to comment out <code>factory_girl</code> and <code>factory_girl_rails</code> in the Gemfile, bundle, and try running <code>bundle exec rake db:schema:load</code> again.
+'''Note:''' If you're getting an error on <code>schema:load</code>, you may need to comment out <code>factory_girl</code> and <code>factory_girl_rails</code> in the Gemfile, bundle, and try running <code>bundle exec rake db:schema:load</code> again. When you're done, don't forget to uncomment the lines and run <code>bundle install</code> again.
 
 == 9. Update your local config file ==
 
