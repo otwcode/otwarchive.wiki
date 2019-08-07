@@ -206,7 +206,7 @@ Now that you know you have a working install, you can install [https://github.co
 
   bundle exec rake db:test:prepare
 
-You'll need to edit <code>redis-cucumber.yml</code> to get Redis to work with cucumber tests. Remove the line that says
+You'll need to edit <code>redis-cucumber.conf</code> to get Redis to work with cucumber tests. Remove the line that says
 
   dbfilename log/redis-cucumber-dump.rdb   
 
