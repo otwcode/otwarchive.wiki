@@ -25,7 +25,7 @@ otwarchive_vagrant/   <-- the project directory, you can name it whatever
 
 == Create the virtual machine ==
 
-In a terminal, create a Vagrantfile:
+We use the box [https://app.vagrantup.com/aooo/boxes/ao3_1 aooo/ao3_1]. In a terminal, create a Vagrantfile:
 
 <pre>
 cd otwarchive_vagrant
