@@ -17,7 +17,8 @@ You will need a good text editor on your computer to edit the code. There are ma
 
 Whatever text editor you pick, you need to configure its settings or preferences so that you edit with the same style as all the other coders.
 
-Change the settings/preferences to:
+<p>Change the settings/preferences to:</p>
+
 * convert all tabs to spaces
 * make tabs 2 spaces wide
 * use UTF-8 encoding (without byte-order mark, if that is offered as an option)
@@ -34,7 +35,7 @@ If you're new to Ruby on Rails -- or if your skills are a little rusty -- there 
 * [http://railsforzombies.org/ Rails for Zombies]
 * [http://github.com/styleguide/ruby Ruby Style Guide]
 
-There are also a variety of resources that can help you familiarize (or re-familiarize!) yourself with Git:
+<p>There are also a variety of resources that can help you familiarize (or re-familiarize!) yourself with Git:</p>
 
 * [http://cheat.errtheblog.com/s/git Git Cheatsheet]
 * [http://pcottle.github.io/learnGitBranching/ Learn Git Branching]
