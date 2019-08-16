@@ -26,6 +26,7 @@ Change the settings/preferences to:
 = Learn Ruby and Git =
 
 If you're new to Ruby on Rails -- or if your skills are a little rusty -- there are a number of resources that can help:
+
 * [https://ruby.github.io/TryRuby/ Try Ruby]
 * [https://www.codecademy.com/learn/learn-ruby Codecademy: Ruby]
 * [http://www.codecademy.com/en/glossary/ruby Codecademy: Ruby Glossary]
@@ -34,6 +35,7 @@ If you're new to Ruby on Rails -- or if your skills are a little rusty -- there 
 * [http://github.com/styleguide/ruby Ruby Style Guide]
 
 There are also a variety of resources that can help you familiarize (or re-familiarize!) yourself with Git:
+
 * [http://cheat.errtheblog.com/s/git Git Cheatsheet]
 * [http://pcottle.github.io/learnGitBranching/ Learn Git Branching]
 * [http://chris.beams.io/posts/git-commit/ How to Write a Git Commit Message]
