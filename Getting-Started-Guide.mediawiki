@@ -15,9 +15,9 @@ You will need a good text editor on your computer to edit the code. There are ma
 * '''All Platforms:''' Official OTW volunteers can also use the Archive's OpenSource license for [https://www.jetbrains.com/ruby/ JetBrains' RubyMine], a full-fledged IDE which allows you to debug code, manage remote repositories and Git, all from within one package.
 * '''All Platforms:''' [https://code.visualstudio.com Visual Studio Code] (free)
 
-Whatever text editor you pick, you need to configure its settings or preferences so that you edit with the same style as all the other coders.
+<p>Whatever text editor you pick, you need to configure its settings or preferences so that you edit with the same style as all the other coders.</p>
 
-<p>Change the settings/preferences to:</p>
+Change the settings/preferences to:
 
 * convert all tabs to spaces
 * make tabs 2 spaces wide
