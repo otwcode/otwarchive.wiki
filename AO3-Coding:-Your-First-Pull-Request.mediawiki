@@ -205,7 +205,7 @@ Now that your GitHub repository includes the branch with your changes, you'll cr
 #* '''Include a link to the Jira issue you worked on in the comment area of your pull request''' to make life easier for the reviewers and who will merge your code and the testers who will test it.
 #* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily (Note: not all contributors have permission to tag issues, only do this if you can).
 
-If you've already opened a pull request and find something in it that needs to be changed, don't worry! You can go back to work on the same branch you've been using, [[AO3 Coding: Your First Pull Request#git commit -m "AO3-1234 short message"|commit your changes]], and then [[AO3 Coding: Your First Pull Request#git push origin AO3-1234|push them up to GitHub]]. Your pull request will be automatically updated with a note about your new commit.
+If you've already opened a pull request and find something in it that needs to be changed, don't worry! You can go back to work on the same branch you've been using, [AO3 Coding: Your First Pull Request#git commit -m AO3-1234 short message|commit your changes]], and then [[AO3 Coding: Your First Pull Request#git push origin AO3-1234|push them up to GitHub]]. Your pull request will be automatically updated with a note about your new commit.
 
 
 === After submitting your pull request ===
