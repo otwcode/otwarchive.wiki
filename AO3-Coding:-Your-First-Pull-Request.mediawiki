@@ -30,7 +30,7 @@ Before you can start coding, you need to choose something to work on! We track o
 
 If you're using a webdev and you get a "Bad gateway" error, restart your unicorns: <code>start_my_unicorns</code>
 
-If you need to run background jobs (for instance, delivering mail or running challenge matching), you will need to start up Resque. It will need to keep running, so open a second shell window and start the queue: <code>QUEUE=* bundle exec rake environment resque:work</code>
+<p>If you need to run background jobs (for instance, delivering mail or running challenge matching), you will need to start up Resque. It will need to keep running, so open a second shell window and start the queue: <code>QUEUE=* bundle exec rake environment resque:work</code></p>
 
 
 
@@ -203,7 +203,7 @@ Now that your GitHub repository includes the branch with your changes, you'll cr
 # Select the branch you created for this issue and follow [https://help.github.com/articles/creating-a-pull-request/ GitHub's instructions to create a pull request].  
 #* '''Be sure to mention the issue number and a short description in the title of the pull request.''' The issue number will be filled in automatically if you named your branch AO3-1234. The title is included as a comment later, and it can help future work if this is descriptive.
 #* '''Include a link to the Jira issue you worked on in the comment area of your pull request''' to make life easier for the reviewers and who will merge your code and the testers who will test it.
-#* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily (Note: not all contributors have permission to tag issues, only do this if you can).
+#* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily. (Note: Not all contributors have permission to label issues. If you don't have permission, someone will be along to do it for you.)
 
 If you've already opened a pull request and find something in it that needs to be changed, don't worry! You can go back to work on the same branch you've been using, [[AO3 Coding: Your First Pull Request#git commit -m AO3-1234 short message|commit your changes]], and then [[AO3 Coding: Your First Pull Request#git push origin AO3-1234|push them up to GitHub]]. Your pull request will be automatically updated with a note about your new commit.
 
