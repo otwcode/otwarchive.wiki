@@ -9,7 +9,7 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
 
 = Commit Rules =
 
-* Your branch name should include the id of [https://otwarchive.atlassian.net/projects/AO3/issues the JIRA issue] you are working on, e.g. <code>AO3-1234</code> or <code>AO3-1234_short_description</code>
+* Your branch name should include the id of [https://otwarchive.atlassian.net/projects/AO3/issues the Jira issue] you are working on, e.g. <code>AO3-1234</code> or <code>AO3-1234_short_description</code>
 * Start every commit message with the issue id and include [http://chris.beams.io/posts/git-commit/ a meaningful explanation] of the changes in your commit, e.g. <code>AO3-1234 Fix typo in work.rb</code>
 * Commit only one thing at a time. Don't commit unrelated changes together, or a change and a fix at the same time.
 * Make sure that you are committing only the files you need.
@@ -31,8 +31,7 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
    bundle exec cucumber features
    bundle exec rspec spec
 
-* When submitting the pull request, include the issue number in the subject line and a link to the JIRA issue in your comment.
-** If you set the JIRA issue status to In Progress when you started worked, it will automatically update to In Review within an hour of your pull request submission. If this doesn't happen or you've forgotten to set the issue to In Progress, set the issue manually to In Review.
+* Follow the steps in [https://github.com/otwcode/otwarchive/wiki/AO3-Coding%3A-Your-First-Pull-Request#submitting-a-pull-request "Submitting a pull request"] and [https://github.com/otwcode/otwarchive/wiki/AO3-Coding:-Your-First-Pull-Request#after-submitting-your-pull-request "After submitting a pull request"] on the [[AO3 Coding: Your First Pull Request]] page.
 
 * Do something nice for yourself! :)
 
