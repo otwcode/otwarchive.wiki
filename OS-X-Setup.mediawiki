@@ -263,7 +263,7 @@ Example addition to <code>my.cnf</code>:
 
 In December 2018, we [https://archiveofourown.org/admin_posts/11871 converted the Archive's database to utf8mb4] ([https://otwarchive.atlassian.net/browse/AO3-4056 AO3-4056]). To convert your development database:
 
-'''1.''' Edit your MySQL config file (see [[OS-X-Setup#MySQL_sql_modeonly_full_group_by_error|the previous section]] for its location) to have:
+'''1.''' Edit your MySQL config file (see [[#MySQL_sql_modeonly_full_group_by_error|the previous section]] for its location) to have:
 
 <pre>
 [mysqld]
