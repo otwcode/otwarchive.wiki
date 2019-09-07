@@ -258,3 +258,47 @@ Example addition to <code>my.cnf</code>:
   sql_mode=STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
 
 '''3.''' After updating <code>my.cnf</code>, restart your MySQL server.
+
+== MySQL utf8mb4 upgrade ==
+
+In December 2018, we [https://archiveofourown.org/admin_posts/11871 converted the Archive's database to utf8mb4] ([https://otwarchive.atlassian.net/browse/AO3-4056 AO3-4056]). To convert your development database:
+
+'''1.''' Edit your MySQL config file (see [[OS-X-Setup#MySQL_sql_modeonly_full_group_by_error|the previous section]] for its location) to have:
+
+<pre>
+[mysqld]
+innodb_file_format = Barracuda
+innodb_large_prefix
+innodb_file_per_table = 1
+</pre>
+
+'''2.''' Restart your MySQL server:
+
+<pre>
+brew services restart mysql
+</pre>
+
+'''3.''' Update your <code>config/database.yml</code>. If you find a section like this:
+
+<pre>
+encoding: utf8
+collation: utf8_general_ci
+</pre>
+
+change it to:
+
+<pre>
+encoding: utf8mb4
+collation: utf8mb4_unicode_ci
+</pre>
+
+'''3.''' Create a new migration <code>ConvertDatabaseToUtf8mb4</code>, as seen in the guide "[
+http://web.archive.org/web/20181012170535/https://railsmachine.com/articles/2017/05/19/converting-a-rails-database-to-utf8mb4.html Converting a Rails database to Utf8mb4 without downtime or data loss]", and run it.
+
+Because this migration is buggy ([https://otwarchive.atlassian.net/browse/AO3-5611 AO3-5611]), rerun the migration 20190207034230 to fix the string default values:
+
+<pre>
+bundle exec rake db:migrate:up VERSION=20190207034230
+</pre>
+
+'''4.''' Repeat the previous step for your test database.
