@@ -298,7 +298,7 @@ http://web.archive.org/web/20181012170535/https://railsmachine.com/articles/2017
 Because this migration is buggy ([https://otwarchive.atlassian.net/browse/AO3-5611 AO3-5611]), rerun the migration 20190207034230 to fix the string default values:
 
 <pre>
-bundle exec rake db:migrate:up VERSION=20190207034230
+bundle exec rake db:migrate:redo VERSION=20190207034230
 </pre>
 
 '''4.''' Repeat the previous step for your test database.
