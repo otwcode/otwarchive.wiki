@@ -301,4 +301,4 @@ Because this migration is buggy ([https://otwarchive.atlassian.net/browse/AO3-56
 bundle exec rake db:migrate:redo VERSION=20190207034230
 </pre>
 
-'''4.''' Repeat the previous step for your test database.
+'''4.''' Repeat the previous step for your test database. To check if your test database is converted correctly, you can run [https://github.com/otwcode/otwarchive/blob/ad1309719ff258510a5c208ce735a06c1a77d202/features/works/work_create.feature#L11-L27 the test to create a work with emojis in its title and content].
