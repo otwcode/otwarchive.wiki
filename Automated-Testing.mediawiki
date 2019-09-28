@@ -93,6 +93,8 @@ Other tests fail intermittently, particularly when run on Travis:
 ** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
 * Tag Sets
 ** <code>cucumber features/tag_sets/tag_set.feature:141</code> # Scenario: A moderator should be able to manually set up and remove associations between tags in their set on the main tag set edit page
+* Works
+** <code>cucumber features/works/work_create.feature:52</code> # Scenario: Creating a new work with everything filled in, and we do mean everything
 
 = Pending Tests =
 
