@@ -14,16 +14,16 @@ These instructions will assume you have installed the package manager [http://br
 
 While macOS comes with Ruby pre-installed, you'll want to use the same version as us to avoid compatibility issues. 
 
-There are two competing ways of managing Ruby environments on Unixes these days: [https://github.com/rbenv/rbenv rbenv] and [https://rvm.io/ RVM]. If you're already using one of these, you can set it to Ruby 2.3.4 and you're done. Otherwise, you'll need to install one and get yourself rubied up. 
+There are two competing ways of managing Ruby environments on Unixes these days: [https://github.com/rbenv/rbenv rbenv] and [https://rvm.io/ RVM]. If you're already using one of these, you can set it to Ruby 2.6.5 and you're done. Otherwise, you'll need to install one and get yourself rubied up. 
 
 These instructions will assume you're using rbenv. To install rbenv using Homebrew:
 
   brew install rbenv rbenv-gemset ruby-build
 
-Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.3.4:
+Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.6.5:
 
-  rbenv install 2.3.4
-  rbenv global 2.3.4
+  rbenv install 2.6.5
+  rbenv global 2.6.5
   rbenv rehash
   ruby -v
 
