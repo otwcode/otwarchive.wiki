@@ -87,7 +87,8 @@ Some tests currently fail when run locally, but not in CI, due to environment di
 
 Other tests fail intermittently, particularly when run on Travis:
 
-* Collections
+* Other A
+** <code>cucumber features/other_a/autocomplete.feature:14</code> # Scenario: If a fandom is entered, only characters/relationships in the fandom
 ** <code>cucumber features/other_a/autocomplete.feature:51</code> # Scenario: Collection autocomplete shows collection title and name
 * Tags and Wrangling
 ** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
