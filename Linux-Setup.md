@@ -1,6 +1,6 @@
 **Note:** We strongly encourage use of our [[Vagrant package|Development Environment]] to set up your dev environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
-This guide is intended for people who who want to set up the archive software for development purposes and who are experienced with Linux; i.e. know how to use the package manager and the command line. It was tested on Debian Squeeze; package names might differ slightly for other Linux distributions.
+This guide is intended for people who who want to set up the archive software for development purposes and who are experienced with Linux; i.e. know how to use the package manager and the command line. It was tested on Ubuntu Xenial; package names might differ slightly for other Linux distributions.
 
 
 ## Getting the source code
@@ -22,24 +22,24 @@ You will see what files will be downloaded, it will take a while until the whole
 
 ## Getting the required software to run the archive
 
-Now for the interesting part: Getting the archive to run on our own machine! We will need a full Ruby >= 1.9.1 and MySQL >= 5.0 setup, as well as some additional libraries.
+Now for the interesting part: Getting the archive to run on our own machine! We will need a full Ruby >= 2.6 and MySQL >= 5.0 setup, as well as some additional libraries.
 
 The following packages need to be installed (as root):
 
 ```
-aptitude install git ruby1.9.1 ruby1.9.1-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
+aptitude install git ruby2.6 ruby2.6-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
 ```
 
-(If your distribution's default Ruby version is 1.9.1 or higher, you can omit the version number and go with whatever your distribution provides. On Debian Squeeze, however, 1.8 is the default and you might not be able to uninstall it if other installed programs depend on it, and 1.9.1 is the latest version. In this case, you have to be careful always to use the right Ruby version, i.e. >= 1.9.1)
+(If your distribution's default Ruby version is 2.6 or higher, you can omit the version number and go with whatever your distribution provides. On Ubuntu Xenial however, 2.3 is the default and you might not be able to uninstall it if other installed programs depend on it. In this case, you have to be careful always to use the right Ruby version, i.e. >= 2.6)
 
-(If for some reason your Linux distribution doesn't provide a suitable Ruby version, you'll have to compile Ruby yourself, see _Appendix: Compiling Ruby_.)
+(If for some reason your Linux distribution doesn't provide a suitable Ruby version, it might be possible to use a 3rd party repository (this was last tested with the Brightbox one), or you'll have to compile Ruby yourself, see _Appendix: Compiling Ruby_.)
 
 It should ask you for a password you want to use for the MySQL root (not to be confused with the the root of your Linux system), and it will start the MySQL server in the background. From now on, the MySQL server will automatically start at boot time.
 
 The Rails framework will not be installed via the Linux package management, but via Ruby's package management, `gem`. Still as root, type
 
 ```
-gem1.9.1 install rails bundler
+gem2.6 install rails bundler
 ```
 
 (Again, you can omit the version number if your default Ruby version is the right one.)
@@ -47,16 +47,16 @@ gem1.9.1 install rails bundler
 You might want to create links pointing to the rails and bundler executables, e.g.
 
 ```
-ln -s /var/lib/gems/1.9.1/gems/rails-3.0.3/bin/rails /usr/bin/rails
-ln -s /var/lib/gems/1.9.1/gems/bundler-1.0.7/bin/bundle /usr/bin/bundle
+ln -s /var/lib/gems/2.6.5/gems/rails-3.0.3/bin/rails /usr/bin/rails
+ln -s /var/lib/gems/2.6.5/gems/bundler-1.17.3/bin/bundle /usr/bin/bundle
 ```
 
-Adjust the path names to your rails and bundler version number; however, 1.9.1 might still be correct even for Ruby 1.9.2.
+Adjust the path names to your rails and bundler version number.
 
 (If your default Ruby version is not the right one, you will have to adjust those two files: The first line should then read
 
 ```
-#!/usr/bin/env ruby1.9.1
+#!/usr/bin/env ruby2.6.5
 ```
 
 instead of
@@ -91,13 +91,16 @@ cp config/config.yml config/local.yml
 cp config/redis.example config/redis.yml
 ```
 
+And adjust so that the redis config is not pointing at dev.ao3.org; for now do:
+open config/redis.yml and change `redis.ao3.org` and `dev.ao3.org` to `0.0.0.0`.
+
 Now you need to create the database schema in the database:
 
 ```
-rake1.9.1 db:create:all
+rake2.6.5 db:create:all
 ```
 
-(Again, you can omit the version number if your default Ruby version is the right one.)
+(Again, you can omit the version number if your default Ruby version is the right one. You may need to run it as `bundle exec rake db:create:all`.)
 
 To start with an empty database, use
 
@@ -108,22 +111,23 @@ rake db:schema:migrate
  
 Note: MySQL 5.7 does not support null defaults for primary keys. This means that if your local MySQL version is 5.7 or higher, you'll need to override the default for primary keys, as described in [this StackOverflow link](http://stackoverflow.com/questions/33742967/primary-key-issue-with-creating-tables-in-rails-using-rake-dbmigrate-command-wi). Placing the file in the directory described by that answer (there will not be a preexisting file) should allow the schema load to run without issues.
 
-*(TODO: Can you still use the seed data? rake db:otwseed used to work, but we haven't tried it in a while)*
+The seed data should still work as of 12.10.2019.
 
 To create an admin account, run
 
 ```
+apt install pwgen
 script/create_admin.rb
 ```
 
 (If you are not using the default Ruby version, you need to edit `script/rails` beforehand so that the first line points to the right ruby executable:
 
 ```
-#!/usr/bin/env ruby1.9.1
+#!/usr/bin/env ruby2.6.5
 ```
 )
 
-Finally, start Redis (the ampersand will start it as a detached process):
+Finally, start Redis (the ampersand will start it as a background process):
 
 ```
 redis-server &
@@ -165,11 +169,11 @@ You should see the following output:
 
 ```
 => Booting WEBrick
-=> Rails 3.0.3 application starting in development on http://0.0.0.0:3000
+=> Rails 6.0.0 application starting in development on http://0.0.0.0:3000
 => Call with -d to detach
 => Ctrl-C to shutdown server
 [2010-12-30 12:48:50] INFO  WEBrick 1.3.1
-[2010-12-30 12:48:50] INFO  ruby 1.9.2 (2010-08-18) [x86_64-linux]
+[2010-12-30 12:48:50] INFO  ruby 2.6.5 (2010-08-18) [x86_64-linux]
 [2010-12-30 12:48:50] INFO  WEBrick::HTTPServer#start: pid=3789 port=3000
 ```
 
@@ -178,6 +182,8 @@ You will also likely see errors related to Elasticsearch and Memcached connectiv
 Now open up a browser and visit http://localhost:3000/, you should see the archive's front page! You can login to your new admin account using the URL http://localhost:3000/admin/login. BTW, most of the archive configuration can be found in `config/config.yml`, which you should now have copied into `config/local.yml`.
 
 Note that the archive will run in development mode by default. This will give you additional debug information and will cause Rails to reload the source code on every request so that you don't have to restart the archive on code changes. On the downside, it will slow down the archive quite a bit.
+
+Take a look at: https://github.com/otwcode/otwarchive/wiki/Development-Data for tips on how to add some test user data to your instance.
 
 If you want to check the mails the archive would send (for example to create new accounts), you can find a copy of each mail in `otwarchive-read-only/log/development.log` (among lots and lots of other stuff ;-)
 
@@ -196,12 +202,14 @@ git pull upstream master
 To update your database after you have pulled changes from git, run:
 
 ```
-rake1.9.1 db:migrate
-rake1.9.1 after 
+rake12.3.3 db:migrate
+rake12.3.3 after 
 ```
 
 
 ## Appendix: Compiling Ruby
+
+TODO: Check if any of this is still accurate
 
 It's preferable to use Ruby packages that come with your Linux distribution, but if for some reason those cause problems (too old, bugs, ...), you'll have to compile Ruby yourself.
 
