@@ -97,7 +97,7 @@ open config/redis.yml and change `redis.ao3.org` and `dev.ao3.org` to `0.0.0.0`.
 Now you need to create the database schema in the database:
 
 ```
-rake2.6.5 db:create:all
+rake12.3.3 db:create:all
 ```
 
 (Again, you can omit the version number if your default Ruby version is the right one. You may need to run it as `bundle exec rake db:create:all`.)
