@@ -7,6 +7,8 @@
 
 '''Warning:''' On Windows, VirtualBox requires Hyper-V to be turned off. However, Hyper-V is required by Docker, so if you are using Docker, you may find you have to [https://superuser.com/a/643650 turn Hyper-V off manually and reboot].
 
+(Note: You might be okay with earlier versions of Vagrant, VirtualBox, or both, but no guarantees. If using an earlier version causes problems, you will probably have to debug them yourself, and you will need to adjust config parameters as necessary.)
+
 = First-time setup =
 
 Make a new directory for the project.
@@ -175,6 +177,12 @@ then refresh a bunch of things...
 
 == Update gems ==
 
+Note: If the Ruby version on the Vagrant box is older than the version referenced in the code in github, you will need to update it manually with:
+<pre>
+rvm use $(cat .ruby-version) --install --default
+</pre>
+
+Once Ruby is up to date, update gems with:
 <pre>
 bundle install
 </pre>
@@ -207,6 +215,18 @@ Run all pending migrations:
 bundle exec rake db:migrate
 </pre>
 
+Note: If you see an ArgumentError, eg:
+<pre>ArgumentError: Must pass :limit option</pre>
+This means some config parameters in the code on github are not yet in the Vagrant box. You will need to copy them into `config.yml` (or copy `config.yml` to `local.yml` and then copy the parameters into `local.yml`). On 12.10.2019, these were:
+<pre>
+RATE_LIMIT_NUMBER: 300
+RATE_LIMIT_PERIOD: 300
+RATE_LIMIT_LOGIN_ATTEMPTS: 5
+RATE_LIMIT_LOGIN_PERIOD: 20
+</pre>
+
+Then you can rerun the schema migrations and it should work.
+
 == Restart unicorns ==
 
 <pre>
@@ -234,6 +254,9 @@ setting /home/vagrant/app/current to /vagrant/otwarchive
                  \
                   \
 </pre>
+
+Now run:
+<pre>rails</pre>
 
 You should be able to browse your archive at http://127.0.0.1:7000/.
 
