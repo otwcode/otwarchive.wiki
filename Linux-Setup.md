@@ -165,15 +165,15 @@ Now, still as normal user and in the otwarchive-read-only directory, start the a
 rails server
 ```
 
-You should see the following output:
+You should see roughly the following output:
 
 ```
 => Booting WEBrick
-=> Rails 6.0.0 application starting in development on http://0.0.0.0:3000
+=> Rails 3.0.3 application starting in development on http://0.0.0.0:3000
 => Call with -d to detach
 => Ctrl-C to shutdown server
 [2010-12-30 12:48:50] INFO  WEBrick 1.3.1
-[2010-12-30 12:48:50] INFO  ruby 2.6.5 (2010-08-18) [x86_64-linux]
+[2010-12-30 12:48:50] INFO  ruby 1.9.2 (2010-08-18) [x86_64-linux]
 [2010-12-30 12:48:50] INFO  WEBrick::HTTPServer#start: pid=3789 port=3000
 ```
 
