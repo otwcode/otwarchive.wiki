@@ -6,6 +6,7 @@
 ** [[AO3 Coding: More About Git|More About Git]]
 ** Jira
 * Set Up Instructions
+** [[Docker]]
 ** [[Linux Setup|Linux]]
 ** [[OS X Setup|OS X]]
 ** [[Development Environment|Vagrant]] (All platforms)
