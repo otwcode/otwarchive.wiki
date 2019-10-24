@@ -177,7 +177,8 @@ then refresh a bunch of things...
 
 == Update gems ==
 
-Note: If the Ruby version on the Vagrant box is older than the version referenced in the code in github, you will need to update it manually with:
+Note: If the Ruby version of the Vagrant box is older than the version [https://github.com/otwcode/otwarchive/blob/master/.ruby-version used by the project], you need to update it manually:
+
 <pre>
 rvm use $(cat .ruby-version) --install --default
 </pre>
