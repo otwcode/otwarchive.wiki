@@ -24,11 +24,15 @@ Refer to the [[Automated Testing]] page for test-specific standards.
 
 You can check for style violations locally, without waiting until you have a pull request for [http://houndci.com Hound] to look at. You need to install RuboCop:
 
-    gem install rubocop
+<pre>
+gem install rubocop -v 0.72.0
+</pre>
 
 Then you can run it on any .rb file:
 
-    rubocop -c config/.rubocop.yml app/controllers/works_controller.rb
+<pre>
+rubocop -c config/.rubocop.yml app/controllers/works_controller.rb
+</pre>
 
 where [https://github.com/otwcode/otwarchive/blob/master/config/.rubocop.yml config/.rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above rubocop command checks the whole file, while Hound only looks at the lines you change.
 
