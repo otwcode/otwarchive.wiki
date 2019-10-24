@@ -13,7 +13,11 @@ For security, you should modify the default database password before starting yo
 2. In docker-compose.yml, change the MySQL root password to the same value (also default "change_me").
 ## Initialization
 From the repository root, run the initialization script:
-`./docker-init.sh`
+```sh
+./docker-init.sh
+```
 This will pull and build all required docker images, then copy all the required configuration files and run all the initialization tasks (setting up the DB, indexing search, etc.)
 ## Start Application
-`docker-compose up`
+```sh
+docker-compose up
+```
