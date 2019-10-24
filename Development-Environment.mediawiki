@@ -31,7 +31,7 @@ We use the box [https://app.vagrantup.com/aooo/boxes/ao3_1 aooo/ao3_1]. In a ter
 
 <pre>
 cd otwarchive_vagrant
-vagrant init aooo/ao3_1 --box-version=0.0.9
+vagrant init aooo/ao3_1 --box-version=0.0.11
 </pre>
 
 You can edit this file to give your development environment more computing resources,
@@ -40,7 +40,7 @@ for example, 4GB and 2 cores:
 <pre>
 Vagrant.configure(2) do |config|
   config.vm.box = "aooo/ao3_1"
-  config.vm.box_version = "0.0.9"
+  config.vm.box_version = "0.0.11"
   # default configurations...
 
   config.vm.provider "virtualbox" do |vb|
@@ -64,7 +64,7 @@ The output will look like:
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Importing base box 'aooo/ao3_1'...
 ==> default: Matching MAC address for NAT networking...
-==> default: Checking if box 'aooo/ao3_1' version '0.0.9' is up to date...
+==> default: Checking if box 'aooo/ao3_1' version '0.0.11' is up to date...
 ==> default: Setting the name of the VM: otwarchive_vagrant_default_1552239500513_47299
 ==> default: Clearing any previously set network interfaces...
 ==> default: Preparing network interfaces based on configuration...
@@ -215,18 +215,6 @@ Run all pending migrations:
 <pre>
 bundle exec rake db:migrate
 </pre>
-
-Note: If you see an ArgumentError, eg:
-<pre>ArgumentError: Must pass :limit option</pre>
-This means some config parameters in the code on github are not yet in the Vagrant box. You will need to copy them into `config.yml` (or copy `config.yml` to `local.yml` and then copy the parameters into `local.yml`). On 12.10.2019, these were:
-<pre>
-RATE_LIMIT_NUMBER: 300
-RATE_LIMIT_PERIOD: 300
-RATE_LIMIT_LOGIN_ATTEMPTS: 5
-RATE_LIMIT_LOGIN_PERIOD: 20
-</pre>
-
-Then you can rerun the schema migrations and it should work.
 
 == Restart unicorns ==
 
