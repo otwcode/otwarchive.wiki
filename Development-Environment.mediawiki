@@ -40,7 +40,7 @@ for example, 4GB and 2 cores:
 <pre>
 Vagrant.configure(2) do |config|
   config.vm.box = "aooo/ao3_1"
-  config.vm.box_version = "0.0.11"
+  #config.vm.box_version = "0.0.11"
   # default configurations...
 
   config.vm.provider "virtualbox" do |vb|
