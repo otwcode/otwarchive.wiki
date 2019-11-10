@@ -27,11 +27,13 @@ otwarchive_vagrant/   <-- the project directory, you can name it whatever
 
 == Create the virtual machine ==
 
+<!-- Note: this guide is tested up to version 0.0.13. -->
+
 We use the box [https://app.vagrantup.com/aooo/boxes/ao3_1 aooo/ao3_1]. In a terminal, create a Vagrantfile:
 
 <pre>
 cd otwarchive_vagrant
-vagrant init aooo/ao3_1 --box-version=0.0.11
+vagrant init aooo/ao3_1 --box-version=0.0.13
 </pre>
 
 You can edit this file to give your development environment more computing resources,
@@ -40,7 +42,7 @@ for example, 4GB and 2 cores:
 <pre>
 Vagrant.configure(2) do |config|
   config.vm.box = "aooo/ao3_1"
-  #config.vm.box_version = "0.0.11"
+  config.vm.box_version = "0.0.13"
   # default configurations...
 
   config.vm.provider "virtualbox" do |vb|
@@ -64,7 +66,7 @@ The output will look like:
 Bringing machine 'default' up with 'virtualbox' provider...
 ==> default: Importing base box 'aooo/ao3_1'...
 ==> default: Matching MAC address for NAT networking...
-==> default: Checking if box 'aooo/ao3_1' version '0.0.11' is up to date...
+==> default: Checking if box 'aooo/ao3_1' version '0.x.x' is up to date...
 ==> default: Setting the name of the VM: otwarchive_vagrant_default_1552239500513_47299
 ==> default: Clearing any previously set network interfaces...
 ==> default: Preparing network interfaces based on configuration...
@@ -203,7 +205,7 @@ Use `bundle info [gemname]` to see where a bundled gem is installed.
 Vagrant-specific versions of the settings files (e.g. database.yml, redis.yml, etc.) live at ~/conf. Before running anything, you need to copy them to your clone directory:
 
 <pre>
-cp ~/conf/* /vagrant/otwarchive/config/
+./bin/create_links_on_install
 </pre>
 
 They will also be copied over as part of '''start_my_unicorns''' or '''reset_test'''.
@@ -244,10 +246,7 @@ setting /home/vagrant/app/current to /vagrant/otwarchive
                   \
 </pre>
 
-Now run:
-<pre>rails</pre>
-
-You should be able to browse your archive at http://127.0.0.1:7000/.
+The Rails server processes are started, and you should be able to browse your archive at http://127.0.0.1:7000/.
 
 = Interact with the local archive =
 
