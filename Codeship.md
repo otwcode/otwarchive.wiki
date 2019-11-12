@@ -23,37 +23,36 @@ jdk_switcher use oraclejdk8
 ```
 
 7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
-```bash
-# The expectation is that this script is copied in to the test area
+```# The expectation is that this script is copied in to the test area
 # on Codeship rather than run as a single script as having timings for
 # each stage is useful.
 export RAILS_ENV=test
-bash ./script/prepare_codeship.sh
-# bash ./script/try_command.sh rspec "bundle exec rspec spec"
-bash ./script/try_command.sh rspec "bundle exec rspec spec/controllers"
-bash ./script/try_command.sh rspec "bundle exec rspec spec/miscellaneous"
-bash ./script/try_command.sh rspec "bundle exec rspec spec/models"
+bash ./script/codeship/test_prepare.sh
+# bash ./script/codeship/try.sh rspec "bundle exec rspec spec"
+bash ./script/codeship/try.sh rspec "bundle exec rspec spec/controllers"
+bash ./script/codeship/try.sh rspec "bundle exec rspec spec/miscellaneous"
+bash ./script/codeship/try.sh rspec "bundle exec rspec spec/models"
 bin/rails db:environment:set RAILS_ENV=test
 bundle exec rake db:drop
-bash ./script/prepare_codeship.sh
+bash ./script/codeship/test_prepare.sh
 # Adding "|| :" to the end of a command will force it to succeed,
 # useful for ignoring failed tests
-bash ./script/try_command.sh admins             "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh bookmarks          "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh collections        "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh comments_and_kudos "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh gift_exchanges     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh importing          "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh other_a            "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh other_b            "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh prompt_memes_a     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh prompt_memes_b     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh prompt_memes_c     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh search             "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh tag_sets           "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh tags_and_wrangling "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh users              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
-bash ./script/try_command.sh works              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh admins             "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh bookmarks          "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh collections        "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh comments_and_kudos "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh gift_exchanges     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh importing          "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh other_a            "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh other_b            "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh prompt_memes_a     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh prompt_memes_b     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh prompt_memes_c     "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh search             "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh tag_sets           "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh tags_and_wrangling "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh users              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
+bash ./script/codeship/try.sh works              "bundle exec cucumber --tags ~@browserstack -f Ao3Cucumber::Formatter -r features features/\$TEST_RUN"
 ```
 
 8. Choose "Save and go to dashboard" to save your configuration.
