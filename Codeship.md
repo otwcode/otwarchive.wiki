@@ -23,7 +23,8 @@ jdk_switcher use oraclejdk8
 ```
 
 7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
-```# The expectation is that this script is copied in to the test area
+```
+# The expectation is that this script is copied in to the test area
 # on Codeship rather than run as a single script as having timings for
 # each stage is useful.
 export RAILS_ENV=test
