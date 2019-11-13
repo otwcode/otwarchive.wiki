@@ -14,7 +14,8 @@ We use [Codeship](https://codeship.com) to run our tests on code we've merged, a
 
 5. For the "Configure Project" step, make sure "Select your technology to prepopulate basic commands" is set to "I want to create my own custom commands." 
 
-6. Under "Setup Commands," delete the suggested commands and enter the following: 
+6. Under "Setup Commands," delete the suggested commands and enter the following:
+
 ```bash
 rvm use $(cat .ruby-version) --install
 gem install bundler
@@ -22,8 +23,9 @@ jdk_switcher home oraclejdk8
 jdk_switcher use oraclejdk8
 ```
 
-7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text): 
-```
+7. On the same page, delete any commands under "Configure Test Pipelines" and enter the following (you may need to choose "+ Add Pipeline" first if there's nowhere to enter text):
+
+```bash
 # The expectation is that this script is copied in to the test area
 # on Codeship rather than run as a single script as having timings for
 # each stage is useful.
