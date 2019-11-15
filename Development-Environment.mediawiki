@@ -205,7 +205,7 @@ Use `bundle info [gemname]` to see where a bundled gem is installed.
 Vagrant-specific versions of the settings files (e.g. database.yml, redis.yml, etc.) live at ~/conf. Before running anything, you need to copy them to your clone directory:
 
 <pre>
-./bin/create_links_on_install
+create_links_on_install
 </pre>
 
 They will also be copied over as part of '''start_my_unicorns''' or '''reset_test'''.
