@@ -2,7 +2,11 @@
 
 We use [Codeship](https://codeship.com) to run our tests on code we've merged, and after the tests pass, it deploys the code to our staging environment so we can manually test it. We have it configured to retry feature groups three times if they fail.
 
-# How to set up Codeship
+# Skip tests
+
+If we know for sure a pull request's changes are not covered by our tests, and we just want to deploy them quickly to staging, we can add `[skip codeship tests]` to the merged commit message to do just that ([#3690](https://github.com/otwcode/otwarchive/pull/3690)).
+
+# Set up
 
 1. In your browser, go to [Codeship](https://codeship.com).
 
@@ -32,12 +36,10 @@ rvm use $(cat .ruby-version) --install
 # useful for ignoring failed tests
 export RAILS_ENV=test
 export CUCUMBER_FORMAT=Ao3Cucumber::Formatter
-
 ./script/codeship/test_prepare.sh
 ./script/codeship/try.sh rspec "bundle exec rspec spec/controllers"
 ./script/codeship/try.sh rspec "bundle exec rspec spec/miscellaneous"
 ./script/codeship/try.sh rspec "bundle exec rspec spec/models"
-
 ./script/codeship/test_prepare.sh
 ./script/codeship/try.sh admins             "bundle exec cucumber --tags ~@browserstack features/\$TEST_RUN"
 ./script/codeship/try.sh bookmarks          "bundle exec cucumber --tags ~@browserstack features/\$TEST_RUN"
