@@ -1,5 +1,3 @@
-**Note: This page is a work in progress!**
-
 We use [Codeship](https://codeship.com) to run our tests on code we've merged, and after the tests pass, it deploys the code to our staging environment so we can manually test it. We have it configured to retry feature groups three times if they fail.
 
 # Skip tests
