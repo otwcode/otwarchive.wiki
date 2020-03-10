@@ -36,8 +36,8 @@ export RAILS_ENV=test
 export CUCUMBER_FORMAT=Ao3Cucumber::Formatter
 ./script/codeship/test_prepare.sh
 ./script/codeship/try.sh rspec "bundle exec rspec spec/controllers"
-./script/codeship/try.sh rspec "bundle exec rspec spec/miscellaneous"
 ./script/codeship/try.sh rspec "bundle exec rspec spec/models"
+./script/codeship/try.sh rspec "bundle exec rspec --exclude-pattern 'spec/{controllers,models}/**/*.rb'"
 ./script/codeship/test_prepare.sh
 ./script/codeship/try.sh admins             "bundle exec cucumber --tags ~@browserstack features/\$TEST_RUN"
 ./script/codeship/try.sh bookmarks          "bundle exec cucumber --tags ~@browserstack features/\$TEST_RUN"
