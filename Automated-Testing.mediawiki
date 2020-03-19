@@ -87,8 +87,6 @@ Some tests currently fail when run locally, but not in CI, due to environment di
 
 Other tests fail intermittently, particularly when run on Travis:
 
-* Spec/Miscellaneous
-** <code>rspec ./spec/miscellaneous/mailers/user_mailer_spec.rb:124</code> # UserMailer invitation_to_claim HTML version lists the first imported work in an unordered list in the HTML body
 * Features/Importing
 ** <code>cucumber features/importing/archivist.feature:201</code> # Scenario: Orphan a work in response to an invite, taking name off it
 * Features/Other A
