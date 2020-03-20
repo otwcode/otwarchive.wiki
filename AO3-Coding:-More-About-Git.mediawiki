@@ -9,7 +9,7 @@ This page will guide you through some of the more advanced -- but still common -
 
 This tutorial assumes you've set up your development environment, know how to modify files using either a GUI or command line text editor, and are familiar with the basic Git commands you used to create your first pull request in [[AO3 Coding: Your First Pull Request]].
 
-    '''NOTE''': $ indicates things to type at the command prompt. Do not include the $!
+'''NOTE''': $ indicates things to type at the command prompt. Do not include the $!
 
 
 === A note for Subversion users ===
