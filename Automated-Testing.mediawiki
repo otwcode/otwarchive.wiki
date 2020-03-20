@@ -95,6 +95,9 @@ Other tests fail intermittently, particularly when run on Travis:
 * Features/Search
 ** <code>cucumber features/search/filters.feature:275</code> # Scenario: Filter a user's bookmarks by non-existent tags
 * Features/Tags and Wrangling
+** <code>cucumber features/tags_and_wrangling/tag_wrangling.feature:25</code> # Scenario: Log in as a tag wrangler and see wrangler pages.
+*** <code>expected #has_no_content?("Anubis Arc") to return true, got false (RSpec::Expectations::ExpectationNotMetError)</code>
+*** <code>features/tags_and_wrangling/tag_wrangling.feature:235:in `And I should not see "Anubis Arc"'</code>
 ** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
 * Features/Tag Sets
 ** <code>cucumber features/tag_sets/tag_set.feature:141</code> # Scenario: A moderator should be able to manually set up and remove associations between tags in their set on the main tag set edit page
