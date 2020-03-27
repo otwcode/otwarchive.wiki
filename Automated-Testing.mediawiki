@@ -83,7 +83,6 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 Some tests currently fail when run locally, but not in CI, due to environment differences. These include:
 
 * LogfileReader with some logfiles reads rows correctly with various patterns (OS specific)
-* WorkSearch tests (can't convert SearchResult to Array)
 
 Other tests fail intermittently, particularly when run on Travis:
 
