@@ -24,6 +24,8 @@ You will see what files will be downloaded, it will take a while until the whole
 
 Now for the interesting part: Getting the archive to run on our own machine! We will need a full Ruby >= 2.6 and MySQL >= 5.0 setup, as well as some additional libraries.
 
+**Note**: unless you know what you are doing, use current versions of Ruby (specified in Gemfile) and MySQL (search the wiki for the newest supported version). If you use too old or too new versions of Ruby and MySQL, you might end up with incompatible dependencies and schema errors.
+
 The following packages need to be installed (as root):
 
 ```
@@ -106,7 +108,7 @@ To start with an empty database, use
 
 ```
 rake db:schema:load
-rake db:schema:migrate
+rake db:migrate
 ```
  
 Note: MySQL 5.7 does not support null defaults for primary keys. This means that if your local MySQL version is 5.7 or higher, you'll need to override the default for primary keys, as described in [this StackOverflow link](http://stackoverflow.com/questions/33742967/primary-key-issue-with-creating-tables-in-rails-using-rake-dbmigrate-command-wi). Placing the file in the directory described by that answer (there will not be a preexisting file) should allow the schema load to run without issues.
@@ -117,10 +119,10 @@ To create an admin account, run
 
 ```
 apt install pwgen
-script/create_admin.rb
+rails runner script/create_admin.rb
 ```
 
-(If you are not using the default Ruby version, you need to edit `script/rails` beforehand so that the first line points to the right ruby executable:
+(If you are not using the default Ruby version, you need to edit `script/create_admin.rb` beforehand so that the first line points to the right ruby executable:
 
 ```
 #!/usr/bin/env ruby2.6.5
@@ -213,7 +215,7 @@ TODO: Check if any of this is still accurate
 
 It's preferable to use Ruby packages that come with your Linux distribution, but if for some reason those cause problems (too old, bugs, ...), you'll have to compile Ruby yourself.
 
-Download `ruby-1.9.2-p0.tar.gz` (or whatever the latest version is) from the ruby download page and unpack it:
+Download `ruby-1.9.2-p0.tar.gz` (or whatever version is currently used in the Archive) from the ruby download page and unpack it:
 
 ```
 tar xzfv ruby-1.9.2-p0.tar.gz
@@ -236,13 +238,13 @@ make
 make install
 ```
 
-If the configure or make command fails, you probably need to install additional packages that are needed to build Ruby. One Debian and Ubuntu, you can run
+If the configure, make or make install command fails for whatever reason, you probably need to install additional packages that are needed to build Ruby. One Debian and Ubuntu, you can run
 
 ```
 apt-get build-dep ruby
 ```
 
-to install all the packages that are necessary to build your distro's Ruby package, which will most likely also contain the stuff needed for your personal Ruby build. Rerun both make commands.
+to install all the packages that are necessary to build your distro's Ruby package, which will most likely also contain the stuff needed for your personal Ruby build. Rerun both make commands. If error persists, remove the directory and start from scratch.
 
 After the installation has finished, you have to be careful that you use your new installation instead of any previously installed Ruby versions. That means instead of typing ruby, you need to type `~/ruby1.9.2-p0/bin/ruby`, instead of gem you need to type `~/ruby1.9.2-p0/bin/gem` etc.
 
@@ -255,6 +257,8 @@ ln -s ~/gem1.9.2-p0/bin/ruby ~/bin/gem1.9.2
 ```
 
 Now, if you have `~/bin` in your `$PATH` environment variable, you can just type `ruby1.9.2` wherever you are, and you can still access your original Ruby installation by just typing `ruby`.
+
+Regardless assure that `~/bin` or `~/ruby1.9.2-p0/bin` directory is on your `$PATH`, so archive scripts can find ruby.
 
 Now you can proceed with the above installation of the archive software, Rails etc. Just follow the advice about non-default Ruby versions. The executable for rails and bundle will end up in in `~/ruby1.9.2-p0/bin/rails` and `~/ruby1.9.2-p0/bin/bundle`.
 
