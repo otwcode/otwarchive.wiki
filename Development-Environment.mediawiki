@@ -299,6 +299,12 @@ Once the test environment is set up by '''reset_test''', you can [https://github
 
 Running the whole test suite on your VM can take a long time. Instead, you can run only the tests relevant to what you're working on, and set up [[Travis CI]] for your fork, which can run all the tests much faster.
 
+Some cucumber tests may require phantomjs, which can be installed with:
+
+<pre>
+sudo apt-get install phantomjs
+</pre>
+
 = Troubleshooting =
 
 == Elasticsearch ==
