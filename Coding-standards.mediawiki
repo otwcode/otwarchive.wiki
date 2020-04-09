@@ -64,7 +64,7 @@ Every piece of functionality should have matching tests in [http://cucumber.io C
 
 Before you fix a bug, create a test to catch that bug, then fix it and check the test now passes.
 
-Run <code>rake cucumber</code> frequently: the sooner you discover you broke something, the easier it is to fix it.
+[https://github.com/otwcode/otwarchive/wiki/Automated-Testing#running-tests Run relevant tests] frequently: the sooner you discover you broke something, the easier it is to fix it.
 
 === Commenting ===
 
