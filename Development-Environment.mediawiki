@@ -299,7 +299,11 @@ Once the test environment is set up by '''reset_test''', you can [https://github
 
 Running the whole test suite on your VM can take a long time. Instead, you can run only the tests relevant to what you're working on, and set up [[Travis CI]] for your fork, which can run all the tests much faster.
 
-Some cucumber tests may fail with a note about phantomjs not being installed; don't worry about them too much. Those tests will continue to fail if you install phantomjs because the vagrant box does not support a graphical user interface.
+If you're running cucumber tests, you can prepend the command with <code>QT_QPA_PLATFORM=offscreen</code> to ensure that screenshots can be generated even though vagrant doesn't have a GUI. For example:
+
+<pre>
+QT_QPA_PLATFORM=offscreen RAILS_ENV=test bundle exec cucumber features
+</pre>
 
 = Troubleshooting =
 
