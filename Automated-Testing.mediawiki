@@ -25,7 +25,7 @@ Resources on writing good tests with RSpec:
 
 * Use double quotes for strings
 * Avoid "should" when describing behavior, e.g. <code>it "has a valid subject line"</code> rather than <code>it "should have a valid subject line"</code>
-* Use <code>create(:comment)</code> rather than <code>FactoryGirl.create(:comment)</code> for factories
+* Use <code>create(:comment)</code> rather than <code>FactoryBot.create(:comment)</code> for factories
 * Use the [https://github.com/otwcode/otwarchive/blob/master/spec/support/redirect_expectation_helper.rb Redirect Expectation Helper] when testing redirects with flash messages
 
 = Integration Tests =
