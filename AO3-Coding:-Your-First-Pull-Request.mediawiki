@@ -197,13 +197,15 @@ You are now ready to submit a pull request!
 
 == Submitting a pull request ==
 
+'''Note''': Only contributors with write access to the upstream repository (i.e. those who can merge pull requests) can apply labels to pull requests. If you don't have permissions, you can skip any labeling steps and someone will be along to do it for you.
+
 Now that your GitHub repository includes the branch with your changes, you'll create a pull request to let the maintainers know that you have some changes they might want.
 
 # Go to your otwarchive fork on GitHub, i.e. <code><nowiki>http://github.com/[your GitHub name]/otwarchive</nowiki></code>. 
 # Select the branch you created for this issue and follow [https://help.github.com/articles/creating-a-pull-request/ GitHub's instructions to create a pull request].  
 #* '''Be sure to mention the issue number and a short description in the title of the pull request.''' The issue number will be filled in automatically if you named your branch AO3-1234. The title is included as a comment later, and it can help future work if this is descriptive.
 #* '''Include a link to the Jira issue you worked on in the comment area of your pull request''' to make life easier for the reviewers and who will merge your code and the testers who will test it.
-#* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily. (Note: Not all contributors have permission to label issues. If you don't have permission, someone will be along to do it for you.)
+#* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily, if you have permissions.
 
 If you've already opened a pull request and find something in it that needs to be changed, don't worry! You can go back to work on the same branch you've been using, [[AO3 Coding: Your First Pull Request#git commit -m AO3-1234 short message|commit your changes]], and then [[AO3 Coding: Your First Pull Request#git push origin AO3-1234|push them up to GitHub]]. Your pull request will be automatically updated with a note about your new commit.
 
@@ -219,7 +221,7 @@ If you've already opened a pull request and find something in it that needs to b
 # One of the other coders will review your pull request by leaving comments on GitHub
 #* If it needs more fixes, they will point out what needs work and label the pull '''Reviewed: Action Needed'''
 #* If it's ready to be merged, they will label the pull '''Reviewed: Ready to Merge'''
-#* If you make any fixes, after you push them, please remove the Reviewed: Action Needed label and apply the '''Coder Has Actioned Review''' label using the '''Labels''' field
+#* If you make any fixes, after you push them, remove the Reviewed: Action Needed label and apply the '''Coder Has Actioned Review''' label, if you have permissions
 # Once your code is ready, a senior coder will merge it and the Jira Status will automatically be updated to '''Merged'''
 #* Please refer to the [https://github.com/otwcode/otwarchive/wiki/Commit-policy#merging "Merging" on our Commit Policy page] for a list of coders with merge permissions
 # QA&T will check to make sure that the issue is really solved and update the Status
@@ -227,7 +229,7 @@ If you've already opened a pull request and find something in it that needs to b
 #* If they mark it '''Broken on Test''', you have more work to do:
 #** If you can fix it, submit a new pull request
 #*** On the Jira issue, choose '''Pull request submitted''' from the '''Workflow''' dropdown. This sets the issue Status to '''Broken on Test-SPR''' so our reviewers will give it priority
-#*** You can also apply the '''Priority: High - Broken on Test''' label on GitHub to make sure you get the reviewers' attention
+#*** You can also apply the '''Priority: High - Broken on Test''' label on GitHub to make sure you get the reviewers' attention, if you have permissions
 #** If you can't fix it, please make sure AD&T staff knows so they can help
 #** If you can fix it, but not in time for the current deploy, let AD&T and QA&T know and they'll decide whether to deploy it as-is or roll it back
 
@@ -242,7 +244,7 @@ To summarize, when submitting a pull request:
 * The commit messages should include the issue number
 * The pull request title should include the issue number and a brief description
 * The pull request comment should include a link to the issue on Jira
-* The pull request should be labeled Awaiting Review
+* The pull request should be labeled Awaiting Review (if you have permissions to set labels)
 * The Jira issue Status should be In Review
 
 Code reviewers generally won't reject a pull request just because it's missing some of the information discussed in this tutorial, but they might ask you to add it or remind you to include it next time. (Drive-by code review and discussion of anybody else's code is always welcome -- we can all learn more -- but please remember to keep it constructive.) 
