@@ -100,6 +100,9 @@ Other tests fail intermittently, particularly when run on Travis:
 ** <code>cucumber features/tag_sets/tag_set.feature:141</code> # Scenario: A moderator should be able to manually set up and remove associations between tags in their set on the main tag set edit page
 * Features/Works
 ** <code>cucumber features/works/work_create.feature:52</code> # Scenario: Creating a new work with everything filled in, and we do mean everything
+*** <code>Unable to find field "collection_name" that is not disabled (Capybara::ElementNotFound)</code>
+*** <code>./features/step_definitions/collection_steps.rb:107:in `/^I set up (?:a|the) collection "([^"]*)"(?: with name "([^"]*)")?$/'</code>
+*** <code>features/works/work_create.feature:63:in `And I have a collection "Collection 1" with name "collection1"'</code>
 
 = Pending Tests =
 
