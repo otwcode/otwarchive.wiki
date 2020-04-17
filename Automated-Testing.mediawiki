@@ -80,11 +80,7 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 = Known Test Failures =
 
-Some tests currently fail when run locally, but not in CI, due to environment differences. These include:
-
-* LogfileReader with some logfiles reads rows correctly with various patterns (OS specific)
-
-Other tests fail intermittently, particularly when run on Travis:
+Some tests fail intermittently, particularly when run on Travis:
 
 * Features/Other A
 ** <code>cucumber features/other_a/autocomplete.feature:14</code> # Scenario: If a fandom is entered, only characters/relationships in the fandom
