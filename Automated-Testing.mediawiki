@@ -91,18 +91,6 @@ Other tests fail intermittently, particularly when run on Travis:
 ** <code>cucumber features/other_a/autocomplete.feature:51</code> # Scenario: Collection autocomplete shows collection title and name
 * Features/Search
 ** <code>cucumber features/search/filters.feature:275</code> # Scenario: Filter a user's bookmarks by non-existent tags
-* Features/Tags and Wrangling
-** <code>cucumber features/tags_and_wrangling/tag_wrangling.feature:25</code> # Scenario: Log in as a tag wrangler and see wrangler pages.
-*** <code>expected #has_no_content?("Anubis Arc") to return true, got false (RSpec::Expectations::ExpectationNotMetError)</code>
-*** <code>features/tags_and_wrangling/tag_wrangling.feature:235:in `And I should not see "Anubis Arc"'</code>
-** <code>cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6</code> # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
-* Features/Tag Sets
-** <code>cucumber features/tag_sets/tag_set.feature:141</code> # Scenario: A moderator should be able to manually set up and remove associations between tags in their set on the main tag set edit page
-* Features/Works
-** <code>cucumber features/works/work_create.feature:52</code> # Scenario: Creating a new work with everything filled in, and we do mean everything
-*** <code>Unable to find field "collection_name" that is not disabled (Capybara::ElementNotFound)</code>
-*** <code>./features/step_definitions/collection_steps.rb:107:in `/^I set up (?:a|the) collection "([^"]*)"(?: with name "([^"]*)")?$/'</code>
-*** <code>features/works/work_create.feature:63:in `And I have a collection "Collection 1" with name "collection1"'</code>
 
 = Pending Tests =
 
