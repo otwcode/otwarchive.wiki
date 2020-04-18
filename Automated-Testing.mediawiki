@@ -85,6 +85,15 @@ Some tests fail intermittently, particularly when run on Travis:
 * Features/Other A
 ** <code>cucumber features/other_a/autocomplete.feature:14</code> # Scenario: If a fandom is entered, only characters/relationships in the fandom
 ** <code>cucumber features/other_a/autocomplete.feature:51</code> # Scenario: Collection autocomplete shows collection title and name
+
+<pre>
+expected to find text "Ellen Tigh" in "Ellen Harvelle" (RSpec::Expectations::ExpectationNotMetError)
+features/other_a/autocomplete.feature:36:in `And the fandom-specific tag autocomplete fields should list only fandom-specific canonical tags'
+
+Failing Scenarios:
+cucumber features/other_a/autocomplete.feature:30 # Scenario: Bookmark external work form autocomplete should work
+</pre>
+
 * Features/Search
 ** <code>cucumber features/search/filters.feature:275</code> # Scenario: Filter a user's bookmarks by non-existent tags
 * Features/Tags and Wrangling
