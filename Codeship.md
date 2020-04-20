@@ -34,6 +34,7 @@ rvm use $(cat .ruby-version) --install
 # useful for ignoring failed tests
 export RAILS_ENV=test
 export CUCUMBER_FORMAT=Ao3Cucumber::Formatter
+export CUCUMBER_RETRY=1
 ./script/codeship/test_prepare.sh
 ./script/codeship/try.sh rspec "bundle exec rspec spec/controllers"
 ./script/codeship/try.sh rspec "bundle exec rspec spec/models"
