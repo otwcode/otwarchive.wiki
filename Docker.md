@@ -6,6 +6,9 @@
 ## Dependencies
 To start you only need to have _git_ and _docker_ installed. Everything else will be done via Docker itself.
 
+1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+2. [Install Docker](https://docs.docker.com/get-docker/)
+
 ## Get the Code
 [Clone the repository](https://github.com/otwcode/otwarchive/wiki/Development-Environment#Clone_the_GitHub_repository).
 
