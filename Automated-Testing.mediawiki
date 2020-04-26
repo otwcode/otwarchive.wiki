@@ -81,31 +81,10 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 = Known Test Failures =
 
-Some tests fail intermittently, particularly when run on Travis:
-
-* Features/Other A
-** <code>cucumber features/other_a/autocomplete.feature:14</code> # Scenario: If a fandom is entered, only characters/relationships in the fandom
-** <code>cucumber features/other_a/autocomplete.feature:51</code> # Scenario: Collection autocomplete shows collection title and name
-
-<pre>
-expected to find text "Ellen Tigh" in "Ellen Harvelle" (RSpec::Expectations::ExpectationNotMetError)
-features/other_a/autocomplete.feature:36:in `And the fandom-specific tag autocomplete fields should list only fandom-specific canonical tags'
-
-Failing Scenarios:
-cucumber features/other_a/autocomplete.feature:30 # Scenario: Bookmark external work form autocomplete should work
-</pre>
+Some tests fail intermittently, particularly when run on Travis.
 
 * Features/Search
 ** <code>cucumber features/search/filters.feature:275</code> # Scenario: Filter a user's bookmarks by non-existent tags
-* Features/Tags and Wrangling
-
-<pre>
-expected to find text "Jack Harkness" in "Ianto Jones" (RSpec::Expectations::ExpectationNotMetError)
-features/tags_and_wrangling/tag_wrangling_relationships.feature:86:in `Then I should see "Jack Harkness" within "div#parent_Character_associations_to_remove_checkboxes"'
-
-Failing Scenarios:
-cucumber features/tags_and_wrangling/tag_wrangling_relationships.feature:6 # Scenario: relationship wrangling - syns, mergers, characters, autocompletes
-</pre>
 
 = Pending Tests =
 
