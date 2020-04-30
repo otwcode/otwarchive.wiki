@@ -81,10 +81,7 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 = Known Test Failures =
 
-Some tests fail intermittently, particularly when run on Travis.
-
-* Features/Search
-** <code>cucumber features/search/filters.feature:275</code> # Scenario: Filter a user's bookmarks by non-existent tags
+Tests can fail intermittently, particularly when run on Travis. If any tests fail frequently enough, we'll document them here.
 
 = Pending Tests =
 
