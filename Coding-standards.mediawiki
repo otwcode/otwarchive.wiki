@@ -31,10 +31,10 @@ gem install rubocop -v 0.72.0
 Then you can run it on any .rb file:
 
 <pre>
-rubocop -c config/.rubocop.yml app/controllers/works_controller.rb
+rubocop app/controllers/works_controller.rb
 </pre>
 
-where [https://github.com/otwcode/otwarchive/blob/master/config/.rubocop.yml config/.rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above rubocop command checks the whole file, while Hound only looks at the lines you change.
+where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above rubocop command checks the whole file, while Hound only looks at the lines you change.
 
 == OTW-Specific standards ==
 
