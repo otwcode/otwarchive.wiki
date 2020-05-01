@@ -44,7 +44,7 @@ If you don't have Java installed, you will need to install it for Elasticsearch.
 
 Follow the instructions and run <code>brew install elasticsearch</code> again.
 
-Follow the brew startup instructions for Redis, Elasticsearch, and MySQL -- just copy and paste the commands:
+Follow the brew startup instructions for Redis, Elasticsearch, and MySQL by copying and pasting the commands:
   
  To have launchd start redis now and restart at login:
    brew services start redis
@@ -90,11 +90,11 @@ Then run <code>mysql_secure_installation</code> and follow the instructions for 
 
 == 4. Get the source code ==
 
-Now you can simply clone the source:
+Now you can clone the source:
 
   git clone https://github.com/otwcode/otwarchive.git
 
-If you want to participate in the project and create pull requests the easy way, you should probably instead make yourself an account here on [https://github.com/ GitHub] if you don't already have one. [https://github.com/otwcode/otwarchive/fork Fork the repo]! Get a copy of your repo locally using either the [https://mac.github.com excellent GitHub for Mac client] or the command line:
+If you want to participate in the project and create pull requests the easy way, you should probably make yourself an account here on [https://github.com/ GitHub] if you don't already have one. [https://github.com/otwcode/otwarchive/fork Fork the repo]! Get a copy of your repo locally using either the [https://mac.github.com GitHub for Mac client] or the command line:
 
   git clone git@github.com:YOURGITHUB/otwarchive.git
   git remote add upstream git://github.com/otwcode/otwarchive.git
@@ -103,7 +103,7 @@ You add the original repository as a remote so you can track changes made to off
 
 == 5. Install the gems ==
 
-<code>cd</code> to the project directory. You're now looking at a typical Rails app. It uses [https://bundler.io Bundler] to manage dependencies, so you can install those easily:
+<code>cd</code> to the project directory. You're now looking at a typical Rails app. It uses [https://bundler.io Bundler] to manage dependencies, so you can install those:
 
   gem install bundler
   rbenv rehash
@@ -111,7 +111,7 @@ You add the original repository as a remote so you can track changes made to off
 
 If you find that <code>bundle install</code> fails when installing the [https://github.com/brianmario/mysql2 Mysql2 gem], you may have installed a newer and incompatible version of MySQL, such as version 8.x. You can check your version with <code>mysql -V</code>. 
 
-If your MySQL version is correct, you may have to [https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580 configure Bundler to use Homebrew's openssl directory when installing Mysql2].
+If your MySQL version is correct, you may have to [https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580 configure Bundler to use Homebrew's openssl directory when installing MySQL2].
 
 == 6. Configure MySQL ==
 
