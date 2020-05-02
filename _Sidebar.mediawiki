@@ -15,6 +15,7 @@
 ** [[Issue Tracking with JIRA]]
 ** [[Coding Standards]]
 ** [[Commit Policy]]
+** [[Migrations]]
 * [[Automated Testing]]
 ** [[Travis CI]]
 ** [[Codeship]]
