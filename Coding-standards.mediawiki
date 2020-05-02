@@ -79,6 +79,8 @@ end
 
 == Database standards ==
 
+See also the [[Migrations]] page.
+
 * All database access should go through Rails and the ActiveRecord models it uses, unless raw SQL is absolutely required.
 * A Rails ActiveRecord model corresponds to a table in the database. Every model name should be a singular noun (e.g. "User" or "Work"), and the corresponding table in the database should be a plural noun (e.g. "users" or "works"). Use the automatic Rails generators and they will handle this for you! 
 * We will generally use the term "model" here since you'll be working primarily in Rails. You only need to think about tables if you actually have to manually do work on the database through MySQL. 
