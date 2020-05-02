@@ -1,0 +1,41 @@
+Please refer to [https://guides.rubyonrails.org/active_record_migrations.html the Active Record Migrations guide] for working with migrations in general.
+
+== Updating schema dumps ==
+
+We track both types of [https://guides.rubyonrails.org/active_record_migrations.html#types-of-schema-dumps schema dumps] in our [https://github.com/otwcode/otwarchive/tree/master/db repository]: Ruby and SQL. Every once in a while, we generate new versions of these dumps by connecting to a production app server and running:
+
+<pre>
+cd ~/app/current
+bundle exec rake db:schema:dump    # Ruby dump
+bundle exec rake db:structure:dump # SQL dump
+</pre>
+
+The new dumps can be found at:
+
+<pre>
+~/app/current/db/schema.rb
+~/app/current/db/structure.sql
+</pre>
+
+We need to manually edit them:
+
+* Ruby dump: Change the version in <code>ActiveRecord::Schema.define</code> to the latest migration timestamp. Then we need to check the existing pull requests for migrations and [https://stackoverflow.com/a/4047884 bump their timestamps to later].
+* SQL dump: Remove [https://stackoverflow.com/questions/2210719/out-of-sync-auto-increment-values-in-development-structure-sql-from-rails-mysql AUTO_INCREMENT values].
+
+For an example schema dump update, refer to [https://github.com/otwcode/otwarchive/pull/3677 #3677].
+
+== Special migrations ==
+
+We use [https://www.percona.com/doc/percona-toolkit/2.0/pt-online-schema-change.html Percona Toolkit's pt-online-schema-change] tool when we need to change a large table without going into maintenance mode. This lets us make changes without blocking writes to the table.
+
+<pre>
+pt-online-schema-change D=$DATABASE,t=$TABLE \
+  --alter "ROW_FORMAT=$ROW_FORMAT CHARACTER SET utf8mb4 COLLATE $COLLATE" \
+  -uroot --ask-pass --chunk-size=5k --max-flow-ctl 0 --pause-file /tmp/pauseme \
+  --max-load Threads_running=15 --critical-load Threads_running=100 \
+  --set-vars innodb_lock_wait_timeout=2 --alter-foreign-keys-method=auto \
+  --execute
+</pre>
+
+* Only use <code>--max-flow-ctl 0</code> if the environment is running [https://galeracluster.com/library/documentation/ Galera].
+* Run the Active Record migration after the pt-online-schema-change command to mark the migration as done.
