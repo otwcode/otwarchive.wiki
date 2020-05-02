@@ -49,5 +49,6 @@ Generally, any migrations for tables with more than 500000 rows should use pt-on
 See [https://github.com/otwcode/otwarchive/pull/3816 #3816] for example.
 
 Notes:
+
 * Because of how pt-online-schema-change works (creating a new table with the desired changes and slowly copying data over in the background), any migrations that add a unique index will also silently remove duplicate rows in the table at the same time. Sometimes this is exactly what we want (e.g. [https://otwarchive.atlassian.net/browse/AO3-5597 AO3-5597] which cleans up duplicate kudos), sometimes we need to fix the duplicate rows pre-migration to keep them (e.g. [https://otwarchive.atlassian.net/browse/AO3-3469 AO3-3469]).
 * Only use <code>--max-flow-ctl 0</code> if the environment is running [https://galeracluster.com/library/documentation/ Galera].
