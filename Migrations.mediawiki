@@ -24,6 +24,14 @@ We need to manually edit them:
 
 For an example schema dump update, refer to [https://github.com/otwcode/otwarchive/pull/3677 #3677].
 
+=== Why not dumping from development environments? ===
+
+We avoid getting new versions of these dumps from development environments because we may include changes that are not actually in production, for example:
+
+* Timestamps of WIP migrations that only exist in development.
+* Migrations that we overlook and never run in production, e.g. [https://otwarchive.atlassian.net/browse/AO3-5862 AO3-5862].
+* Changing Rails defaults, e.g. Rails 5.1 started using BIGINT for primary keys by default while most of our existing tables in production are still using INT.
+
 == Using pt-online-schema-change ==
 
 We use [https://www.percona.com/doc/percona-toolkit/2.0/pt-online-schema-change.html Percona Toolkit's pt-online-schema-change] tool when we need to change a large table without going into maintenance mode. This lets us make changes without blocking writes to the table.
