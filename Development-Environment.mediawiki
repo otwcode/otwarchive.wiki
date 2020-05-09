@@ -221,6 +221,8 @@ then refresh a bunch of things...
 
 == Update gems ==
 
+Note: This will be done automatically as part of '''start_my_unicorns''' or '''reset_test'''.
+
 Note: If the Ruby version of the Vagrant box is older than the version [https://github.com/otwcode/otwarchive/blob/master/.ruby-version used by the project], you need to update it manually:
 
 <pre>
@@ -232,7 +234,7 @@ Once Ruby is up to date, update gems with:
 bundle install
 </pre>
 
-You will see:
+<p>You will see:</p>
 
 <pre>
 Using rake 12.3.1
@@ -244,13 +246,13 @@ Use `bundle info [gemname]` to see where a bundled gem is installed.
 
 == Copy Vagrant-specific settings files ==
 
+Note: This will be done automatically as part of '''start_my_unicorns''' or '''reset_test'''.
+
 Vagrant-specific versions of the settings files (e.g. database.yml, redis.yml, etc.) live at ~/conf. Before running anything, you need to copy them to your clone directory:
 
 <pre>
 create_links_on_install
 </pre>
-
-They will also be copied over as part of '''start_my_unicorns''' or '''reset_test'''.
 
 == Update the database ==
 
