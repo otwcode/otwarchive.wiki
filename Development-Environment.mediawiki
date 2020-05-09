@@ -168,8 +168,8 @@ start_my_unicorns
 This script will do the following:
 * Kill any old Rails processes.
 * Create a symlink from /home/vagrant/app/current to your clone directory.
-* [[#copy-vagrant-specific-settings-files|Copy Vagrant-specific settings files to your clone directory]].
-* [[#update-gems|Update gems]].
+* [[Development Environment#Copy Vagrant-specific settings files|Copy Vagrant-specific settings files to your clone directory]].
+* [[Development Environment#Update gems|Update gems]].
 * Start the Rails server processes.
 
 You will see:
@@ -262,7 +262,7 @@ bundle exec rake db:migrate
 
 == Restart unicorns ==
 
-Run the same command to [[#Start unicorns|start unicorns]].
+Run the same command to [[Development Environment#Start unicorns|start unicorns]].
 
 = Interact with the local archive =
 
