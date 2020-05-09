@@ -172,7 +172,7 @@ This script will do the following:
 * [[Development Environment#Update gems|Update gems]].
 * Start the Rails server processes.
 
-You will see:
+<p>You will see:</p>
 
 <pre>
 starting new unicorn master
