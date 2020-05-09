@@ -153,6 +153,48 @@ vagrant ssh
 By default, Vagrant will [https://www.vagrantup.com/docs/synced-folders/ share your project directory]
 (the directory with the Vagrantfile) on the host machine to <code>/vagrant</code> on the virtual machine.
 
+== Start unicorns ==
+
+Change into your clone directory:
+<pre>
+cd /vagrant/otwarchive/
+</pre>
+
+Then run:
+<pre>
+start_my_unicorns
+</pre>
+
+This script will do the following:
+* Kill any old Rails processes.
+* Create a symlink from /home/vagrant/app/current to your clone directory.
+* [[#copy-vagrant-specific-settings-files|Copy Vagrant-specific settings files to your clone directory]].
+* [[#update-gems|Update gems]].
+* Start the Rails server processes.
+
+You will see:
+
+<pre>
+starting new unicorn master
+setting /home/vagrant/app/current to /vagrant/otwarchive
+
+   \.
+     \'.      ;.
+      \ '. ,--''-.~-~-'-,
+       \,-' ,-.   '.~-~-~~,
+     ,-'   (###)    \-~'~=-.
+ _,-'       '-'      \=~-"~~',
+/o                    \~-""~=-,
+\__                    \=-,~"-~,
+   """===-----.         \~=-"~-.
+               \         \*=~-"
+                \         "=====----
+                 \
+                  \
+</pre>
+
+The Rails server processes are started, and you should be able to browse your archive at http://127.0.0.1:7000/.
+
 = Update the virtual machine =
 
 When there are changes to the upstream repository, you need to download them to your clone,
@@ -220,33 +262,7 @@ bundle exec rake db:migrate
 
 == Restart unicorns ==
 
-<pre>
-kill_my_unicorns
-start_my_unicorns
-</pre>
-
-You will see:
-
-<pre>
-starting new unicorn master
-setting /home/vagrant/app/current to /vagrant/otwarchive
-
-   \.
-     \'.      ;.
-      \ '. ,--''-.~-~-'-,
-       \,-' ,-.   '.~-~-~~,
-     ,-'   (###)    \-~'~=-.
- _,-'       '-'      \=~-"~~',
-/o                    \~-""~=-,
-\__                    \=-,~"-~,
-   """===-----.         \~=-"~-.
-               \         \*=~-"
-                \         "=====----
-                 \
-                  \
-</pre>
-
-The Rails server processes are started, and you should be able to browse your archive at http://127.0.0.1:7000/.
+Run the same command to [[#Start unicorns|start unicorns]].
 
 = Interact with the local archive =
 
@@ -270,6 +286,12 @@ This will take some time to complete. You can continue working on the archive in
 
 <pre>
 bundle exec rake Tag:reset_filter_counts
+</pre>
+
+== Kill unicorns ==
+
+<pre>
+kill_my_unicorns
 </pre>
 
 == Run Resque jobs ==
