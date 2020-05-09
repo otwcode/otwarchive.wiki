@@ -33,7 +33,7 @@ We use the box [https://app.vagrantup.com/aooo/boxes/ao3_1 aooo/ao3_1]. In a ter
 
 <pre>
 cd otwarchive_vagrant
-vagrant init aooo/ao3_1 --box-version=0.0.13
+vagrant init aooo/ao3_1 --box-version=0.0.15
 </pre>
 
 You can edit this file to give your development environment more computing resources,
@@ -42,7 +42,7 @@ for example, 4GB and 2 cores:
 <pre>
 Vagrant.configure(2) do |config|
   config.vm.box = "aooo/ao3_1"
-  config.vm.box_version = "0.0.13"
+  config.vm.box_version = "0.0.15"
   # default configurations...
 
   config.vm.provider "virtualbox" do |vb|
