@@ -17,7 +17,7 @@ If you'd like to make it possible to create user accounts through your local arc
     setting.last_updated_by = 1
     setting.save
 
-A "Create an Account!" link should now appear on your local site's homepage, or you can visit the new user path directly: /users/new.
+A "Create an Account!" link should now appear on your local site's homepage, or you can visit the new user path directly: /signup.
 
 # Creating admins
 
