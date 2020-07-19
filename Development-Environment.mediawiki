@@ -1,5 +1,7 @@
 [https://www.vagrantup.com Vagrant] is a tool that allows us to easily create and install a fully-configured development environment.
 
+Alternatively, you can use [https://github.com/otwcode/otwarchive/wiki/Docker Docker].
+
 = System requirements =
 
 * Version 6.0.0 or greater of [https://www.virtualbox.org/wiki/Downloads VirtualBox]
