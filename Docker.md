@@ -1,8 +1,7 @@
 **Note: This page is a work in progress!** See [#3863](https://github.com/otwcode/otwarchive/pull/3863).
 
-[Docker](https://www.docker.com) is a container platform that makes it easier to start a development environment with all the required dependencies. This is an alternative to using virtual machines (such as Vagrant).
+[Docker](https://www.docker.com) is a container platform that makes it easier to start a development environment with all the required dependencies. This is an alternative to using virtual machines (such as [Vagrant](https://github.com/otwcode/otwarchive/wiki/Development-Environment)).
 
-# Initial Setup
 ## Dependencies
 To start you only need to have _git_ and _docker_ installed. Everything else will be done via Docker itself.
 
@@ -30,8 +29,7 @@ script/docker/init.cmd
 ```
 This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application (port 3000 by default).
 
-## Start Application
-
+## Start the Application
 After the one-off initialization tasks have been run, on subsequent starts you can simply use:
 ```sh
 docker-compose up -d web
