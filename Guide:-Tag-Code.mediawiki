@@ -3,7 +3,7 @@
 = Key concepts =
 
 * '''Canonical''' tags are the tags that appear in filters or in the autocomplete.
-*  '''Synonyms''', or syns, are tags that mean the same thing as a canonical tag. For example, "AU" is a syn of the canonical tag "Alternate * Universe." In the database, the "AU" tag's merger_id will refer to the id of the "Alternate Universe" tag.
+*  '''Synonyms''', or syns, are tags that mean the same thing as a canonical tag. For example, "AU" is a syn of the canonical tag "Alternate Universe." In the database, the "AU" tag's merger_id will refer to the id of the "Alternate Universe" tag.
 * '''Metatags''' are umbrella tags. For example, "Alternate Universe" is a metatag of "Alternate Universe - High School" and "Alternate Universe - Vampire."
 * '''Subtags''' are the tags that fall under a metatag's umbrella. In our example, "Alternate Universe - High School" and "Alternate Universe - Vampire" are subtags of "Alternate Universe."
 
