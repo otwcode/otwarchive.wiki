@@ -22,3 +22,13 @@ Filter taggings connect works, bookmarks, and external works to the canonical ve
 Filter taggings also connect items to any metatags related to their taggings. Posting a work with the tag "Alternate Universe - Vampire" will produce filter taggings for both "Alternate Universe - Vampire" and its metatag "Alternate Universe." Because the creator of the work did not directly tag it with "Alternate Universe" or one of its synonyms, the "Alternate Universe" filter tagging is marked as '''inherited'''.
 
 Filter taggings that are not inherited are referred to as '''direct filter taggings'''.
+
+
+= Helpful methods =
+
+These methods will find the filters for a work, external work, or series: 
+
+* <code>object.filters</code> provides direct and indirect filters.
+* <code>object.direct_filters</code> provides direct filters.
+
+Although series do not have taggings or filter taggings, they do have filters, which come from their works.
