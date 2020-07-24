@@ -22,19 +22,27 @@ Refer to the [[Automated Testing]] page for test-specific standards.
 
 === Previewing Hound comments ===
 
-You can check for style violations locally, without waiting until you have a pull request for [http://houndci.com Hound] to look at. You need to install RuboCop:
+You can check for style violations locally, without waiting until you have a pull request for [http://houndci.com Hound] to look at. You need to install the linters. In your project directory, run:
 
 <pre>
-gem install rubocop -v 0.72.0
+BUNDLE_GEMFILE=Gemfile.linters bundle install
 </pre>
 
-Then you can run it on any .rb file:
+Then you can run Rubocop on any .rb file:
 
 <pre>
-rubocop app/controllers/works_controller.rb
+BUNDLE_GEMFILE=Gemfile.linters bundle exec rubocop app/controllers/works_controller.rb
 </pre>
 
 where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above rubocop command checks the whole file, while Hound only looks at the lines you change.
+
+You can also run ERB Lint on any template (.erb) file:
+
+<pre>
+BUNDLE_GEMFILE=Gemfile.linters bundle exec erblint .
+</pre>
+
+where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint.yml] is the same settings Hound uses.
 
 == OTW-Specific standards ==
 
