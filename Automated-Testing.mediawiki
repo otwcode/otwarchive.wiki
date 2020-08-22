@@ -73,15 +73,13 @@ Failing that, you can recreate the test database altogether:
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 * See verbose output: add <code>--format pretty</code> ([https://stackoverflow.com/questions/3232856/cucumber-errors-suppressed-not-displayed-fully more info])
 
-== Docker ==
+=== Docker ===
 
 If using the provided Docker setup for development, you can run the tests inside the container of the main app since it has the code directory mounted already and all the right dependencies installed.
 
-To run Rspec tests:
-`docker exec -e RAILS_ENV=test otwarchive_web_1 bundle exec rspec spec/my_model_spec.rb:10`
+To run Rspec tests: <code>docker exec -e RAILS_ENV=test otwarchive_web_1 bundle exec rspec spec/my_model_spec.rb:10</code>
 
-To run Cucumber tests:
-`docker exec -e RAILS_ENV=test otwarchive_web_1 bundle exec cucumber features/my_archive_process.feature:10`
+To run Cucumber tests: <code>docker exec -e RAILS_ENV=test otwarchive_web_1 bundle exec cucumber features/my_archive_process.feature:10</code>
 
 == Generate coverage ==
 
