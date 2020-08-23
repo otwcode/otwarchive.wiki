@@ -81,6 +81,8 @@ To run Rspec tests: <code>docker exec -e RAILS_ENV=test otwarchive_web_1 bundle 
 
 To run Cucumber tests: <code>docker exec -e RAILS_ENV=test otwarchive_web_1 bundle exec cucumber features/my_archive_process.feature:10</code>
 
+Or get a shell inside the container and execute commands as you would normally: <code>docker exec -it otwarchive_web_1 bash</code>
+
 == Generate coverage ==
 
 Whenever you run a test, coverage results will be at coverage/index.html, which can be viewed in a browser.
