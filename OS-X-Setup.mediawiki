@@ -295,12 +295,6 @@ collation: utf8mb4_unicode_ci
 </pre>
 
 '''3.''' Create a new migration <code>ConvertDatabaseToUtf8mb4</code>, as seen in the guide "[
-http://web.archive.org/web/20181012170535/https://railsmachine.com/articles/2017/05/19/converting-a-rails-database-to-utf8mb4.html Converting a Rails database to Utf8mb4 without downtime or data loss]", and run it.
-
-Because this migration is buggy ([https://otwarchive.atlassian.net/browse/AO3-5611 AO3-5611]), rerun the migration [https://github.com/otwcode/otwarchive/blob/ad1309719ff258510a5c208ce735a06c1a77d202/db/migrate/20190207034230_restore_default_empty_strings.rb 20190207034230] to fix the string default values:
-
-<pre>
-bundle exec rake db:migrate:redo VERSION=20190207034230
-</pre>
+http://web.archive.org/web/20181012170535/https://railsmachine.com/articles/2017/05/19/converting-a-rails-database-to-utf8mb4.html Converting a Rails database to Utf8mb4 without downtime or data loss]". The migration has a bug ([https://otwarchive.atlassian.net/browse/AO3-5611 AO3-5611]), so you need to replace both instances of <code>column.default.blank?</code> with <code>column.default.nil?</code>. Then run <code>ConvertDatabaseToUtf8mb4</code>.
 
 '''4.''' Repeat the previous step for your test database. To check if your test database is converted correctly, you can run [https://github.com/otwcode/otwarchive/blob/ad1309719ff258510a5c208ce735a06c1a77d202/features/works/work_create.feature#L11-L27 the test to create a work with emojis in its title and content].
