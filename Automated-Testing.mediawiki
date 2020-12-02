@@ -4,7 +4,7 @@ We use [http://rspec.info RSpec] unit tests (located in the [https://github.com/
 
 In addition to running tests on our development environments, we also run them using two continuous integration services:
 
-* '''[https://travis-ci.org Travis CI]''' runs our tests when a pull request is submitted or merged
+* '''[https://github.com/otwcode/otwarchive/actions?query=workflow%3A%22Automated+Tests%22 GitHub Actions]''' run our tests when a pull request is submitted or merged
 * '''[https://codeship.com Codeship]''' also runs tests when a pull request is merged, and in addition to that, it deploys the new code to our staging environment
 
 
@@ -91,7 +91,7 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 = Known Test Failures =
 
-Tests can fail intermittently, particularly when run on Travis. If any tests fail frequently enough, we'll document them here.
+Tests can fail intermittently, particularly when run on CI services. If any tests fail frequently enough, we'll document them here.
 
 = Pending Tests =
 
