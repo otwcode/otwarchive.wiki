@@ -323,7 +323,7 @@ reset_test
 
 Once the test environment is set up by '''reset_test''', you can [https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Run_tests run individual tests].
 
-Running the whole test suite on your VM can take a long time. Instead, you can run only the tests relevant to what you're working on, and set up [[Travis CI]] for your fork, which can run all the tests much faster.
+Running the whole test suite on your VM can take a long time. Instead, you can run only the tests relevant to what you're working on, and run tests in parallel much faster on [https://docs.github.com/en/free-pro-team@latest/actions/managing-workflow-runs/manually-running-a-workflow your fork's Actions].
 
 If you're running Cucumber tests, you can prepend the command with [https://github.com/ariya/phantomjs/issues/14376#issuecomment-237545181 <code>QT_QPA_PLATFORM=offscreen</code>] to ensure that screenshots can be generated even though Vagrant doesn't have a GUI. For example:
 
