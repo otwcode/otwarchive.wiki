@@ -1,6 +1,6 @@
-'''Note:''' This is the second part of a four-part tutorial aimed at [[AD&T Committee Coding Volunteer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and several of the links point to internal documentation that is not available to the general public. 
+'''Note:''' This is the second part of a four-part tutorial aimed at [[AD&T Committee Coding Volunteer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and it may include links to internal documentation and references to tools (e.g. Slack) that are only accessible to official volunteers. 
 
-'''Please do not edit this page unless you are an official volunteer.''' Instead, contact AD&T using the email address on the bottom of this page to suggest changes.
+'''Please do not edit this page unless you are an official volunteer.''' Instead, contact AD&T using the email address on the bottom of this page to suggest changes. 
 
 This page will guide you through the process of using Git to make and submit changes to the Archive code base using the [https://help.github.com/articles/about-collaborative-development-models/ "fork and pull" development model]. It assumes you are already set up with Jira, GitHub, and a development environment, per the instructions in [https://wiki.transformativeworks.org/mediawiki/AO3_Coding:_Getting_Set_Up AO3 Coding: Getting Set Up]. 
 
