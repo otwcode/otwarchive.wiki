@@ -17,6 +17,5 @@
 ** [[Commit Policy]]
 ** [[Migrations]]
 * [[Automated Testing]]
-** [[Travis CI]]
 ** [[Codeship]]
 ** [[Codecov]]
