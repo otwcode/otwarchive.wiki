@@ -1,4 +1,4 @@
-'''Note:''' This is the third part of a four-part tutorial aimed at [[AD&T Committee Coding Volunteer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and several of the links point to internal documentation that is not available to the general public.
+'''Note:''' This is the second part of a four-part tutorial aimed at [[AD&T Committee Coding Volunteer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and it may include links to internal documentation and references to tools (e.g. Slack) that are only accessible to official volunteers.
 
 '''Please do not edit this page unless you are an official volunteer.''' Instead, contact AD&T using the email address on the bottom of this page to suggest changes. 
 
