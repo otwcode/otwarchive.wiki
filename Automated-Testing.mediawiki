@@ -102,6 +102,16 @@ expected #has_no_content?("by gifter for giftee1") to return true, got false (RS
 features/other_a/gift.feature:261:in `And I should not see "by gifter for giftee1"'
 </pre>
 
+cucumber features/works/work_edit_multiple.feature:157 # Scenario: User can change the pseud on multiple works at once
+<pre>
+expected to find text "My New Pseud" in "author" (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:131:in `block (2 levels) in <top (required)>'
+./features/step_definitions/web_steps.rb:6:in `block in with_scope'
+./features/step_definitions/web_steps.rb:6:in `with_scope'
+./features/step_definitions/web_steps.rb:130:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
+features/works/work_edit_multiple.feature:167:in `Then I should see "My New Pseud" within ".byline"'
+</pre>
+
 = Pending Tests =
 
 Mark failing tests pending if a test is written but isn't working for known reasons, or if you need to merge something urgently and don't want to break the build. 
