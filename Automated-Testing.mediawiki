@@ -93,6 +93,15 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 Tests can fail intermittently, particularly when run on CI services. If any tests fail frequently enough, we'll document them here.
 
+[https://github.com/otwcode/otwarchive/blob/6cd05daeb4c3fb34a890e26a5e7f6e86b99ed68e/features/other_a/gift.feature#L256 features/other_a/gift.feature:256] # Scenario: A user should be able to re-accept a gift
+<pre>
+expected #has_no_content?("by gifter for giftee1") to return true, got false (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:190:in `block (2 levels) in <top (required)>'
+./features/step_definitions/web_steps.rb:6:in `with_scope'
+./features/step_definitions/web_steps.rb:188:in `/^(?:|I )should not see "([^"]*)"(?: within "([^"]*)")?$/'
+features/other_a/gift.feature:261:in `And I should not see "by gifter for giftee1"'
+</pre>
+
 = Pending Tests =
 
 Mark failing tests pending if a test is written but isn't working for known reasons, or if you need to merge something urgently and don't want to break the build. 
