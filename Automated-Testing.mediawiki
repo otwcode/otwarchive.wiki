@@ -68,14 +68,14 @@ Failing that, you can recreate the test database altogether:
 
 == Run tests ==
 
-'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
-
 * Run all RSpec tests: <code>RAILS_ENV=test bundle exec rspec spec</code>
 * Run a specific RSpec test: <code>RAILS_ENV=test bundle exec rspec spec/my_model_spec.rb</code>
 * Run all Cucumber tests: <code>RAILS_ENV=test bundle exec cucumber features</code>
 * Run a specific Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 * See verbose output: add <code>--format pretty</code> ([https://stackoverflow.com/questions/3232856/cucumber-errors-suppressed-not-displayed-fully more info])
+
+'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
 
 == Generate coverage ==
 
