@@ -35,7 +35,7 @@ We use the box [https://app.vagrantup.com/aooo/boxes/ao3_1 aooo/ao3_1]. In a ter
 
 <pre>
 cd otwarchive_vagrant
-vagrant init aooo/ao3_1 --box-version=0.0.15
+vagrant init aooo/ao3_1
 </pre>
 
 You can edit this file to give your development environment more computing resources,
