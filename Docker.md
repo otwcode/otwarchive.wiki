@@ -33,15 +33,25 @@ docker-compose up -d web
 # Browse your archive at http://localhost:3000/
 ```
 
-You can [run tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Docker) with commands similar to:
-```sh
-# Run all RSpec tests
-docker-compose exec -e RAILS_ENV=test web bundle exec rspec spec
-```
-
 You can start a Rails console in the development environment:
 ```sh
 docker-compose exec web bundle exec rails c
 ```
+Or get a shell inside the container and execute commands as you would normally:
+```sh
+docker-compose exec web bash
+```
 
 Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
+
+## Running tests
+
+To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
+```sh
+docker-compose exec -e RAILS_ENV=test web bundle exec rspec spec/my_model_spec.rb:10
+```
+
+To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
+```sh
+docker-compose exec -e RAILS_ENV=test web bundle exec cucumber features/my_archive_process.feature:10
+```
