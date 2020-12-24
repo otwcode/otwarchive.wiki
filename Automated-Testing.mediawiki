@@ -53,8 +53,6 @@ The instructions below are for a local install.
 
 '''If you are using Vagrant''', please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Run_tests the testing instructions on our Vagrant page].
 
-'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
-
 == Prepare the database ==
 
 Before you run the automated tests, you may need to prepare your test database. This is usually only necessary the first time you run tests or after running a migration:
@@ -69,6 +67,8 @@ Failing that, you can recreate the test database altogether:
   RAILS_ENV=test bundle exec rake db:migrate
 
 == Run tests ==
+
+'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
 
 * Run all RSpec tests: <code>RAILS_ENV=test bundle exec rspec spec</code>
 * Run a specific RSpec test: <code>RAILS_ENV=test bundle exec rspec spec/my_model_spec.rb</code>
