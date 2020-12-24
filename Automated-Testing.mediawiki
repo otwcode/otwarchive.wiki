@@ -49,7 +49,11 @@ Resources on writing good tests with Cucumber:
 
 = Running Tests =
 
-The instructions below are for a local install. If you are using Vagrant, please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Run_tests the testing instructions on our Vagrant page].
+The instructions below are for a local install.
+
+'''If you are using Vagrant''', please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Run_tests the testing instructions on our Vagrant page].
+
+'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
 
 == Prepare the database ==
 
@@ -72,19 +76,6 @@ Failing that, you can recreate the test database altogether:
 * Run a specific Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 * See verbose output: add <code>--format pretty</code> ([https://stackoverflow.com/questions/3232856/cucumber-errors-suppressed-not-displayed-fully more info])
-
-=== Docker ===
-
-If you are using [https://github.com/otwcode/otwarchive/wiki/Docker the Docker setup for development], you can run the tests inside the container of the main app since it has the code directory mounted already and all the right dependencies installed.
-
-To run RSpec tests:
-<pre>docker-compose exec -e RAILS_ENV=test web bundle exec rspec spec/my_model_spec.rb:10</pre>
-
-To run Cucumber tests:
-<pre>docker-compose exec -e RAILS_ENV=test web bundle exec cucumber features/my_archive_process.feature:10</pre>
-
-Or get a shell inside the container and execute commands as you would normally:
-<pre>docker-compose exec web bash</pre>
 
 == Generate coverage ==
 
