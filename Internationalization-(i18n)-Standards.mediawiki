@@ -1,0 +1,12 @@
+'''Note:''' This page is a work in progress.
+
+The internationalization of our code is a work in progress, as is the development of our i18n standards. The standards may not reflect what is currently in the code base. We will do our best to keep this page up-to-date with our current standards, but if you're unsure what method to use, please ask! Similarly, please get in touch if you have suggestions. You can comment on a relevant pull request or use the mailing list address on the bottom of this wiki page.
+
+While it is in no way expected, we are very grateful when contributors i18n existing code their pull requests touch. (However, if your pull request is particularly large, it may be best to refrain from doing so and making it bigger.)
+
+* '''Use double quotes and parentheses in view files.''' Code should be formatted like <code><%= t(".key") %></code>. The service we use removes quotation marks in the locale file, so they are not necessary there.
+* '''Use variable interpolation.''' If you have a sentence with a variable in it, use interpolation rather than multiple strings. For example, <code><p>Hi, <%= @user.login %>!</p></code> can be replaced with <code><%= t(".greeting", name: @user.login) %></code> in the view, while the locale file would contain <code>greeting: Hi, %{name}!</code>.
+* '''Use [https://guides.rubyonrails.org/i18n.html#lazy-lookup lazy lookup].''' 
+* '''Keep HTML in the view files.''' This will reduce the risk of encountering issues with an email's markup when the locale files are automatically updated.
+* '''Keys should be descriptive and not be numbered sequentially.''' Avoid key names like <code>part1</code> or <code>para1</code>. If you have a five-paragraph email, with each paragraph called para1, para2, and so on, when you insert a new paragraph between first and second paragraphs, it will require the keys for existing paragraphs to be renumbered. This will require our Translation team to reenter the text for all of those paragraphs in every language.
+* '''Update the key name when modifying text.''' If the key is not modified, changes to the text may not be brought to Translation's attention, or old versions of the text may be included in the pull requests our translation tool exports, reverting desired changes.
