@@ -39,6 +39,12 @@ Resources on writing good tests with Cucumber:
 * [http://sauceio.com/index.php/2016/03/write-great-cucumber-tests/ Write Great Cucumber Tests]
 * [https://robots.thoughtbot.com/writing-better-cucumber-scenarios-or-why-were Writing Better Cucumber Scenarios; or, Why We're Deprecating FactoryGirl's Cucumber Steps]
 
+== Learn Cucumber ==
+
+New to Cucumber? Learn from a free online course:
+
+* [https://school.cucumber.io/courses/bdd-with-cucumber-ruby/ BDD with Cucumber for Ruby]
+
 == Our Cucumber Standards ==
 
 * Prefer user-facing field labels to input IDs or names, e.g. <code>When I fill in "Additional Tags" with "Tag Name"</code> rather than <code>When I fill in "work_freeforms" with "Tag Name"</code>
