@@ -270,9 +270,11 @@ In December 2018, we [https://archiveofourown.org/admin_posts/11871 converted th
 <pre>
 [mysqld]
 innodb_file_format = Barracuda
-innodb_large_prefix
-innodb_file_per_table = 1
+innodb_large_prefix = 1
+innodb_file_per_table = ON
 </pre>
+
+Note: If your MySQL server is greater than 5.7.7, innodb_file_format is already set to Barracuda, and does not need to be set.
 
 '''2.''' Restart your MySQL server:
 
