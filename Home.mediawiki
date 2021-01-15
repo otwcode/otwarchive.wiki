@@ -2,7 +2,7 @@ Hello, and thank you for your interest in contributing to the otwarchive project
 
 You are very welcome to submit drive-by pull requests for the AO3 software. In addition to our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines], you can find our [[Commit Policy]] and [[Coding Standards]] on this wiki. Please note that we have a backlog of approved issues and verified bugs in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 project on Jira] and fixes for these will be given priority over pull requests for features which are not on [https://archiveofourown.org/admin_posts/295 our roadmap].
 
-We recommend using our [[Development-Environment|Vagrant development environment]] to work on the Archive, but we also provide instructions for installing the otwarchive software on the OS of your choice:
+We recommend using our [[Development-Environment|Vagrant]] or [[Docker]] development environment to work on the Archive, but we also provide instructions for installing the otwarchive software on the OS of your choice:
 
 * [[OS X Setup|Set up the Archive on macOS using Homebrew]] 
 * [[Linux Setup|Set up the Archive on Linux]]
