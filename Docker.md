@@ -55,3 +55,10 @@ To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Tes
 ```sh
 docker-compose exec -e RAILS_ENV=test web bundle exec cucumber features/my_archive_process.feature:10
 ```
+
+## Updating the application
+
+If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the container:
+```sh
+docker-compose up --build --force-recreate --no-deps -d web
+```
