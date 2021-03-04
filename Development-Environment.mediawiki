@@ -1,6 +1,6 @@
-This guide covers [https://www.vagrantup.com Vagrant], a tool that allows us to easily create and install a fully-configured development environment.
+'''Note:''' We strongly encourage using [[Docker]] for your development environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
-Alternatively, you can use [https://github.com/otwcode/otwarchive/wiki/Docker Docker].
+This guide covers [https://www.vagrantup.com Vagrant], a tool that allows us to easily create and install a fully-configured development environment.
 
 = System requirements =
 
