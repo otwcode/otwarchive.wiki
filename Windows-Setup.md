@@ -1,6 +1,6 @@
 
 
-**Warning: As of 2015, it is no longer possible to run the Archive locally on Windows due to incompatible gems. The recommended procedure on Windows is therefore to use the [Vagrant development environment](https://github.com/otwcode/otwarchive/wiki/Development-Environment).**
+**Warning: As of 2015, it is no longer possible to run the Archive locally on Windows due to incompatible gems. The recommended procedure on Windows is therefore to use the [Docker development environment](https://github.com/otwcode/otwarchive/wiki/Docker).**
 
 # Old Instructions
 
