@@ -18,7 +18,7 @@ There are two competing ways of managing Ruby environments on Unixes these days:
 
 These instructions will assume you're using rbenv. To install rbenv using Homebrew:
 
-  brew install rbenv rbenv-gemset ruby-build
+  brew install rbenv rbenv-gemset
 
 Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.6.5:
 
@@ -33,7 +33,7 @@ If <code>ruby -v</code> does not return the Ruby version you have set, you may s
 
  brew install git imagemagick redis mysql@5.7 elasticsearch
  brew tap homebrew/cask
- brew cask install phantomjs
+ brew install phantomjs --cask
 
 Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" and "wkhtml2pdf" to your package install list.
 
@@ -41,7 +41,7 @@ If you don't have Java installed, you will need to install it for Elasticsearch.
 
  elasticsearch: Java 1.8 is required to install this formula.
  Install AdoptOpenJDK 8 with Homebrew Cask:
-   brew cask install homebrew/cask-versions/adoptopenjdk8
+   brew install homebrew/cask-versions/adoptopenjdk8 --cask
  Error: An unsatisfied requirement failed this build.
 
 Follow the instructions and run <code>brew install elasticsearch</code> again.
