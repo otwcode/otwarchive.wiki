@@ -115,6 +115,20 @@ expected to find text "Admin-Added Creator" in "Show External Work | Example Arc
 features/admins/admin_works.feature:138:in `Then I should see "Admin-Added Creator"'
 </pre>
 
+cucumber features/comments_and_kudos/inbox.feature:141 # Scenario: A user can reply to a comment from the home page
+<pre>
+Request to 'http://127.0.0.1:37555/' failed to reach server, check DNS and/or server status (Capybara::Poltergeist::StatusFailError)
+
+./features/step_definitions/web_steps.rb:16:in `/^(?:|I )am on (.+)$/'
+./features/step_definitions/user_steps.rb:99:in `/^I am logged in as "([^"]*)" with password "([^"]*)"$/'
+./features/step_definitions/user_steps.rb:111:in `/^I am logged in as "([^"]*)"$/'
+features/comments_and_kudos/inbox.feature:142:in `Given I am logged in as "sewwiththeflo"'
+
+Request to 'http://127.0.0.1:37555/' failed to reach server, check DNS and/or server status (Capybara::Poltergeist::StatusFailError)
+./features/step_definitions/web_steps.rb:37:in `/^(?:|I )go to (.+)$/'
+features/comments_and_kudos/inbox.feature:159:in `And I go to the homepage'
+</pre>
+
 = Pending Tests =
 
 Mark failing tests pending if a test is written but isn't working for known reasons, or if you need to merge something urgently and don't want to break the build. 
