@@ -241,7 +241,7 @@ If you receive an error like the following:
             OR (subscribable_id IN (202514) AND subscribable_type = 'User')
             OR (subscribable_id IN (NULL) AND subscribable_type = 'Series')) GROUP BY user_id
 
-You made need to edit your MySQL config settings as described in Anuj Gakhar's [http://www.anujgakhar.com/2015/12/23/mysql-error-caused-by-sql_modeonly_full_group_by/ "MySQL Error caused by sql_mode=only_full_group_by" blog post].
+You may need to edit your MySQL config settings as described in Anuj Gakhar's [http://www.anujgakhar.com/2015/12/23/mysql-error-caused-by-sql_modeonly_full_group_by/ "MySQL Error caused by sql_mode=only_full_group_by" blog post].
 
 '''1.''' Copy the default config file:
 
