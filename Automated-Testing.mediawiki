@@ -51,7 +51,7 @@ Resources on writing good tests with Cucumber:
 
 The instructions below are for a local install.
 
-'''If you are using Vagrant''', please follow [https://github.com/otwcode/otwarchive/wiki/Development-Environment#Run_tests the testing instructions on our Vagrant page].
+'''If you are using Vagrant''', please follow [https://github.com/otwcode/otwarchive/wiki/Vagrant#Run_tests the testing instructions on our Vagrant page].
 
 == Prepare the database ==
 
