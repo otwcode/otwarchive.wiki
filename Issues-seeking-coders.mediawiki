@@ -1,0 +1,60 @@
+Here are some issues that are up for grabs – if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
+
+'''Please do not edit this page unless you are an official volunteer.'''
+
+== To Do ==
+
+'''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
+'''More information:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4932 AO3-4932]:''' Removing a work's fandom and pressing Cancel on the error page saves the work without a fandom<br/>
+'''More info:''' This is blocking the issue for limiting how many tags a work can have.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
+'''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5404 AO3-5404]:''' Automatically delete IP addresses<br/>
+'''More info:''' For better GDPR compliance, we'd like Scheduler tasks to clear IP address from certain database tables. This issue is an epic consisting of several related but not dependent tasks, so please grab whichever you like. Each should have its own pull request.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
+'''More info:''' This is blocking the issue for limiting how many tags a work can have.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
+'''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
+
+
+== Assigned ==
+These issues have been claimed.
+
+
+== In Review ==
+These issues have been claimed and pull requested. Thank you!
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
+
+
+== Done ==
+These issues have been resolved and deployed 🎉 
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5316 AO3-5316]:''' Success message not being shown after account activation<br/>
+'''More info:''' This is affecting the workloads of Support and Translation, so it would be great to get this done as soon as possible.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5357 AO3-5357]:''' Related Works page includes listings for works in anonymous and unrevealed collections<br/>
+'''More info:''' If an anonymous or unrevealed work has translations or remixes, the work will be listed on its creator's Related Works page, breaking anonymity.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5497 AO3-5497]:''' Add URL parameter to bypass TOS prompt<br/>
+'''More info:''' This will require some coordination with Systems and Docs to deploy, but it's something we'd like to do in the near future. The code change itself should be fairly low difficulty.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6000 AO3-6000]:''' Rename fields on guest comment form to reduce chances of browser autofilling non-fannish names
