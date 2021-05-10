@@ -23,7 +23,8 @@ Here are some issues that are up for grabs – if you see one you like, please f
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles
+'''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
+'''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
 '''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
