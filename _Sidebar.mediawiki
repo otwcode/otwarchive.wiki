@@ -9,7 +9,7 @@
 ** [[Docker]] (All platforms)
 ** [[Linux Setup|Linux]]
 ** [[OS X Setup|OS X]]
-** [[Development Environment|Vagrant]] (All platforms)
+** [[Vagrant]] (All platforms)
 ** [[Windows Setup|Windows]]
 * Writing and Tracking Code
 ** [[Issue Tracking with JIRA]]
