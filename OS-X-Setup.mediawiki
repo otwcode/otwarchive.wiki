@@ -20,10 +20,10 @@ These instructions will assume you're using rbenv. To install rbenv using Homebr
 
   brew install rbenv rbenv-gemset openssl
 
-Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.6.5:
+Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 2.7.3:
 
-  rbenv install 2.6.5
-  rbenv global 2.6.5
+  rbenv install 2.7.3
+  rbenv global 2.7.3
   rbenv rehash
   ruby -v
 
