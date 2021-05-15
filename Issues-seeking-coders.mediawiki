@@ -1,4 +1,4 @@
-Coders are free to work on any [open and unassigned issue in our issue tracker](https://otwarchive.atlassian.net/issues/?filter=10800), but sometimes it's easier to choose from a smaller list.
+Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=10800 open and unassigned issue in our issue tracker], but sometimes it's easier to choose from a smaller list.
 
 '''Please do not edit this page unless you are an official volunteer.'''
 
