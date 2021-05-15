@@ -1,8 +1,9 @@
-Here are some issues that are up for grabs – if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
+Coders are free to work on any [open and unassigned issue in our issue tracker](https://otwarchive.atlassian.net/issues/?filter=10800), but sometimes it's easier to choose from a smaller list.
 
 '''Please do not edit this page unless you are an official volunteer.'''
 
 == To Do ==
+Issues that are up for grabs – if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
