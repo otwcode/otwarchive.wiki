@@ -2,27 +2,34 @@ Please refer to [https://guides.rubyonrails.org/active_record_migrations.html th
 
 == Updating schema dumps ==
 
-We track both types of [https://guides.rubyonrails.org/active_record_migrations.html#types-of-schema-dumps schema dumps] in our [https://github.com/otwcode/otwarchive/tree/master/db repository]: Ruby and SQL. Every once in a while, we generate new versions of these dumps by connecting to a production app server and running:
+We track both types of [https://guides.rubyonrails.org/active_record_migrations.html#types-of-schema-dumps schema dumps] in our [https://github.com/otwcode/otwarchive/tree/master/db repository]: Ruby and SQL. Every once in a while, we generate new versions of these dumps (refer to [https://github.com/otwcode/otwarchive/pull/4000 #4000] for an example update).
+
+=== Ruby dump ===
+
+Run on a production app server:
 
 <pre>
 cd ~/app/current
-bundle exec rake db:schema:dump    # Ruby dump
-bundle exec rake db:structure:dump # SQL dump
+bundle exec rake db:schema:dump
+# Ruby dump at ~/app/current/db/schema.rb
 </pre>
 
-The new dumps can be found at:
+We need to manually change the version in <code>ActiveRecord::Schema.define</code> to the latest migration timestamp. Then we need to check the existing pull requests for migrations and [https://stackoverflow.com/a/4047884 bump their timestamps to later].
+
+=== Schema dump ===
+
+Run on a database server:
 
 <pre>
-~/app/current/db/schema.rb
-~/app/current/db/structure.sql
+mysqldump --no-data --routines --skip-comments --result-file=structure.sql otwarchive_production
 </pre>
 
-We need to manually edit them:
+then manually:
 
-* Ruby dump: Change the version in <code>ActiveRecord::Schema.define</code> to the latest migration timestamp. Then we need to check the existing pull requests for migrations and [https://stackoverflow.com/a/4047884 bump their timestamps to later].
-* SQL dump: Remove [https://stackoverflow.com/questions/2210719/out-of-sync-auto-increment-values-in-development-structure-sql-from-rails-mysql AUTO_INCREMENT values].
+* remove [https://stackoverflow.com/questions/2210719/out-of-sync-auto-increment-values-in-development-structure-sql-from-rails-mysql AUTO_INCREMENT values];
+* append a dump of the schema_migrations table, generated from <code>bundle exec rails r "puts ActiveRecord::Base.connection.dump_schema_information"</code>.
 
-For an example schema dump update, refer to [https://github.com/otwcode/otwarchive/pull/3677 #3677].
+The resulting output will be similar to that of <code>bundle exec rake db:structure:dump</code> (which we can't use because we've started provisioning app and database servers differently, and app servers [https://otwarchive.atlassian.net/browse/AO3-5928 no longer have <code>mysqldump</code> available]).
 
 === Why not dumping from development environments? ===
 
