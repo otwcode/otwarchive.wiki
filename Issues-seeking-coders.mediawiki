@@ -5,8 +5,6 @@ Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=
 == To Do ==
 Issues that are up for grabs – if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
-'''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
-
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More information:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
 
@@ -40,6 +38,8 @@ These issues have been claimed.
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
+
+'''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
 
