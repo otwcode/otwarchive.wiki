@@ -32,9 +32,6 @@ Issues that are up for grabs – if you see one you like, please feel free to as
 == Assigned ==
 These issues have been claimed.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-4932 AO3-4932]:''' Removing a work's fandom and pressing Cancel on the error page saves the work without a fandom<br/>
-'''More info:''' This is blocking the issue for limiting how many tags a work can have.
-
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
@@ -42,6 +39,9 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4932 AO3-4932]:''' Removing a work's fandom and pressing Cancel on the error page saves the work without a fandom<br/>
+'''More info:''' This is blocking the issue for limiting how many tags a work can have.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
 '''More info:''' This is blocking the issue for limiting how many tags a work can have.
