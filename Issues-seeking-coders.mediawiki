@@ -20,6 +20,11 @@ Issues that are up for grabs – if you see one you like, please feel free to as
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5922 AO3-5922]:''' Index comments on email
+'''More info:''' This will be less important, but still helpful, if AO3-6165 is implemented first.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5941 AO3-5941]:''' Index audits on IP address
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
