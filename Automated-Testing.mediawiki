@@ -115,6 +115,11 @@ expected to find text "Admin-Added Creator" in "Show External Work | Example Arc
 features/admins/admin_works.feature:138:in `Then I should see "Admin-Added Creator"'
 </pre>
 
+We also see occasional segmentation faults in the tests. They don't always happen in the same tests, but here is an example:
+<pre>
+/home/runner/work/otwarchive/otwarchive/vendor/bundle/ruby/2.7.0/gems/webrick-1.7.0/lib/webrick/log.rb:151: [BUG] Segmentation fault at 0x0000000077359419
+ruby 2.7.3p183 (2021-04-05 revision 6847ee089d) [x86_64-linux]
+</pre>
 
 = Pending Tests =
 
