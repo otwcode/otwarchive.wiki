@@ -9,7 +9,7 @@ To start you only need to have _git_ and _docker_ installed. Everything else wil
 ## Getting the code
 [Clone the repository](https://github.com/otwcode/otwarchive/wiki/Development-Environment#Clone_the_GitHub_repository).
 
-### Attention: For Windows you should set git parameter `core.autocrlf` to `input`, otherwise you will get `\r\n` linebreaks and it will break some scripts!
+**Attention:** For Windows you should set git parameter `core.autocrlf` to `input`, otherwise you will get `\r\n` linebreaks and it will break some scripts!
 
 For security, you should modify the default database password before starting your local environment, unless you trust your firewall and everyone on your local network.
 
