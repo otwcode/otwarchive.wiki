@@ -40,9 +40,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
 
-'''[https://otwarchive.atlassian.net/browse/AO3-4932 AO3-4932]:''' Removing a work's fandom and pressing Cancel on the error page saves the work without a fandom<br/>
-'''More info:''' This is blocking the issue for limiting how many tags a work can have.
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5922 AO3-5922]:''' Index comments on email<br/>
 '''More info:''' This will be less important, but still helpful, if AO3-6165 is implemented first.
 
@@ -54,6 +51,9 @@ These issues have been claimed and pull requested. Thank you!
 
 == Done ==
 These issues have been resolved and deployed 🎉 
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4932 AO3-4932]:''' Removing a work's fandom and pressing Cancel on the error page saves the work without a fandom<br/>
+'''More info:''' This is blocking the issue for limiting how many tags a work can have.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5316 AO3-5316]:''' Success message not being shown after account activation<br/>
 '''More info:''' This is affecting the workloads of Support and Translation, so it would be great to get this done as soon as possible.
