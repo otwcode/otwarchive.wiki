@@ -1,10 +1,5 @@
 = Navigation =
 * [[Home]]
-* [[Getting Started Guide]]
-** Getting Set Up
-** [[AO3 Coding: Your First Pull Request|Your First Pull Request]]
-** [[AO3 Coding: More About Git|More About Git]]
-** Jira
 * Set Up Instructions
 ** [[Docker]] (All platforms)
 ** [[Linux Setup|Linux]]
@@ -19,3 +14,9 @@
 * [[Automated Testing]]
 ** [[Codeship]]
 ** [[Codecov]]
+== For Official Volunteers ==
+* [[Getting Started Guide]]
+** Getting Set Up
+** [[AO3 Coding: Your First Pull Request|Your First Pull Request]]
+** [[AO3 Coding: More About Git|More About Git]]
+** Jira
