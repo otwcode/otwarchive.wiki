@@ -6,7 +6,6 @@ We recommend using our [[Docker]] development environment to work on the Archive
 
 * [[OS X Setup|Set up the Archive on macOS using Homebrew]] 
 * [[Linux Setup|Set up the Archive on Linux]]
-* [[Windows Setup|Set up the Archive on Windows]]
 
 We also offer web-based development environments to official OTW volunteers. Open positions will be listed on the [http://transformativeworks.org/how-you-can-help/volunteer Volunteer page at the Organization for Transformative Works' website].
 
