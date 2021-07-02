@@ -5,7 +5,6 @@
 ** [[Linux Setup|Linux]]
 ** [[OS X Setup|OS X]]
 ** [[Vagrant]] (All platforms)
-** [[Windows Setup|Windows]]
 * Writing and Tracking Code
 ** [[Issue Tracking with JIRA]]
 ** [[Coding Standards]]
