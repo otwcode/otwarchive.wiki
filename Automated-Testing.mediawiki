@@ -96,25 +96,6 @@ expected #has_no_content?("by gifter for giftee1") to return true, got false (RS
 features/other_a/gift.feature:261:in `And I should not see "by gifter for giftee1"'
 </pre>
 
-cucumber features/works/work_edit_multiple.feature:157 # Scenario: User can change the pseud on multiple works at once
-<pre>
-expected to find text "My New Pseud" in "author" (RSpec::Expectations::ExpectationNotMetError)
-./features/step_definitions/web_steps.rb:131:in `block (2 levels) in <top (required)>'
-./features/step_definitions/web_steps.rb:6:in `block in with_scope'
-./features/step_definitions/web_steps.rb:6:in `with_scope'
-./features/step_definitions/web_steps.rb:130:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
-features/works/work_edit_multiple.feature:167:in `Then I should see "My New Pseud" within ".byline"'
-</pre>
-
-cucumber features/admins/admin_works.feature:120 # Scenario: Can edit external works
-<pre>
-expected to find text "Admin-Added Creator" in "Show External Work | Example Archive Main Content While we've done our best to make the core functionality of this site accessible without javascript, it will work better with it enabled. Please consider turning it on! Example Archive beta Hi, testadmin-policy_and_abuse! Log Out Site Navigation Fandoms All Fandoms Uncategorized Fandoms Browse Works Bookmarks Tags Collections Search Works Bookmarks Tags People About About Us News FAQ Wrangling Guidelines Donate or Volunteer Search Works Work Search: tip: arthur merlin words>1000 sort:hits Admin Navigation Manage Users Find Users Bulk Email Search Invitations Invite New Users Manage Requests Manage Queue Admin Posts AO3 News Archive FAQ Known Issues Wrangling Guidelines Blacklist Spam Settings Banners Skins Approval Queue Approved Skins Rejected Skins Tag Wrangling Locales Activities Manage API Tokens External work was successfully updated. External Work Admin-Added Title by Zooey Glass Fandoms: Admin-Added Fandom This work isn't hosted on the Archive so this blurb might not be complete or accurate. Mature No Archive Warnings Apply M/M External Work 12 Dec 2020 Tags No Archive Warnings ApplyAdmin-Added RelationshipAdmin-Added CharacterAdmin-Added Freeform Summary Admin-added summary Bookmarks: 1 Related Works: 0 Admin Actions Hide External Work Edit External Work Delete External Work Footer About the Archive Site Map Diversity Statement Terms of Service DMCA Policy Contact Us Report Abuse Technical Support and Feedback Development Known Issues GPL by the OTW if (typeof jQuery == 'undefined') { document.write(unescape(\"%3Cscript src='/javascripts/jquery.min.js' type='text/javascript'%3E%3C/script%3E\")); document.write(unescape(\"%3Cscript src='/javascripts/jquery-ui.min.js' type='text/javascript'%3E%3C/script%3E\")); } jQuery.find.selectors.filters.focus = function(elem) { var doc = elem.ownerDocument; return elem === doc.activeElement && !!(elem.type || elem.href); } jQuery.fx.off = true; $j = jQuery.noConflict();" (RSpec::Expectations::ExpectationNotMetError)
-./features/step_definitions/web_steps.rb:131:in `block (2 levels) in <top (required)>'
-./features/step_definitions/web_steps.rb:6:in `with_scope'
-./features/step_definitions/web_steps.rb:130:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
-features/admins/admin_works.feature:138:in `Then I should see "Admin-Added Creator"'
-</pre>
-
 We also see occasional segmentation faults in the tests. They don't always happen in the same tests, but here is an example:
 <pre>
 /home/runner/work/otwarchive/otwarchive/vendor/bundle/ruby/2.7.0/gems/webrick-1.7.0/lib/webrick/log.rb:151: [BUG] Segmentation fault at 0x0000000077359419
