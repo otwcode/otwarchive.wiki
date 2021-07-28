@@ -3,7 +3,7 @@ Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=
 '''Please do not edit this page unless you are an official volunteer.'''
 
 == To Do ==
-Issues that are up for grabs – if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
+Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More information:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
@@ -25,9 +25,6 @@ Issues that are up for grabs – if you see one you like, please feel free to as
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
 '''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
-'''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
-
 
 == Assigned ==
 These issues have been claimed.
@@ -39,14 +36,6 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5922 AO3-5922]:''' Index comments on email<br/>
-'''More info:''' This will be less important, but still helpful, if AO3-6165 is implemented first.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5941 AO3-5941]:''' Index audits on IP address
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
-'''More info:''' This is blocking the issue for limiting how many tags a work can have.
 
 
 == Done ==
@@ -64,4 +53,15 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-5497 AO3-5497]:''' Add URL parameter to bypass TOS prompt<br/>
 '''More info:''' This will require some coordination with Systems and Docs to deploy, but it's something we'd like to do in the near future. The code change itself should be fairly low difficulty.
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5922 AO3-5922]:''' Index comments on email<br/>
+'''More info:''' This will be less important, but still helpful, if AO3-6165 is implemented first.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5941 AO3-5941]:''' Index audits on IP address
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6000 AO3-6000]:''' Rename fields on guest comment form to reduce chances of browser autofilling non-fannish names
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
+'''More info:''' This is blocking the issue for limiting how many tags a work can have.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
+'''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
