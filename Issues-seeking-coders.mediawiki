@@ -20,6 +20,9 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6013 AO3-6013]:''' Record date of wrangler's last wrangling activity<br/>
+'''Notes:''' This would help with Tag Wrangling supervisors' workloads.
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
