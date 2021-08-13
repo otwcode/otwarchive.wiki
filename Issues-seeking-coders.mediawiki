@@ -25,9 +25,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6153 AO3-6153]:''' Limit the number of tags that can be used on works<br/>
-'''Notes:''' This should ideally be finished by mid-August.
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
 '''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
 
@@ -42,6 +39,8 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6153 AO3-6153]:''' Limit the number of tags that can be used on works
 
 
 == Done ==
