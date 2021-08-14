@@ -17,23 +17,28 @@ For security, you should modify the default database password before starting yo
 2. In `docker-compose.yml`, change the MySQL root password to the same value (also default "change_me").
 
 ## Initializing Docker Compose
-From the repository root, run the initialization script for Linux:
+In the shell of your choice, navigate to the repository root and run the initialization script.
+
+For Unix-like systems such as Linux or macOS:
 ```sh
 ./script/docker/init.sh
 ```
-or for Windows:
+Or for Windows:
 ```bat
 script/docker/init.cmd
 ```
 
-This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application. By default, you should be able to browse your archive at http://localhost:3000/.
+This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application. 
+
+When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
 ## Starting the application
-After the one-off initialization tasks have been run, on subsequent starts you can simply use:
+After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
 ```sh
 docker-compose up -d web
-# Browse your archive at http://localhost:3000/
 ```
+
+Then you will be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
 You can start a Rails console in the development environment:
 ```sh
