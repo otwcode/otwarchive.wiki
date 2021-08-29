@@ -40,8 +40,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6153 AO3-6153]:''' Limit the number of tags that can be used on works
-
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -67,6 +65,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
 '''More info:''' This is blocking the issue for limiting how many tags a work can have.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6153 AO3-6153]:''' Limit the number of tags that can be used on works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
 '''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
