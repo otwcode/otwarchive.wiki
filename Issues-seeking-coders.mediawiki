@@ -1,5 +1,7 @@
 Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=10800 open and unassigned issue in our issue tracker], but sometimes it's easier to choose from a smaller list.
 
+Looking for an issue for your first pull request? We have [https://otwarchive.atlassian.net/issues/?filter=13119 issues for first timers only].
+
 '''Please do not edit this page unless you are an official volunteer.'''
 
 == To Do ==
