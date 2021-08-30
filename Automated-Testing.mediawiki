@@ -77,6 +77,8 @@ Failing that, you can recreate the test database altogether:
 
 '''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
 
+You can also push your branch and [https://github.blog/changelog/2020-07-06-github-actions-manual-triggers-with-workflow_dispatch/ run tests using GitHub Actions].
+
 == Generate coverage ==
 
 Whenever you run a test, coverage results will be at coverage/index.html, which can be viewed in a browser.
