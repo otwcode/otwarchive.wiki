@@ -24,16 +24,10 @@ Refer to the [[Automated Testing]] page for test-specific standards.
 
 You can check for style violations locally, without waiting until you have a pull request for [https://houndci.com Hound] to look at. 
 
-First, you need to install the linters. In your project directory, run:
+You can run [https://rubocop.org RuboCop] on any .rb file, e.g.:
 
 <pre>
-BUNDLE_GEMFILE=Gemfile.linters bundle install
-</pre>
-
-Then you can run [https://rubocop.org RuboCop] on any .rb file, e.g.:
-
-<pre>
-BUNDLE_GEMFILE=Gemfile.linters bundle exec rubocop app/controllers/works_controller.rb
+bundle exec rubocop app/controllers/works_controller.rb
 </pre>
 
 where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above RuboCop command checks the whole file, while Hound only looks at the lines you change. You can (and should!) ignore anything that isn't related to the lines you've changed.
@@ -41,7 +35,7 @@ where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.y
 You can also run [https://github.com/Shopify/erb-lint ERB Lint] on any template (.erb) file:
 
 <pre>
-BUNDLE_GEMFILE=Gemfile.linters bundle exec erblint .
+bundle exec erblint .
 </pre>
 
 where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint.yml] is the same settings Hound uses.
