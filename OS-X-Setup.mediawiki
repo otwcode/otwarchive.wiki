@@ -1,6 +1,9 @@
 '''Note:''' We strongly encourage using [[Docker]] for your development environment. Due to limited resources, we can't offer support for all local installs, so please proceed with the understanding that you'll have to do most of the troubleshooting on your own.
 
+
 = Setup and installation =
+
+'''Note:''' If you're using a newer Mac, particularly one with the M1 chip, and you have trouble setting up Elasticsearch with Homebrew, you might want to try [https://github.com/otwcode/otwarchive/pull/4045#discussion_r703100222 this approach] instead until we've merged [https://otwarchive.atlassian.net/browse/AO3-5671 the upgrade to Elasticsearch 7].
 
 These instructions assume you are comfortable with your shell of choice. They also assume that you've installed [https://developer.apple.com/xcode/ Xcode] and therefore have the GNU toolchain. None of this needs to be run as root.
 
