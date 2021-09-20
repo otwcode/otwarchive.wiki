@@ -13,9 +13,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5404 AO3-5404]:''' Automatically delete IP addresses<br/>
-'''More info:''' For better GDPR compliance, we'd like Scheduler tasks to clear IP address from certain database tables. This issue is an epic consisting of several related but not dependent tasks, so please grab whichever you like. Each should have its own pull request.
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
