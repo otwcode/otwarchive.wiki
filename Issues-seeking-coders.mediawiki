@@ -11,7 +11,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''More information:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
-'''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
+'''More information:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
 
@@ -20,12 +20,14 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6013 AO3-6013]:''' Record date of wrangler's last wrangling activity<br/>
-'''Notes:''' This would help with Tag Wrangling supervisors' workloads.
+'''More information:''' This would help with Tag Wrangling supervisors' workloads.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6093 AO3-6093]:''' Automatically apply tags to news post translations
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
-'''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
+'''More information:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
 
 
 == Assigned ==
