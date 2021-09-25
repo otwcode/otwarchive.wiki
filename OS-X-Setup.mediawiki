@@ -201,7 +201,12 @@ To create your search indexes (and fill them with data), run the tasks in [https
   bundle exec rake search:index_pseuds
   bundle exec rake search:index_bookmarks
 
-'''Note:''' If the above commands error with <code>Failed to open TCP connection to 127.0.0.1:9400</code>, you might need to reconfigure to the port your Elasticsearch is running on (i.e. Homebrew uses :9200 by default). Add the port <code>ES_URL: "http://localhost:9200"</code> to <code>local.yml</code>. 
+'''Note:''' If the above commands error with <code>Failed to open TCP connection to 127.0.0.1:9400</code>, you might need to reconfigure to the port your Elasticsearch is running on (i.e. Homebrew uses :9200 by default). Add the port <code>ES_URL: "http://localhost:9200"</code> to <code>local.yml</code>.
+
+To make sure your indexes get updated (e.g., when you create a new work), you'll need to start up a Resque worker and make sure Resque Scheduler is running:
+
+ RAILS_ENV=development QUEUE=* bundle exec rake environment resque:work
+ bundle exec rake resque:scheduler
 
 == 13. Get a nicer URL ==
 
