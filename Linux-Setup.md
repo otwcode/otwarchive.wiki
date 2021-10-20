@@ -32,6 +32,10 @@ The following packages need to be installed (as root):
 aptitude install git ruby2.6 ruby2.6-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
 ```
 
+For Ubuntu 20.04 LTS, you should instead use the following command (as root): 
+apt-get install git gcc make ruby ruby-dev mysql-server libmysqlclient-dev libxml2-dev libxslt-dev redis-server
+
+
 (If your distribution's default Ruby version is 2.6 or higher, you can omit the version number and go with whatever your distribution provides. On Ubuntu Xenial however, 2.3 is the default and you might not be able to uninstall it if other installed programs depend on it. In this case, you have to be careful always to use the right Ruby version, i.e. >= 2.6)
 
 (If for some reason your Linux distribution doesn't provide a suitable Ruby version, it might be possible to use a 3rd party repository (this was last tested with the Brightbox one), or you'll have to compile Ruby yourself, see _Appendix: Compiling Ruby_.)
