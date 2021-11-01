@@ -1,0 +1,79 @@
+We use [https://hakiri.io Hakiri ] to alert us to security vulnerabilities in pull requests. Hakiri uses [https://brakemanscanner.org Brakeman] for this analysis, and you can use Brakeman locally to preview and action the results of this scan.
+
+To run Brakeman and find new security warnings:
+
+ brakeman -I
+
+Brakeman will run its checks and then ask you to confirm it has the proper location of the ignore file:
+
+ Input file: |/path/to/project/otwarchive/config/brakeman.ignore|
+ Press return to confirm.
+
+Now Brakeman will ask if you want to
+
+ 1. Inspect all warnings
+ 2. Hide previously ignored warnings
+ 3. Prune obsolete ignored warnings
+ 4. Skip - use current ignore configuration
+ ?
+
+Enter 2 and press return.
+
+It will find any new security issues and ask you what you want to do with the warning. (Note: It might have a lot of deprecation warnings in between the lines here.)
+
+ Actions: 
+ i - Add warning to ignore list
+ n - Add warning to ignore list and add note
+ s - Skip this warning (will remain ignored or shown)
+ u - Remove this warning from ignore list
+ a - Ignore this warning and all remaining warnings
+ k - Skip this warning and all remaining warnings
+ q - Quit, do not update ignored warnings
+ ? - Display this help
+
+ -------- 58/99 ---------------
+ Confidence:
+ Weak
+
+ Category: 
+ Cross Site Scripting
+
+ Message:
+ Unescaped model attribute
+
+ Code: 
+ ts("<strong>We can answer Support inquiries in %{list}.</strong> Please allow for additional delay for responses in any language other than English.", :list => Language.where(:support_available => true).default_order.map(&:name).to_sentence)
+
+ File: 
+ app/views/feedbacks/new.html.erb
+
+ Line:
+ 39
+
+ Action: (i, n, k, u, a, s, q, ?) 
+
+If it's a real issue, you should go back to your code, fix the problem, and run Brakeman again to make sure you've addressed the issue. 
+
+However, if it's a false positive, you'll want to add the warning to the ignore file. To do this, enter i and press return.
+
+Sometimes, Brakeman will find existing security warnings that no longer apply and should be removed:
+
+ 1 fingerprint is unused:
+ c0d6768f84985475005d8982a8e124d2ae8486a2a28c6544fa11ce877f6aabe6
+
+ Remove fingerprint?
+
+Enter y and press return to remove it.
+
+Finally, Brakeman will ask you what to do with your changes:
+
+ Ignoring 99 warnings
+ Showing 0 warnings
+ 1. Save changes
+ 2. Start over
+ 3. Quit, do not save changes
+ ? 
+
+Enter 1 and press return to save.
+
+Now you can commit the file and push your changes and Hakiri won't flag that line.
