@@ -30,26 +30,26 @@ It will find any new security issues and ask you what you want to do with the wa
  k - Skip this warning and all remaining warnings
  q - Quit, do not update ignored warnings
  ? - Display this help
-
+ 
  -------- 58/99 ---------------
  Confidence:
  Weak
-
+ 
  Category: 
  Cross Site Scripting
-
+ 
  Message:
  Unescaped model attribute
-
+ 
  Code: 
  ts("<strong>We can answer Support inquiries in %{list}.</strong> Please allow for additional delay for responses in any language other than English.", :list => Language.where(:support_available => true).default_order.map(&:name).to_sentence)
-
+ 
  File: 
  app/views/feedbacks/new.html.erb
-
+ 
  Line:
  39
-
+ 
  Action: (i, n, k, u, a, s, q, ?) 
 
 If it's a real issue, you should go back to your code, fix the problem, and run Brakeman again to make sure you've addressed the issue. 
@@ -60,7 +60,7 @@ Sometimes, Brakeman will find existing security warnings that no longer apply an
 
  1 fingerprint is unused:
  c0d6768f84985475005d8982a8e124d2ae8486a2a28c6544fa11ce877f6aabe6
-
+ 
  Remove fingerprint?
 
 Enter y and press return to remove it.
