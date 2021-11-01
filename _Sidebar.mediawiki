@@ -13,6 +13,8 @@
 * [[Automated Testing]]
 ** [[Codeship]]
 ** [[Codecov]]
+** [[Hakiri]]
+
 For [[AD&T Committee Coding Volunteer Position Description|Official Volunteers]]
 * [[Getting Started Guide]]
 ** Getting Set Up
