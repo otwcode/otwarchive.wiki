@@ -18,7 +18,7 @@ We need to manually change the version in <code>ActiveRecord::Schema.define</cod
 
 === Schema dump ===
 
-Run on a database server:
+Run on a database server (preferably a secondary one):
 
 <pre>
 mysqldump --no-data --routines --skip-comments --result-file=structure.sql otwarchive_production
