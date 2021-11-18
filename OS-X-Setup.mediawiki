@@ -34,7 +34,9 @@ If <code>ruby -v</code> does not return the Ruby version you have set, you may s
 
 == 3. Install, start, and configure prerequisites ==
 
- brew install git imagemagick redis mysql@5.7 elasticsearch
+ brew install git imagemagick redis mysql@5.7
+ brew tap elastic/tap
+ brew install elastic/tap/elasticsearch-full
  brew tap homebrew/cask
  brew install phantomjs --cask
 
@@ -56,10 +58,10 @@ Follow the brew startup instructions for Redis, Elasticsearch, and MySQL by copy
  Or, if you don't want/need a background service you can just run:
    redis-server /usr/local/etc/redis.conf
 
- To have launchd start elasticsearch now and restart at login:
-   brew services start elasticsearch
- Or, if you don't want/need a background service you can just run:
-   elasticsearch
+To start elastic/tap/elasticsearch-full now and restart at login:
+  brew services start elastic/tap/elasticsearch-full
+Or, if you don't want/need a background service you can just run:
+  elasticsearch
 
   We've installed your MySQL database without a root password. To secure it run:
     mysql_secure_installation
