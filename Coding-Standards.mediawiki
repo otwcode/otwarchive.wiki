@@ -48,6 +48,8 @@ Refer to [http://sarken.github.io/docs/front_end_coding/coding-standards Front E
 
 === Translations ===
 
+Refer to the [[Internationalization (i18n) Standards]].
+
 Any string in a view should have the translation function tacked on. That is, instead of:
 <pre>
 <h1>Title Of This Page</h1>
