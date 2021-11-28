@@ -1,3 +1,5 @@
+**Note: This guide is deprecated. The files necessary for this setup are removed in [AO3-6260](https://otwarchive.atlassian.net/browse/AO3-6260).**
+
 We use [Codeship](https://codeship.com) to run our tests on code we've merged, and after the tests pass, it deploys the code to our staging environment so we can manually test it. We have it configured to retry feature groups three times if they fail.
 
 # Skip tests
