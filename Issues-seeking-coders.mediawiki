@@ -22,8 +22,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6013 AO3-6013]:''' Record date of wrangler's last wrangling activity<br/>
 '''More info:''' This would help with Tag Wrangling supervisors' workloads.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6093 AO3-6093]:''' Automatically apply tags to news post translations
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
@@ -71,3 +69,5 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
 '''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6093 AO3-6093]:''' Automatically apply tags to news post translations
