@@ -44,7 +44,7 @@ Resources on writing good tests with Cucumber:
 * Prefer user-facing field labels to input IDs or names, e.g. <code>When I fill in "Additional Tags" with "Tag Name"</code> rather than <code>When I fill in "work_freeforms" with "Tag Name"</code>
 ** Input IDs or names are fine in step definitions, e.g. <code>fill_in("work_freeforms", with: "Tag Name")</code>
 * Prefer factories to fixtures
-* Prefer [https://cucumber.io/docs/cucumber/cucumber-expressions/ Cucumber expressions] to regular expressions in step definitions
+* Prefer [https://github.com/cucumber/cucumber-expressions#readme Cucumber expressions] to regular expressions in step definitions
 ** For existing step definitions using regular expressions, prefer <code>"(.*?)"</code> to <code>"([^"]*)"</code>
 
 = Running Tests =
