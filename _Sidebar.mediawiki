@@ -12,7 +12,7 @@
 ** [[Migrations]]
 * [[Automated Testing]]
 ** [[Codecov]]
-** [[Hakiri]]
+** [[Brakeman]]
 
 For [[AD&T Committee Coding Volunteer Position Description|Official Volunteers]]
 * [[Getting Started Guide]]
