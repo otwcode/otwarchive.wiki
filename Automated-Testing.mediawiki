@@ -89,6 +89,14 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 Tests can fail intermittently, particularly when run on CI services. If any tests fail frequently enough, we'll document them here.
 
+[https://github.com/otwcode/otwarchive/blob/7b409cf5e81b13728a79202ddc4643cea5732ce8/features/admins/admin_skins.feature#L9 features/admins/admin_skins.feature:9] # Scenario: Admin can cache and uncache a public skin
+<pre>
+expected to find text "The following skins were updated: public skin" in [...] (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:137:in `block (2 levels) in <top (required)>'
+./features/step_definitions/web_steps.rb:6:in `with_scope'
+./features/step_definitions/web_steps.rb:136:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
+features/admins/admin_skins.feature:16:in `And I should see "The following skins were updated: public skin"'</pre>
+
 [https://github.com/otwcode/otwarchive/blob/6cd05daeb4c3fb34a890e26a5e7f6e86b99ed68e/features/other_a/gift.feature#L256 features/other_a/gift.feature:256] # Scenario: A user should be able to re-accept a gift
 <pre>
 expected #has_no_content?("by gifter for giftee1") to return true, got false (RSpec::Expectations::ExpectationNotMetError)
