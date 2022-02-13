@@ -1,4 +1,6 @@
-We use [https://hakiri.io Hakiri ] to alert us to security vulnerabilities in pull requests. Hakiri uses [https://brakemanscanner.org Brakeman] for this analysis, and you can use Brakeman locally to preview and action the results of this scan.
+We use [https://brakemanscanner.org Brakeman] on GitHub Actions to alert us to security vulnerabilities in pull requests. You can use Brakeman locally to preview and action the results of this scan.
+
+Note: GitHub Actions' code scanning does not follow Brakeman's ignore file. GitHub supports [https://docs.github.com/en/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning#result-object SARIF], but not [https://github.com/presidentbeef/brakeman/pull/1620 the suppressed annotations output by Brakeman]. You can still use the ignore file for local runs, following the instructions below.
 
 To run Brakeman and find new security warnings:
 
@@ -76,4 +78,4 @@ Finally, Brakeman will ask you what to do with your changes:
 
 Enter 1 and press return to save.
 
-Now you can commit the file and push your changes and Hakiri won't flag that line.
+The next time you run Brakeman, it won't flag that line.
