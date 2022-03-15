@@ -4,7 +4,7 @@ A lot of these standards are enforced by Rails and its automatic generation, whi
 
 == General code formatting ==
 
-We follow whatever is the most popular convention listed in the [http://github.com/styleguide/ruby Ruby Styleguide].
+We follow whatever is the most popular convention listed in the [https://rubystyle.guide/ Ruby Styleguide].
 
 * 2 space indents
 * Double quotes for strings
