@@ -9,7 +9,7 @@ To start you only need to have _git_ and _docker_ installed. Everything else wil
 Note: If you do not install the Desktop version of Docker (such as with a Linux-based OS), make sure to also install Docker Compose.
 
 ## Getting the code
-[Clone the repository](https://github.com/otwcode/otwarchive/wiki/Development-Environment#Clone_the_GitHub_repository).
+[Clone the repository](https://github.com/otwcode/otwarchive/wiki/Vagrant#Clone_the_GitHub_repository).
 
 **Attention:** For Windows you should set git parameter `core.autocrlf` to `input`, otherwise you will get `\r\n` linebreaks and it will break some scripts!
 
