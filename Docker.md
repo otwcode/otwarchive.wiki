@@ -55,7 +55,7 @@ Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Developme
 
 ## Running tests
 
-In the commands below, note that the file paths, such as `spec/my_model_spec.rb:10`, are examples. You will have to put in correct file path to the tests you would like to run. If you would like to run all of the tests, use spec for RSpec tests and features for Cucumber tests.
+In the commands below, note that the file paths, such as `spec/my_model_spec.rb:10`, are examples. You will have to put in the correct file path to the tests you would like to run. If you would like to run all of the tests, use `spec` for RSpec tests and `features` for Cucumber tests.
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
