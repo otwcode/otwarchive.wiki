@@ -6,7 +6,7 @@ To start you only need to have _git_ and _docker_ installed. Everything else wil
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. [Install Docker](https://docs.docker.com/get-docker/)
 
-Note: If you do not install the Desktop version of Docker (such as with a Linux-based OS), make sure to also install Docker Compose.
+Note: If you do not install the Desktop version of Docker, such as with a Linux-based OS, make sure to also install Docker Compose.
 
 ## Getting the code
 [Clone the repository](https://github.com/otwcode/otwarchive/wiki/Vagrant#Clone_the_GitHub_repository).
@@ -54,6 +54,8 @@ docker-compose exec web bash
 Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
 
 ## Running tests
+
+In the commands below, note that the file paths, such as `spec/my_model_spec.rb:10`, are examples. You will have to put in correct file path to the tests you would like to run. If you would like to run all of the tests, use spec for RSpec tests and features for Cucumber tests.
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
