@@ -112,6 +112,8 @@ We also see occasional segmentation faults in the tests. They don't always happe
 ruby 2.7.3p183 (2021-04-05 revision 6847ee089d) [x86_64-linux]
 </pre>
 
+This seems to be a bug in [https://bugs.ruby-lang.org/issues/17289 Ruby 2.7's Time#strftime].
+
 = Pending Tests =
 
 Mark failing tests pending if a test is written but isn't working for known reasons, or if you need to merge something urgently and don't want to break the build. 
