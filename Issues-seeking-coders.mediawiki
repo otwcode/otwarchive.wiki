@@ -14,6 +14,15 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5986 AO3-5986]:''' Create an "official" role for user accounts to make them distinguishable in comments<br/>
+'''More info:''' This blocks the in-progress issue AO3-6327.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6323 AO3-6323]:''' Add user ID to comments
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6325 AO3-6325]:''' Add user ID to bookmarks
+
+
+
 
 == Assigned ==
 These issues have been claimed.
