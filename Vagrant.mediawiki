@@ -170,8 +170,8 @@ start_my_unicorns
 This script will do the following:
 * Kill any old Rails processes.
 * Create a symlink from /home/vagrant/app/current to your clone directory.
-* [[Development Environment#Copy Vagrant-specific settings files|Copy Vagrant-specific settings files to your clone directory]].
-* [[Development Environment#Update gems|Update gems]].
+* [[Vagrant#Copy Vagrant-specific settings files|Copy Vagrant-specific settings files to your clone directory]].
+* [[Vagrant#Update gems|Update gems]].
 * Start the Rails server processes.
 
 <p>You will see:</p>
@@ -266,7 +266,7 @@ bundle exec rake db:migrate
 
 == Restart unicorns ==
 
-Run the same command to [[Development Environment#Start unicorns|start unicorns]].
+Run the same command to [[Vagrant#Start unicorns|start unicorns]].
 
 = Interact with the local archive =
 
@@ -348,7 +348,7 @@ sudo systemctl restart elasticsearch
 </pre>
 
 If Elasticsearch is running, but you're getting '''index_not_found_exception''', you can recreate
-your indexes (and fill them with data, provided you have [[Development Environment#Run_Resque_jobs|background workers running]]) by running the tasks in
+your indexes (and fill them with data, provided you have [[Vagrant#Run_Resque_jobs|background workers running]]) by running the tasks in
 [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 
 <pre>
