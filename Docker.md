@@ -53,6 +53,10 @@ docker-compose exec web bash
 
 Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
 
+## Creating Elasticsearch indexes
+
+To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/OS-X-Setup#12_Create_Elasticsearch_indexes).
+
 ## Running tests
 
 In the commands below, note that the file paths, such as `spec/my_model_spec.rb:10`, are examples. You will have to put in the correct file path to the tests you would like to run. If you would like to run all of the tests, use `spec` for RSpec tests and `features` for Cucumber tests.
