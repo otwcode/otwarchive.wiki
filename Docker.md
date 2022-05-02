@@ -27,7 +27,7 @@ For Unix-like systems such as Linux or macOS:
 ```
 Or for Windows:
 ```bat
-script/docker/init.cmd
+script\docker\init.cmd
 ```
 
 This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application. 
