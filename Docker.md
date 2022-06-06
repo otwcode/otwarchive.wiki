@@ -32,7 +32,7 @@ script\docker\init.cmd
 
 This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application. 
 
-When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
+When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice. If you cannot, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker-compose up -d web` may appear to succeed while skipping critical steps.
 
 ## Starting the application
 After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
