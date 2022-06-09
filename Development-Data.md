@@ -6,6 +6,10 @@ To create and activate a user account, first launch the [Rails console](http://g
 
     bundle exec rails c
 
+If you are using Docker try 
+
+    docker-compose exec web rails c
+
 Then you can create and activate a user account by entering the following, replacing the values as desired:
 
     User.new(login: "desired_username", email: "user@example.com", password: "desired_password", password_confirmation: "desired_password", age_over_13: "1", terms_of_service: "1").activate
@@ -26,6 +30,10 @@ Creating and logging into an admin account will allow you to perform tasks such 
 To create an admin account, run the following script from your command line (not the Rails console) and enter information as prompted:
 
     bundle exec rails runner script/create_admin.rb
+
+If you are using Docker you can try
+
+    docker-compose exec web rails runner script/create_admin.rb
 
 If you're using Homebrew and experience errors, you may need to install the [pwgen formula](https://formulae.brew.sh/formula/pwgen) first:
 
