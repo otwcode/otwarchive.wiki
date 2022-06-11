@@ -68,6 +68,8 @@ Here you are checking out your personal local copy of the '''master''' branch of
 
 Now you are "pulling" all the changes that have been made in the '''upstream''' repository's '''master''' branch into ''your'' '''master''' branch. This ensures you have all the changes made to the Archive code since your last update. 
 
+Note: To [https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork set up your upstream remote], run <code>git remote add upstream https://github.com/otwcode/otwarchive.git</code>.
+
 
 === bundle install ===
 
