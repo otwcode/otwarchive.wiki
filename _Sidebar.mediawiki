@@ -8,6 +8,7 @@
 * Writing and Tracking Code
 ** [[Issue Tracking with Jira]]
 ** [[Coding Standards]]
+*** [[Internationalization (i18n) Standards|Internationalization Standards]]
 ** [[Commit Policy]]
 ** [[Migrations]]
 * [[Automated Testing]]
