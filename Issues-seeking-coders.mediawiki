@@ -10,8 +10,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5522 AO3-5522]:''' Limit the number of password resets
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
@@ -28,6 +26,8 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More info:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5522 AO3-5522]:''' Limit the number of password resets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
 
