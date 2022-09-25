@@ -10,7 +10,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5356 AO3-5356]:''' Localised language names need a lang-attribute to tell the browser that it is not in English
+'''[https://otwarchive.atlassian.net/browse/AO3-5356 AO3-5356]:''' Localised language names need a lang-attribute to tell the browser that it is not in English<br/>
 '''More info:''' This causes extra work for Support, who have to correct the Language info on mislabeled works.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
