@@ -34,6 +34,8 @@ This will pull and build all required Docker images, copy all the required confi
 
 When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice. If you cannot, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker-compose up -d web` may appear to succeed while skipping critical steps.
 
+If you run into a `cp: illegal option --b` on macOS, try installing `coreutils` with Homebrew (`brew install coreutils`) and updating `./script/docker/init.sh` with `gcp` instead of `cp`.
+
 ## Starting the application
 After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
 ```sh
