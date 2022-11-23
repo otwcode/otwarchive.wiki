@@ -97,6 +97,15 @@ expected to find text "Secret Work" in [...] (RSpec::Expectations::ExpectationNo
 ./features/step_definitions/web_steps.rb:136:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
 features/collections/collection_anonymity.feature:461:in `Then I should see "Secret Work"'</pre>
 
+[https://github.com/otwcode/otwarchive/blob/d3dd025be75d4dc3b459b80682182ab7b36dc0a9/features/other_a/orphan_work.feature#L19 cucumber features/other_a/orphan_work.feature:19] # Scenario: Orphan a single work, using the default orphan_account
+<pre>
+expected to find text "orphan_account" in "Main Content While we've done our best to make the core functionality of this site accessible without javascript, it will work better with it enabled. Please consider turning it on! Example Archive beta User Navigation Hi, orphaneer! My Dashboard My History My Preferences Post New Work Import Work Log Out Site Navigation Fandoms All Fandoms Uncategorized Fandoms Browse Works Bookmarks Tags Collections Search Works Bookmarks Tags People About About Us News FAQ Wrangling Guidelines Donate or Volunteer Search Works Work Search: tip: arthur merlin words>1000 sort:hits Skip header Actions Bookmark Cancel Bookmark Mark for Later Comments Share Download AZW3 EPUB MOBI PDF HTML Work Header Rating: Not Rated Archive Warning: No Archive Warnings Apply Category: Other Fandom: Stargate SG-1 Additional Tags: Scary tag Language: English Stats: Published:2022-11-23Words:6Chapters:1/1Hits:0 Shenanigans orphaneer Work Text: That could be an amusing crossover. Actions ↑ Top Bookmark Kudos Comments Post Comment Comment as orphaneer (Plain text with limited HTML ?) Comment 10000 characters left Bookmark Bookmark × orphaneer, save a bookmark! Write Comments Notes The creator's summary is added automatically. Plain text with limited HTML ? 5000 characters left Your tags The creator's tags are added automatically. Comma separated, 100 characters per tag Add to collections Choose Type and Post Private bookmark Rec Footer About the Archive Site Map Diversity Statement Terms of Service DMCA Policy Contact Us Policy Questions & Abuse Reports Technical Support & Feedback Development Known Issues GPL by the OTW". (However, it was found 1 time including non-visible text.) (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:137:in `block (2 levels) in <top (required)>'
+./features/step_definitions/web_steps.rb:6:in `with_scope'
+./features/step_definitions/web_steps.rb:136:in `/^(?:|I )should see "([^"]*)"(?: within "([^"]*)")?$/'
+features/other_a/orphan_work.feature:37:in `Then I should see "orphan_account"'
+</pre>
+
 [https://github.com/otwcode/otwarchive/blob/55b34f0ebff6298b4da3a619e94ab0c5499e74c7/features/other_a/orphan_work.feature#41 cucumber features/other_a/orphan_work.feature:41] # Scenario: Orphan a single work and add a copy of the pseud to the orphan_account
 <pre>
 expected to find text "orphaneer (orphan_account)" in [...] (RSpec::Expectations::ExpectationNotMetError)
