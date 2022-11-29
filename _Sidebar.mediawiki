@@ -13,6 +13,8 @@
 * [[Automated Testing]]
 ** [[Codecov]]
 ** [[Brakeman]]
+* Architecture
+** [[Guide: Tag Code|Tag Code]]
 
 For [[AD&T Committee Coding Volunteer Position Description|Official Volunteers]]
 * [[Getting Started Guide]]
