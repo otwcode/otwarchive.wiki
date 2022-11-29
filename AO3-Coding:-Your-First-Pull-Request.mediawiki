@@ -44,7 +44,6 @@ This is the cheatsheet version of the commands you will generally want to use; b
   git pull upstream master
   bundle install
   bundle exec rake db:migrate
-  bundle exec rake After 
   git checkout -b AO3-1234   # replace 1234 with the issue number
   # work, save (on your own computer)
   git status
@@ -91,11 +90,6 @@ If you run bundle install on webdev and get an error saying <code>Your Ruby vers
 === bundle exec rake db:migrate ===
 
 This will run all the database migrations (that is, changes to the database) that have been made since the last time you updated. 
-
-
-=== bundle exec rake After ===
-
-This will run any Rake After tasks that have been made since the last time you updated.
 
 
 === git checkout -b AO3-1234 ===
