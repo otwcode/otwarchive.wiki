@@ -13,18 +13,18 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 ## Status guide
 | Status | Meaning | Triggered by | Who puts an issue into this state |
 |------|-------------|------------|-----------------------|
-| *To Do* | An issue which has been approved for work (see [Creating issues](#creating-issues) below) but is waiting for someone to work on it | The creation of a new issue in Jira | AD&T |
-| *In Progress* | The issue has been picked up by a developer and is being worked on | If smart commits are enabled: The creation of a new branch for the issue or commits being made with its issue number | Developer |
-| *In Review* | A pull request has been submitted for this issue and it is waiting for review by a member of the AD&T committee | If smart commits are enabled: The creation of a pull request mentioning this issue | Developer/automatic |
-| *Merged* | The pull request has been reviewed and merged into the Archive code base and is waiting to be deployed to our Staging environment for testing | If smart commits are enabled: The merging of the pull request mentioning this issue | AD&T/automatic |
-| *QA* | The code for the issue has been deployed to our Staging environment and is waiting to be tested | Has to be done manually; might one day be automated as part of the "Deploy to Test" script | AD&T |
-| *Ready for Release* | The code for the issue has been passed by the Archive QA team and it is waiting to be deployed to the live Archive | Done manually by the QA team | QA |
-| *Deployed* | The code has been deployed and is now part of the Archive - this status also closes the issue with the resolution "Deployed to Beta" | Manually | AD&T/Systems | 
+| *To Do* | The issue has been approved for work and is waiting for someone to work on it. | The creation of a new issue in Jira | AD&T |
+| *In Progress* | The issue has been picked up by a developer and is being worked on. | The creation of a new branch for the issue or commits being made with its issue number | Developer (automatic) |
+| *In Review* | A pull request has been submitted for this issue and it is waiting for review by a member of the AD&T committee | The creation of a pull request mentioning this issue | Developer (automatic) |
+| *Merged* | The pull request has been reviewed and merged into the Archive code base and is waiting to be deployed to our staging environment for testing. | The merging of the pull request mentioning this issue | AD&T (automatic) |
+| *QA* | The code for the issue has been deployed to our staging environment and is waiting to be tested | Manually | AD&T |
+| *Ready for Release* | The code for the issue has been verified by the Archive QA&T team and it is waiting to be deployed to the live Archive. | Manually | QA&T |
+| *Deployed* | The code has been deployed and is now part of the Archive. This status also closes the issue with the resolution "Deployed to Beta." | Manually | AD&T | 
 
 ### Additional statuses
 For issues which do not involve development or don't require a release to the live Archive, or which are not valid to begin with, there are two extra statuses:
 
 | Status | Meaning |
 |--------|---------|
-| *Done* | The task in the issue is complete but doesn't require reviewing, QA and/or a code deploy to the Archive |
-| *Closed* | An issue which does not need to be worked on and/or completed (for example, because it is invalid or a duplicate of another issue |
+| *Done* | The task in the issue is complete but doesn't require reviewing, testing, and/or a code deploy to the Archive. |
+| *Closed* | The issue does not need to be worked on and/or completed (e.g., because it is invalid or duplicates another issue). |
