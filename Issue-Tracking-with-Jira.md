@@ -21,8 +21,6 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 | *Ready for Release* | The code for the issue has been passed by the Archive QA team and it is waiting to be deployed to the live Archive | Done manually by the QA team | QA |
 | *Deployed* | The code has been deployed and is now part of the Archive - this status also closes the issue with the resolution "Deployed to Beta" | Manually | AD&T/Systems | 
 
-See below for "smart commits" that can trigger automatic workflow changes.
-
 ### Additional statuses
 For issues which do not involve development or don't require a release to the live Archive, or which are not valid to begin with, there are two extra statuses:
 
