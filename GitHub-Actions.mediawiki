@@ -1,0 +1,11 @@
+We use [https://docs.github.com/en/actions GitHub Actions] to automatically label and run tests on pull requests.
+
+= Automated Tests =
+
+This workflow runs our test suite. 
+
+If you need to run all of the RSpec and Cucumber tests, it's a good idea to use this workflow instead of trying to run them on your machine. You can push your changes and then [https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow run the workflow manually].
+
+= Brakeman Scan =
+
+= Pull Request Labeler =
