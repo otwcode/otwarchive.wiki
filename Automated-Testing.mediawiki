@@ -5,7 +5,7 @@ We use [http://rspec.info RSpec] unit tests (located in the [https://github.com/
 In addition to running tests on our development environments, we also run them using two continuous integration services:
 
 * '''[https://github.com/otwcode/otwarchive/actions?query=workflow%3A%22Automated+Tests%22 GitHub Actions]''' run our tests when a pull request is submitted or merged
-* '''[https://codeship.com Codeship]''' also runs tests when a pull request is merged, and in addition to that, it deploys the new code to our staging environment
+* '''[https://codeship.com Codeship]''' used to run tests when a pull request is merged, but now it only deploys the new code to our staging environment
 
 
 = Unit Tests =
