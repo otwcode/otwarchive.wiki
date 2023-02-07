@@ -47,11 +47,14 @@ Resources on writing good tests with Cucumber:
 * Prefer [https://github.com/cucumber/cucumber-expressions#readme Cucumber expressions] to regular expressions in step definitions
 ** For existing step definitions using regular expressions, prefer <code>"(.*?)"</code> to <code>"([^"]*)"</code>
 
+
 = Running Tests =
 
-The instructions below are for a local install.
+Our test suite can take a very long time to run even on fast computers, so when you need to run the entire suite, we recommend pushing your branch and [https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow manually running the Automated Tests workflow using GitHub Actions]. GitHub Actions runs multiple test groups concurrently, so it's much faster. 
 
-'''If you are using Vagrant''', please follow [https://github.com/otwcode/otwarchive/wiki/Vagrant#Run_tests the testing instructions on our Vagrant page].
+However, when you only need to run a few tests, it can be more convenient to do that on your own computer.
+
+The following instructions will help you get your tests running on a local install. '''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
 
 == Prepare the database ==
 
@@ -74,10 +77,6 @@ Failing that, you can recreate the test database altogether:
 * Run a specific Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature</code>
 * Run a specific scenario within a Cucumber test: <code>RAILS_ENV=test bundle exec cucumber features/my_archive_process.feature:10</code>, where <code>:10</code> is the line number of the scenario
 * See verbose output: add <code>--format pretty</code> ([https://stackoverflow.com/questions/3232856/cucumber-errors-suppressed-not-displayed-fully more info])
-
-'''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
-
-You can also push your branch and [https://github.blog/changelog/2020-07-06-github-actions-manual-triggers-with-workflow_dispatch/ run tests using GitHub Actions].
 
 == Generate coverage ==
 
