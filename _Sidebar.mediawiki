@@ -13,6 +13,7 @@
 * [[Automated Testing]]
 ** [[Codecov]]
 ** [[Brakeman]]
+** [[GitHub Actions]]
 * Architecture
 ** [[Guide: Tag Code|Tag Code]]
 
