@@ -68,8 +68,8 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
   </li>
   <li><b>Tools</b>
     <ul>
-      <li><b>[https://otwarchive.atlassian.net JIRA]</b> for bug tracking</li>
-      <li><b>Vagrant, webdev, or local installations</b> for development</li>
+      <li><b>[https://otwarchive.atlassian.net Jira]</b> for bug tracking</li>
+      <li><b>Docker, webdev, or local installations</b> for development</li>
       <li><b>[https://github.com GitHub]</b> for version control and code documentation</li>
       <li><b>Slack</b> and <b>mailing lists</b> for discussion</li>
       <li><b>Mediawiki</b> for internal documentation</li>
@@ -79,4 +79,4 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
 
 
 '''Training:'''
-Coding volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
+Coding volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat. New volunteers are expected to drop into the #ao3-adt-public Slack channel at least once a week for informal, ongoing support while they familiarize themselves with the Archive code base.
