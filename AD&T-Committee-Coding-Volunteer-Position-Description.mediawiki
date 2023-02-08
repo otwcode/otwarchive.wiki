@@ -55,7 +55,7 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
     <ul>
       <li>[https://github.com/jnicklas/capybara Capybara]</li>
       <li>[http://cukes.info/ Cucumber]</li>
-      <li>[http://rspec.info/ Rspec]</li>
+      <li>[http://rspec.info/ RSpec]</li>
     </ul>
   </li>
   <li><b>Front-end technologies</b><br/>
