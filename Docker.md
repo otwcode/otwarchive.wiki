@@ -32,7 +32,16 @@ script\docker\init.cmd
 
 This will pull and build all required Docker images, copy all the required configuration files, run the initialization tasks (setting up the database, indexing for search, etc.) and finally start the Rails application. 
 
-When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice. If you cannot, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker-compose up -d web` may appear to succeed while skipping critical steps.
+When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
+
+## Troubleshooting
+
+If you cannot access your archive there, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker-compose up -d web` may appear to succeed while skipping critical steps.
+
+If you're on Linux and the version of the archive that shows up on localhost seems to be missing a lot of the css, you may need to change the ownership of the files docker generated, as in [the official Rails on Docker Compose example](https://github.com/docker/awesome-compose/tree/e6b1d2755f2f72a363fc346e52dce10cace846c8/official-documentation-samples/rails#build-the-project), and then re-run the init script. In particular it's the permissions of the files in `public/system/skins/` that cause the css issue, but all files created by Docker are owned by root, and this can cause problems when trying to access them from within the container:
+```sh
+sudo chown -R $USER:$USER .
+```
 
 If you run into a `cp: illegal option --b` on macOS, try installing `coreutils` with Homebrew (`brew install coreutils`) and updating `./script/docker/init.sh` with `gcp` instead of `cp`.
 
@@ -57,7 +66,7 @@ Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Developme
 
 ## Creating Elasticsearch indexes
 
-To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/OS-X-Setup#12_Create_Elasticsearch_indexes).
+To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/OS-X-Setup#user-content-12_Create_Elasticsearch_indexes).
 
 ## Running tests
 
