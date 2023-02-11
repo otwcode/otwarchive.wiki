@@ -121,6 +121,17 @@ expected not to find text "Glorious" in [...] (RSpec::Expectations::ExpectationN
 ./features/step_definitions/web_steps.rb:194:in `/^(?:|I )should not see "([^"]*)"(?: within "([^"]*)")?$/'
 features/other_a/orphan_work.feature:140:in `Then I should not see "Glorious"'</pre>
 
+[https://github.com/otwcode/otwarchive/blob/850b858b8034bd44d5fb851f2cfbfec3ae3766b0/features/other_b/series.feature#L199-L215 features/other_b/series.feature:199] # Scenario: Removing self as co-creator from co-created series
+<pre>
+expected not to find text "moon" in "Creator: moon, son Series Begun: 2023-02-10 Series Updated: 2023-02-10 Stats: Words: 8 Works: 1 Complete: No" (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:196:in `block (2 levels) in <top (required)>'
+./features/step_definitions/web_steps.rb:6:in `block in with_scope'
+./features/step_definitions/web_steps.rb:6:in `with_scope'
+./features/step_definitions/web_steps.rb:194:in `/^(?:|I )should not see "([^"]*)"(?: within "([^"]*)")?$/'
+./features/step_definitions/orphan_steps.rb:57:in `/^"([^"]*)" (should|should not) be (?:a|the) (?:|co-)creator (?:of|on) the series "([^"]*)"$/'
+features/other_b/series.feature:212:in `And "moon" should not be the creator of the series "Ponies"'
+</pre>
+
 [https://github.com/otwcode/otwarchive/blob/14fbeb6ae13f9637cfdd3c4f586620d8863ff32a/features/works/work_browse.feature#L120 features/works/work_browse.feature:120] # Scenario: Kudos link from from work browsing leads to full work page
 <pre>
 expected to find text "Kudos: 1" in "Awesome Work by kx8uyrwr (pjj5fd7y1) Fandoms: Testing Not Rated No Archive Warnings Apply No category Complete Work 24 Jun 2022 Tags No Archive Warnings Apply Language: English Words: 10 Chapters: 2/2 Hits: 0" (RSpec::Expectations::ExpectationNotMetError)
