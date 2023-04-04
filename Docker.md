@@ -74,16 +74,12 @@ In the commands below, note that the file paths, such as `spec/my_model_spec.rb:
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
-docker-compose exec -e RAILS_ENV=test web bundle exec rspec spec/my_model_spec.rb:10
-```
-If you'd like to run a shorter version of this command, you can start a shell inside the container (see [Starting the application](https://github.com/otwcode/otwarchive/wiki/Docker#starting-the-application) section), and then the command would look like this instead:
-```sh
-RAILS_ENV=test bundle exec rspec spec/my_model_spec.rb:10
+docker-compose run test bundle exec rspec spec/my_model_spec.rb:10
 ```
 
 To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
 ```sh
-docker-compose exec -e RAILS_ENV=test web bundle exec cucumber features/my_archive_process.feature:10
+docker-compose run test bundle exec cucumber features/my_archive_process.feature:10
 ```
 
 ## Updating the application
