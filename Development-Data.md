@@ -35,10 +35,6 @@ If you are using Docker you can try
 
     docker-compose exec web rails runner script/create_admin.rb
 
-If you're using Homebrew and experience errors, you may need to install the [pwgen formula](https://formulae.brew.sh/formula/pwgen) first:
-
-    brew install pwgen
-
 Please note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
 
 # More information
