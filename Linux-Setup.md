@@ -118,7 +118,6 @@ The seed data should still work as of 12.10.2019.
 To create an admin account, run
 
 ```
-apt install pwgen
 rails runner script/create_admin.rb
 ```
 
