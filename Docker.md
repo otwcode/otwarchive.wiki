@@ -74,12 +74,12 @@ In the commands below, note that the file paths, such as `spec/my_model_spec.rb:
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
-docker-compose run test bundle exec rspec spec/my_model_spec.rb:10
+docker-compose run --rm test bundle exec rspec spec/my_model_spec.rb:10
 ```
 
 To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
 ```sh
-docker-compose run test bundle exec cucumber features/my_archive_process.feature:10
+docker-compose run --rm test bundle exec cucumber features/my_archive_process.feature:10
 ```
 
 ## Updating the application
