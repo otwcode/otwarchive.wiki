@@ -64,8 +64,8 @@ Before you run the automated tests, you may need to prepare your test database. 
 
 Failing that, you can recreate the test database altogether:
 
-  mysql -e "drop database vagrant_test;"
-  mysql -e "create database vagrant_test DEFAULT CHARACTER SET utf8mb4 DEFAULT COLLATE utf8mb4_unicode_ci;"
+  mysql -e "drop database otwarchive_test;"
+  mysql -e "create database otwarchive_test DEFAULT CHARACTER SET utf8mb4 DEFAULT COLLATE utf8mb4_unicode_ci;"
   RAILS_ENV=test bundle exec rake db:schema:load
   RAILS_ENV=test bundle exec rake db:migrate
 
