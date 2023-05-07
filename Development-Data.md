@@ -35,6 +35,14 @@ If you are using Docker you can try
 
     docker-compose exec web rails runner script/create_admin.rb
 
+The script triggers an email with a temporary password. If you can access the email in your development logs, you can follow the instructions there. If not, you'll need to set a password from the Rails console:
+
+    bundle exec rails c
+    admin = Admin.find_by(login: "admin-name")
+    admin.password = "desired_password"
+    admin.password_confirmation = "desired_password"
+    admin.save
+
 Please note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
 
 # More information
