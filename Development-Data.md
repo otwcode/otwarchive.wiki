@@ -41,6 +41,7 @@ The script triggers an email with a temporary password. If you can access the em
     admin = Admin.find_by(login: "admin-name")
     admin.password = "desired_password"
     admin.password_confirmation = "desired_password"
+    admin.roles = ["superadmin"]
     admin.save
 
 Please note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
