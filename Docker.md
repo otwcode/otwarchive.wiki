@@ -84,7 +84,7 @@ docker-compose run --rm test bundle exec cucumber features/my_archive_process.fe
 
 ## Updating the application
 
-If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the container:
+If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the containers:
 ```sh
-docker-compose up --build --force-recreate --no-deps -d web
+docker-compose up --build --force-recreate --no-deps -d web test
 ```
