@@ -14,3 +14,11 @@ While it is in no way expected, we are very grateful when contributors i18n exis
 * '''Update the key name when modifying text.''' If the key is not modified, changes to the text may not be brought to Translation's attention, or old versions of the text may be included in the pull requests our translation tool exports, reverting desired changes.
 * '''Consistently format work links and titles in mailers.''' In HTML emails, use <code>style_creation_link(@work.title, work_url(@work))</code> to link to works. In text emails, format references to works as <code>"Work Title" (https://archiveofourown.org/works/000)</code>. If the work is no longer on the site, e.g., as in deleted work emails, use <code>style_creation_title(@work.title)</code> in HTML emails and <code>"Work Title"</code> in text emails.
 * '''Consistently format collection links in mailers.''' In HTML emails, use <code>style_link(@collection.title, collection_url(@collection)</code> to link to collections. In text emails, format references to collections as <code>"Collection Title" (https://archiveofourown.org/collections/collection_name)</code>. If a word like "collection" or "challenge" follows the collection title, exclude the word "collection" or "challenge" from the hyperlink in the HTML email, but format it as <code>"Collection Title" challenge (https://archiveofourown.org/collections/collection_name)</code> in the text email.
+
+== Renaming locale keys with i18n-tasks ==
+The [https://github.com/glebm/i18n-tasks#move--rename--merge-keys i18n-tasks gem] can be used to easily rename (move) locale keys. To rename locale keys, perform the following steps:
+* Uncomment the data write config in `config/i18n-tasks.yml` [https://github.com/otwcode/otwarchive/blob/767ece71b8986ea6401e32c72ffe203c1a1ba85b/config/i18n-tasks.yml#L25 line 25].
+* Move the locale keys with `bundle exec i18n-tasks mv FROM_KEY_PATTERN TO_KEY_PATTERN`.
+* Turn line 25 in `config/i18n-tasks.yml` into a comment again.
+* Move the locale from `config/locales/phrase-exports/en.yml` into to correct en.yml files in the `config/locales/` subfolders.
+* Update the view files to actually use the changed keys.
