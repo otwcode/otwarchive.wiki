@@ -8,6 +8,7 @@ Looking for an issue for your first pull request? We have [https://otwarchive.at
 Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions
+'''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
