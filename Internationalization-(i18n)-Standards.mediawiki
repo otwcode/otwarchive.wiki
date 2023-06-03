@@ -17,8 +17,8 @@ While it is in no way expected, we are very grateful when contributors i18n exis
 
 == Renaming locale keys with i18n-tasks ==
 The [https://github.com/glebm/i18n-tasks#move--rename--merge-keys i18n-tasks gem] can be used to easily rename (move) locale keys. To rename locale keys, perform the following steps:
-* Uncomment the data write config in `config/i18n-tasks.yml` [https://github.com/otwcode/otwarchive/blob/767ece71b8986ea6401e32c72ffe203c1a1ba85b/config/i18n-tasks.yml#L25 line 25].
-* Move the locale keys with `bundle exec i18n-tasks mv FROM_KEY_PATTERN TO_KEY_PATTERN`.
-* Turn line 25 in `config/i18n-tasks.yml` into a comment again.
-* Move the locale from `config/locales/phrase-exports/en.yml` into to correct en.yml files in the `config/locales/` subfolders.
+* Uncomment the data write config in <code>config/i18n-tasks.yml</code> [https://github.com/otwcode/otwarchive/blob/767ece71b8986ea6401e32c72ffe203c1a1ba85b/config/i18n-tasks.yml#L25 line 25].
+* Move the locale keys with <code>bundle exec i18n-tasks mv FROM_KEY_PATTERN TO_KEY_PATTERN</code>.
+* Turn line 25 in <code>config/i18n-tasks.yml</code> into a comment again.
+* Move the locale from <code>config/locales/phrase-exports/en.yml</code> into to correct en.yml files in the <code>config/locales/</code> subfolders.
 * Update the view files to actually use the changed keys.
