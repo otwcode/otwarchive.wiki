@@ -7,7 +7,7 @@ Looking for an issue for your first pull request? We have [https://otwarchive.at
 == To Do ==
 Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
-'''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions
+'''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions<br/>
 '''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
@@ -26,6 +26,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6513 AO3-6513]:''' Allow archivists to add works directly to collections without creator approval
 
 
 == Assigned ==
