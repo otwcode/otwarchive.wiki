@@ -4,6 +4,8 @@ The internationalization of our code is a work in progress, as is the developmen
 
 While it is in no way expected, we are very grateful when contributors i18n existing code their pull requests touch. (However, if your pull request is particularly large, it may be best to refrain from doing so and making it bigger.)
 
+= General Guidelines =
+
 * '''Use double quotes and parentheses in view files.''' Code should be formatted like <code><%= t(".key") %></code>. The service we use removes quotation marks in the locale file, so they are not necessary there.
 * '''Use variable interpolation.''' If you have a sentence with a variable in it, use interpolation rather than multiple strings. For example, <code><p>Hi, <%= @user.login %>!</p></code> can be replaced with <code><%= t(".greeting", name: @user.login) %></code> in the view, while the locale file would contain <code>greeting: Hi, %{name}!</code>.
 ** '''If the variable represents a hyperlink, its name should end with _link.''' This helps our translators identify links and the linked text. For example, <code><p>If you have questions, please <%= link_to("contact Support", new_feedback_report_url) %>.</p></code> can be replaced with <code><p><%= t(".questions_html", support_link: link_to(t(".support"), new_feedback_report_url)) %></p></code>. Note that the variable is the key for the linked text (<code>support</code>) plus the suffix <code>_link</code>. Note that because the translated text includes HTML (for the link), you need to [https://guides.rubyonrails.org/i18n.html#using-safe-html-translations mark the key as HTML safe] by using the <code>_html</code> suffix.
@@ -15,7 +17,22 @@ While it is in no way expected, we are very grateful when contributors i18n exis
 * '''Consistently format work links and titles in mailers.''' In HTML emails, use <code>style_creation_link(@work.title, work_url(@work))</code> to link to works. In text emails, format references to works as <code>"Work Title" (https://archiveofourown.org/works/000)</code>. If the work is no longer on the site, e.g., as in deleted work emails, use <code>style_creation_title(@work.title)</code> in HTML emails and <code>"Work Title"</code> in text emails.
 * '''Consistently format collection links in mailers.''' In HTML emails, use <code>style_link(@collection.title, collection_url(@collection)</code> to link to collections. In text emails, format references to collections as <code>"Collection Title" (https://archiveofourown.org/collections/collection_name)</code>. If a word like "collection" or "challenge" follows the collection title, exclude the word "collection" or "challenge" from the hyperlink in the HTML email, but format it as <code>"Collection Title" challenge (https://archiveofourown.org/collections/collection_name)</code> in the text email.
 
-== Renaming locale keys with i18n-tasks ==
+= i18n-tasks =
+
+We use the [https://github.com/glebm/i18n-tasks i18n-tasks gem] to help us manage translations.
+
+Before submitting a pull request with i18n changes, it's a good idea to run the specs that check for missing keys and unused translations and ensure the English locale file is normalized: 
+
+ RAILS_ENV=test bundle exec rspec spec/lib/i18n/i18n_tasks_spec.rb
+
+You can also run the associated tasks before running the tests:
+
+ bundle exec i18n-tasks missing -l en -t used,plural # Check en.yml for missing keys
+ bundle exec i18n-tasks unused -l en # Check en.yml for unused keys
+ bundle exec i18n-tasks normalize -l en # Normalize en.yml
+
+== Renaming locale keys ==
+
 The [https://github.com/glebm/i18n-tasks#move--rename--merge-keys i18n-tasks gem] can be used to easily rename (move) locale keys. To rename locale keys, perform the following steps:
 * Uncomment the data write config in <code>config/i18n-tasks.yml</code> [https://github.com/otwcode/otwarchive/blob/767ece71b8986ea6401e32c72ffe203c1a1ba85b/config/i18n-tasks.yml#L25 line 25].
 * Move the locale keys with <code>bundle exec i18n-tasks mv FROM_KEY_PATTERN TO_KEY_PATTERN</code>.
