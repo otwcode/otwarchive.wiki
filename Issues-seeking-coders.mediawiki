@@ -1,14 +1,11 @@
 Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=10800 open and unassigned issue in our issue tracker], but sometimes it's easier to choose from a smaller list.
 
-Looking for an issue for your first pull request? We have [https://otwarchive.atlassian.net/issues/?filter=13119 issues for first timers only].
+Looking for an issue for your first pull request? We have [https://otwarchive.atlassian.net/issues/?filter=13119 issues reserved for first timers].
 
 '''Please do not edit this page unless you are an official volunteer.'''
 
 == To Do ==
 Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
-
-'''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions<br/>
-'''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request. 
@@ -25,10 +22,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6513 AO3-6513]:''' Allow archivists to add works directly to collections without creator approval
-
 
 == Assigned ==
 These issues have been claimed.
@@ -37,11 +30,11 @@ These issues have been claimed.
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
 
+'''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions<br/>
+'''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
+
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More info:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5356 AO3-5356]:''' Localised language names need a lang-attribute to tell the browser that it is not in English<br/>
-'''More info:''' This causes extra work for Support, who have to correct the Language info on mislabeled works.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5522 AO3-5522]:''' Limit the number of password resets
 
@@ -58,6 +51,9 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5316 AO3-5316]:''' Success message not being shown after account activation<br/>
 '''More info:''' This is affecting the workloads of Support and Translation, so it would be great to get this done as soon as possible.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5356 AO3-5356]:''' Localised language names need a lang-attribute to tell the browser that it is not in English<br/>
+'''More info:''' This causes extra work for Support, who have to correct the Language info on mislabeled works.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5357 AO3-5357]:''' Related Works page includes listings for works in anonymous and unrevealed collections<br/>
 '''More info:''' If an anonymous or unrevealed work has translations or remixes, the work will be listed on its creator's Related Works page, breaking anonymity.
@@ -98,3 +94,7 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6323 AO3-6323]:''' Add user ID to comments
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6325 AO3-6325]:''' Add user ID to bookmarks
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6513 AO3-6513]:''' Allow archivists to add works directly to collections without creator approval
