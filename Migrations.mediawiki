@@ -43,27 +43,13 @@ We avoid getting new versions of these dumps from development environments becau
 
 We use [https://www.percona.com/doc/percona-toolkit/2.0/pt-online-schema-change.html Percona Toolkit's pt-online-schema-change] tool when we need to change a large table without going into maintenance mode. This lets us make changes without blocking writes to the table.
 
-For example, we perform the utf8mb4 upgrade on production:
-<pre>
-pt-online-schema-change D=$DATABASE,t=$TABLE \
-  --alter "ROW_FORMAT=$ROW_FORMAT CHARACTER SET utf8mb4 COLLATE $COLLATE" \
-  -uroot --ask-pass --chunk-size=5k --max-flow-ctl 0 --pause-file /tmp/pauseme \
-  --max-load Threads_running=15 --critical-load Threads_running=100 \
-  --set-vars innodb_lock_wait_timeout=2 --alter-foreign-keys-method=auto \
-  --execute
-</pre>
+Generally, any migrations for tables with more than 500000 rows should use pt-online-schema-change in staging and production.
 
-See also how to [[OS-X-Setup#MySQL_utf8mb4_upgrade|do this upgrade on your development database]].
-
-== Writing Rails migrations that use pt-online-schema-change ==
-
-Generally, any migrations for tables with more than 500000 rows should use pt-online-schema-change. We set up Rails migrations that do things normally in development and testing, but in staging and production will do the following:
-* Output the pt-online-schema-change command for database administrators, without actually running it.
-* Mark the migration as done (in the <code>schema_migrations</code> table).
-
-<p>See [https://github.com/otwcode/otwarchive/pull/3816 #3816] for example.</p>
+Since [https://github.com/otwcode/otwarchive/pull/4528 August 2023], this can be done simply by adding the following line to any standard migration ([https://github.com/otwcode/otwarchive/blob/18e283a4ca694d955f4dcd1899927d888908e73a/db/migrate/20230610162442_add_indices_to_tag_set_associations.rb#L2 example]):
+```rb
+uses_departure! if Rails.env.staging? || Rails.env.production?
+```
 
 Notes:
 
 * Because of how pt-online-schema-change works (creating a new table with the desired changes and slowly copying data over in the background), any migrations that add a unique index will also silently remove duplicate rows in the table at the same time. Sometimes this is exactly what we want (e.g. [https://otwarchive.atlassian.net/browse/AO3-5597 AO3-5597] which cleans up duplicate kudos), sometimes we need to fix the duplicate rows pre-migration to keep them (e.g. [https://otwarchive.atlassian.net/browse/AO3-3469 AO3-3469]).
-* Only use <code>--max-flow-ctl 0</code> if the environment is running [https://galeracluster.com/library/documentation/ Galera].
