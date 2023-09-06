@@ -17,7 +17,7 @@ Accessibility, Design, & Technology Committee
 
 
 '''Reports to:'''
-AD&T Committee Chair(s), AD&T Committee Staff
+AD&T Committee Chair(s), AD&T Committee Senior Volunteers
 
 
 '''Minimum time requirements:''' Following the initial training period:
@@ -30,7 +30,7 @@ AD&T Committee Chair(s), AD&T Committee Staff
 
 
 '''Role overview and responsibilities:'''
-Coding volunteers work on the otwarchive software that powers the Archive of Our Own. They develop features, fix bugs, and write tests in accordance with priorities set by AD&T staff. To keep up-to-date with these priorities, they participate in chat and review minutes from committee meetings.
+Coding volunteers work on the otwarchive software that powers the Archive of Our Own. They develop features, fix bugs, and write tests in accordance with priorities set by AD&T senior volunteers. To keep up-to-date with these priorities, they participate in chat and review minutes from committee meetings.
 
 Coders are expected to communicate with chairs regarding their availability and with fellow committee members regarding their progress on coding projects. Reliable coding volunteers who demonstrate a high level of commitment and wish to have more input and take on more responsibilities may be recruited to committee staff.
 
@@ -71,7 +71,7 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
       <li><b>[https://otwarchive.atlassian.net Jira]</b> for bug tracking</li>
       <li><b>Docker, webdev, or local installations</b> for development</li>
       <li><b>[https://github.com GitHub]</b> for version control and code documentation</li>
-      <li><b>Slack</b> and <b>mailing lists</b> for discussion</li>
+      <li><b>Slack</b> and <b>Google Groups</b> for discussion</li>
       <li><b>Mediawiki</b> for internal documentation</li>
     </ul>
   </li>
