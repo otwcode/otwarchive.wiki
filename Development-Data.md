@@ -39,8 +39,7 @@ The script triggers an email with a temporary password. If you can access the em
 
     bundle exec rails c
     admin = Admin.find_by(login: "admin-name")
-    admin.password = "desired_password"
-    admin.password_confirmation = "desired_password"
+    admin.update(password: "desired_password")
     admin.roles = ["superadmin"]
     admin.save
 
