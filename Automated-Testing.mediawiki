@@ -93,6 +93,14 @@ Tests can fail intermittently, particularly when run on CI services. If any test
 expected to find text "Kudos: 1" in "Awesome Work by kx8uyrwr (pjj5fd7y1) Fandoms: Testing Not Rated No Archive Warnings Apply No category Complete Work 24 Jun 2022 Tags No Archive Warnings Apply Language: English Words: 10 Chapters: 2/2 Hits: 0" (RSpec::Expectations::ExpectationNotMetError)
 </pre>
 
+[https://github.com/otwcode/otwarchive/blob/819c435f5690a457ece0cbcb6b86dae197a1ba21/features/works/work_share.feature#L68 features/works/work_share.feature:68] # Scenario: Share URL should not be used for post-login redirect
+<pre>
+expected: "/works/1"
+got: "/users/MadUser" (using ==) (RSpec::Expectations::ExpectationNotMetError)
+./features/step_definitions/web_steps.rb:263:in `/^(?:|I )should be on (.+)$/'
+features/works/work_share.feature:83:in `Then I should be on the "Blabla" work page'
+</pre>
+
 We also see occasional segmentation faults in the tests. They don't always happen in the same tests, but here is an example:
 <pre>
 /home/runner/work/otwarchive/otwarchive/vendor/bundle/ruby/2.7.0/gems/webrick-1.7.0/lib/webrick/log.rb:151: [BUG] Segmentation fault at 0x0000000077359419
