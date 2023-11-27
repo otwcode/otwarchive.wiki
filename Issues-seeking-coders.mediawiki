@@ -16,6 +16,10 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
+
 
 == Assigned ==
 These issues have been claimed.
