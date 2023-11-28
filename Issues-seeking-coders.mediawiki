@@ -16,8 +16,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets
-'''Note:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
+'''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
+'''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
 
