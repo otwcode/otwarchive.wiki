@@ -1,4 +1,4 @@
-[Docker](https://www.docker.com) is a container platform that makes it easier to start a development environment with all the required dependencies. This is an alternative to using virtual machines (such as [Vagrant](https://github.com/otwcode/otwarchive/wiki/Development-Environment)).
+[Docker](https://www.docker.com) is a container platform that makes it easier to start a development environment with all the required dependencies.
 
 ## Dependencies
 To start you only need to have _git_ and _docker_ installed. Everything else will be done via Docker itself.
