@@ -88,3 +88,19 @@ If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you
 ```sh
 docker-compose up --build --force-recreate --no-deps -d web test
 ```
+
+## Debugging with pry
+
+The following steps are a summary of https://medium.com/gogox-technology/debugging-rails-app-with-docker-compose-39a3767962f4.
+
+1. Update `docker-compose.yml` to add 2 new lines:
+```yaml
+  # within the services dict
+  web:
+    stdin_open: true # new
+    tty: true # new
+    # ... rest of the file ...
+```
+2. After those changes, start the application with `docker compose up -d web`. If you already started the app, make sure to bring it down and up again.
+3. Once the container is running, find its id using `docker container ls` and plug it into `docker attach <container_id>`.
+4. Add breakpoints with `require 'pry'; binding.pry` in the code. Once you hit the breakpoint, the terminal attached to the container will display a `pry` prompt ready for commands.
