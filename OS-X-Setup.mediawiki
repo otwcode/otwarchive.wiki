@@ -99,12 +99,12 @@ Then run <code>mysql_secure_installation</code> and follow the instructions for 
 
 Now you can clone the source:
 
-  git clone https://github.com/otwcode/otwarchive.git
+  git clone https://github.com/otwcode/otwarchive.git 
 
 If you want to participate in the project and create pull requests the easy way, you should probably make yourself an account here on [https://github.com/ GitHub] if you don't already have one. [https://github.com/otwcode/otwarchive/fork Fork the repo]! Get a copy of your repo locally using either the [https://mac.github.com GitHub for Mac client] or the command line:
 
   git clone git@github.com:YOURGITHUB/otwarchive.git
-  git remote add upstream git://github.com/otwcode/otwarchive.git
+  git remote add upstream https://github.com/otwcode/otwarchive.git
 
 You add the original repository as a remote so you can track changes made to official repo.
 
