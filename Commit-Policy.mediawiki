@@ -43,4 +43,4 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
 
 = Merging =
 
-Our code reviewers with merge permissions are ariana-paris, bingeling, CristinaRO, neuroalien, redsummernight, sarken, scottsds, shalott, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
+Our code reviewers with merge permissions are ariana-paris, bingeling, brianjaustin, CristinaRO, neuroalien, redsummernight, sarken, scottsds, shalott, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
