@@ -38,9 +38,8 @@ If <code>ruby -v</code> does not return the Ruby version you have set, you may s
  brew tap elastic/tap
  brew install elastic/tap/elasticsearch-full
  brew tap homebrew/cask
- brew install phantomjs --cask
 
-Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" and "wkhtml2pdf" to your package install list.
+Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" to your package install list.
 
 If you don't have Java installed, you will need to install it for Elasticsearch. Homebrew will give you an error and some instructions:
 
