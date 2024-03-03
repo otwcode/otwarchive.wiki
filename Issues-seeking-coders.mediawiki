@@ -12,8 +12,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6017 AO3-6017]:''' Notification emails for comments left using pseuds include pseud but not username of commenter
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
@@ -21,14 +19,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
 '''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6608 AO3-6608]:''' Delete icon alt and comment text when deleting icon
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
-
 
 == Assigned ==
 These issues have been claimed.
@@ -37,6 +28,7 @@ These issues have been claimed.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
@@ -44,6 +36,12 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More info:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
 
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6017 AO3-6017]:''' Notification emails for comments left using pseuds include pseud but not username of commenter
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
 
 == Done ==
 These issues have been resolved and deployed 🎉 
