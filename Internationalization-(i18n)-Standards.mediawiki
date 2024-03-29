@@ -4,7 +4,7 @@ The internationalization of our code is a work in progress, as is the developmen
 
 While it is in no way expected, we are very grateful when contributors i18n existing code their pull requests touch. (However, if your pull request is particularly large, it may be best to refrain from doing so and making it bigger.)
 
-Some locations in the code use the <code>ts</code> helper, which ''looks'' like a translation helper but is not one. Instead, use the Rails built-in `t` helper as documented in https://guides.rubyonrails.org/i18n.html#overview-of-the-i18n-api-features.
+Some locations in the code use the <code>ts</code> helper, which ''looks'' like a translation helper but is not one. Instead, use the Rails built-in <code>t</code> helper as documented in the general [https://guides.rubyonrails.org/i18n.html#overview-of-the-i18n-api-features Rails Internationalization (I18n) Guide].
 
 = General Guidelines =
 
