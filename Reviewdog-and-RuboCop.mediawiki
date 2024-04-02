@@ -1,5 +1,9 @@
 We use GitHub Actions to run [https://github.com/rubocop/rubocop RuboCop] with [https://github.com/reviewdog/reviewdog Reviewdog] ([https://github.com/reviewdog/action-rubocop reviewdog/action-rubocop]) on all pull requests. RuboCop is a linter that checks for code style errors and other things. 
 
+== Custom cops ==
+
+We have a number of [https://github.com/otwcode/otwarchive/tree/master/rubocop custom cops] for house rules.
+
 == Disabling cops ==
 
 RuboCop may occasionally flag issues that can't be addressed. This will look failing tests to anyone skimming the Pull Requests list, so it's a good idea to disable the inaccurate cop for the relevant lines. You can do this using a code comment.
