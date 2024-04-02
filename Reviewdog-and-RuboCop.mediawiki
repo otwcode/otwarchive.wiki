@@ -6,7 +6,7 @@ RuboCop may occasionally flag issues that can't be addressed. This will look fai
 
 If you only need to disable the cop for a single line, you can add the code comment at the end of that line. For example, if RuboCop complains about using regex instead of Cucumber expressions:
 
- When /^I check the (?:mass )?wrangling option for "([^"]*)"$/ do |tagname| # rubocop:disable Cucumber/RegexStepName
+ When /^I reorder the (\d+)(?:st|nd|rd|th) and (\d+)(?:st|nd|rd|th) work downwards in the series list$/ do |n1, n2| # rubocop:disable Cucumber/RegexStepName # rubocop:disable Cucumber/RegexStepName
 
 If you need to disable it for multiple lines, you'll need two code comments: one above the first relevant line to disable Rubocop, and one below the last relevant line to reenable it:
 
