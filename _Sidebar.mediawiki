@@ -13,7 +13,7 @@
 * [[Automated Testing]]
 ** [[Codecov]]
 ** [[Brakeman]]
-** [[Reviewdog/Rubocop]]
+** [[Reviewdog and Rubocop]]
 ** [[GitHub Actions]]
 * Architecture
 ** [[Guide: Tag Code|Tag Code]]
