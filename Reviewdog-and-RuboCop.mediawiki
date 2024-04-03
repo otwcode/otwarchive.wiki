@@ -2,7 +2,7 @@ We use GitHub Actions to run [https://github.com/rubocop/rubocop RuboCop] with [
 
 == Custom cops ==
 
-We have a number of [https://github.com/otwcode/otwarchive/tree/master/rubocop custom cops] for house rules.
+We have a number of [https://github.com/otwcode/otwarchive/tree/master/rubocop/cop custom cops] for house rules.
 
 == Disabling cops ==
 
