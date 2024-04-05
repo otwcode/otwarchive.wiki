@@ -41,3 +41,7 @@ The [https://github.com/glebm/i18n-tasks#move--rename--merge-keys i18n-tasks gem
 * Turn line 25 in <code>config/i18n-tasks.yml</code> into a comment again.
 * Move the locale from <code>config/locales/phrase-exports/en.yml</code> into to correct en.yml files in the <code>config/locales/</code> subfolders.
 * Update the view files to actually use the changed keys.
+
+= Mailer Previews =
+
+When rewriting an email to use Rails i18n, it is helpful to add it to the [https://github.com/otwcode/otwarchive/tree/master/test/mailers/previews mailer previews] to make visual inspection easier. [https://github.com/otwcode/otwarchive/pull/4772/files#diff-d8b53226b54503d09fa4b5782c2c38e93990086b0876b62784af7e0c6896f3a8 Here is an example] from when we changed emails related to support and abuse tickets. We do not require this for i18n PRs, but it is highly recommended.
