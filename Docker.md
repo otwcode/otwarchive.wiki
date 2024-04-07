@@ -36,7 +36,7 @@ When the script has finished, you should be able to access your archive by visit
 
 ## Troubleshooting
 
-If you cannot access your archive there, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker-compose up -d web` may appear to succeed while skipping critical steps.
+If you cannot access your archive there, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker compose up -d web` may appear to succeed while skipping critical steps.
 
 An error like `Error starting userland proxy: Bind for 0.0.0.0:3306 failed: port is already allocated`, on Linux, indicates that another service is running using a default port for one of the necessary docker containers. The first-line fix is to try `docker container ls` and, if one of the listed containers is using the same port (`0.0.0.0:3306`, here), shut that down with `docker stop`. If no containers appear, it's a different service, often `mysql` or `redis`. Investigating this should use `sudo netstat -p -nlp` and look for the port number (`3306`), but **BE CAREFUL** - make sure you know what the process is before shutting it down, as killing arbitrary processes (with `kill`) *can damage your system*.
 
@@ -50,18 +50,18 @@ If you run into a `cp: illegal option --b` on macOS, try installing `coreutils` 
 ## Starting the application
 After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
 ```sh
-docker-compose up -d web
+docker compose up -d web
 ```
 
 Then you will be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
 You can start a Rails console in the development environment:
 ```sh
-docker-compose exec web bundle exec rails c
+docker compose exec web bundle exec rails c
 ```
 Or get a shell inside the container and execute commands as you would normally:
 ```sh
-docker-compose exec web bash
+docker compose exec web bash
 ```
 
 Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
@@ -76,19 +76,19 @@ In the commands below, note that the file paths, such as `spec/my_model_spec.rb:
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
-docker-compose run --rm test bundle exec rspec spec/my_model_spec.rb:10
+docker compose run --rm test bundle exec rspec spec/my_model_spec.rb:10
 ```
 
 To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
 ```sh
-docker-compose run --rm test bundle exec cucumber features/my_archive_process.feature:10
+docker compose run --rm test bundle exec cucumber features/my_archive_process.feature:10
 ```
 
 ## Updating the application
 
 If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the containers:
 ```sh
-docker-compose up --build --force-recreate --no-deps -d web test
+docker compose up --build --force-recreate --no-deps -d web test
 ```
 
 ## Debugging with pry
