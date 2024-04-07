@@ -8,7 +8,7 @@ To create and activate a user account, first launch the [Rails console](http://g
 
 If you are using Docker try 
 
-    docker-compose exec web rails c
+    docker compose exec web rails c
 
 Then you can create and activate a user account by entering the following, replacing the values as desired:
 
@@ -33,7 +33,7 @@ To create an admin account, run the following script from your command line (not
 
 If you are using Docker you can try
 
-    docker-compose exec web rails runner script/create_admin.rb
+    docker compose exec web rails runner script/create_admin.rb
 
 The script triggers an email with a temporary password. If you can access the email in your development logs, you can follow the instructions there. If not, you'll need to set a password from the Rails console:
 
