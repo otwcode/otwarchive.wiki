@@ -50,7 +50,7 @@ Refer to [http://sarken.github.io/docs/front_end_coding/coding-standards Front E
 
 Refer to the [[Internationalization (i18n) Standards]].
 
-Any string in a view should have the translation function tacked on. That is, instead of:
+Any string in a view should use the translation function. That is, instead of this in a view:
 <pre>
 <h1>Title Of This Page</h1>
 <p>Here is your name, <%= user.username -%>.</p>
@@ -58,11 +58,17 @@ Any string in a view should have the translation function tacked on. That is, in
 
 You should instead have:
 <pre>
-<h1><%= ts("Title Of This Page") %></h1>
-<p><%= ts("Here is your name, %{name}.", name: user.username) %></p>
+<h1><%= t(".title") %></h1>
+<p><%= t(".name_info", name: user.username) %></p>
 </pre>
 
-The <code>%{}</code> operators will cause these strings to magically get added to the translation interface, and then as soon as a translation is added, the translation will automatically appear when the user has the appropriate locale set!
+And in the [https://github.com/otwcode/otwarchive/blob/master/config/locales/views/en.yml locale file]:
+<pre>
+title: Title Of This Page
+name_info: Here is your name, %{name}.
+</pre>
+
+This will make these strings available for translations, and then as soon as a translation is added, the translation will automatically appear when the user has the appropriate locale set!
 
 === Testing ===
 
