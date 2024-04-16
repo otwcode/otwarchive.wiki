@@ -248,7 +248,7 @@ activerecord:
 
 By default, error messages for model attributes will be prefixed with the name of the attribute that the validation is on. For example, when validating the attribute <code>title</code>, the error message in the locale file could be <code>cannot contain underscores.</code>, which would result in the error <code>Title cannot contain underscores.</code>.
 
-For that reason the above example overrides the format of the message to be <code>%{message}</code>. This means it will be exactly the error message set in the locale file, no prefix.
+For that reason, the above example overrides the format of the message to be <code>%{message}</code>. This means it will be exactly the error message set in the locale file, no prefix.
 
 Another way to disable the automatic prefix of the error message for an attribute validation is to start the error message itself with a caret <code>^</code>. For example, if the error message was <code>^You have already left kudos here. :)</code> then the <code>format</code> would not need to be set in the locale file.
 
