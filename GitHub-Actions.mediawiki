@@ -16,6 +16,8 @@ For more information, see [[Reviewdog and RuboCop]].
 
 This workflow runs [https://brakemanscanner.org/ Brakeman], a static analysis security vulnerability tool for Ruby on Rails applications. It attempts to flag new security vulnerabilities in pull requests.
 
+For more information, see [[Brakeman]].
+
 = Pull Request Labeler =
 
 This workflow applies the "Awaiting Review" label to new pull requests. Furthermore, when a pull request with the "Reviewed: Action Needed" label gets new commits, this workflow updates the label to "Coder Has Actioned Review".
