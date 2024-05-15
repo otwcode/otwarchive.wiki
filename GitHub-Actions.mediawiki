@@ -6,6 +6,16 @@ This workflow runs our test suite.
 
 If you need to run all of the RSpec and Cucumber tests, it's a good idea to use this workflow instead of trying to run them on your machine. You can push your changes and then [https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow run the workflow manually].
 
+= Reviewdog =
+
+This workflow runs two linters to check for code style errors: [https://github.com/rubocop/rubocop RuboCop] for .rb files and [https://github.com/Shopify/erb-lint ERB Lint] for template (.erb) files. Reviewdog filters the output of the linters so that only lines that were changed in the pull request are flagged for code style violations.
+
+For more information, see [[Reviewdog and RuboCop]].
+
 = Brakeman Scan =
 
 = Pull Request Labeler =
+
+This workflow applies the "Awaiting Review" label to new pull requests. Furthermore, when a pull request with the "Reviewed: Action Needed" label gets new commits, the label gets updated to the "Coder Has Actioned Review" by this workflow.
+
+This workflow also applies some topic specific pull request labels automatically, such as "Scope: Tests Only" and "Has Migrations".
