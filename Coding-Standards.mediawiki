@@ -1,6 +1,6 @@
 Everyone should adhere to the same standards, and any new code should meet the standards before being merged. Even if one element or another is mildly annoying to some coders, overall the benefit of having the same standard across the project outweighs that. 
 
-A lot of these standards are enforced by Rails and its automatic generation, which is helpful. [http://houndci.com Hound] runs on all pull requests and leaves comments about style violations in .rb files; view files will be checked manually by one of our developers. 
+A lot of these standards are enforced by Rails and its automatic generation, which is helpful. [https://github.com/reviewdog/reviewdog Reviewdog] runs on all pull requests and leaves comments about style violations in .rb and html.erb files. 
 
 == General code formatting ==
 
@@ -20,9 +20,9 @@ We follow whatever is the most popular convention listed in the [https://rubysty
 
 Refer to the [[Automated Testing]] page for test-specific standards.
 
-=== Previewing Hound comments ===
+=== Previewing Reviewdog comments ===
 
-You can check for style violations locally, without waiting until you have a pull request for [https://houndci.com Hound] to look at. 
+You can check for style violations locally, without waiting until you have a pull request for [https://github.com/reviewdog/reviewdog Reviewdog] to look at. 
 
 You can run [https://rubocop.org RuboCop] on any .rb file, e.g.:
 
@@ -30,7 +30,7 @@ You can run [https://rubocop.org RuboCop] on any .rb file, e.g.:
 bundle exec rubocop app/controllers/works_controller.rb
 </pre>
 
-where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Hound uses. Don't worry if you see a lot of violations: the above RuboCop command checks the whole file, while Hound only looks at the lines you change. You can (and should!) ignore anything that isn't related to the lines you've changed.
+where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Reviewdog uses. Don't worry if you see a lot of violations: the above RuboCop command checks the whole file, while Reviewdog only looks at the lines you change. You can (and should!) ignore anything that isn't related to the lines you've changed.
 
 You can also run [https://github.com/Shopify/erb-lint ERB Lint] on any template (.erb) file:
 
@@ -38,7 +38,7 @@ You can also run [https://github.com/Shopify/erb-lint ERB Lint] on any template 
 bundle exec erblint .
 </pre>
 
-where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint.yml] is the same settings Hound uses.
+where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint.yml] is the same settings Reviewdog uses.
 
 == OTW-Specific standards ==
 
