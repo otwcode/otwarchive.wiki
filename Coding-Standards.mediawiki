@@ -32,10 +32,10 @@ bundle exec rubocop app/controllers/works_controller.rb
 
 where [https://github.com/otwcode/otwarchive/blob/master/.rubocop.yml .rubocop.yml] is the same settings Reviewdog uses. Don't worry if you see a lot of violations: the above RuboCop command checks the whole file, while Reviewdog only looks at the lines you change. You can (and should!) ignore anything that isn't related to the lines you've changed.
 
-You can also run [https://github.com/Shopify/erb-lint ERB Lint] on any template (.erb) file:
+You can also run [https://github.com/Shopify/erb-lint ERB Lint] on any template (.erb) file, e.g.:
 
 <pre>
-bundle exec erblint .
+bundle exec erblint app/views/works/show.html.erb
 </pre>
 
 where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint.yml] is the same settings Reviewdog uses.
