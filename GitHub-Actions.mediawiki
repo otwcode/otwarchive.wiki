@@ -6,17 +6,21 @@ This workflow runs our test suite.
 
 If you need to run all of the RSpec and Cucumber tests, it's a good idea to use this workflow instead of trying to run them on your machine. You can push your changes and then [https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow run the workflow manually].
 
+See [[Automated-Testing#running-tests|Automated Testing]] (or [[Docker#running-tests|Docker]] if using Docker) for running the tests locally.
+
 = Reviewdog =
 
 This workflow runs two linters to check for code style errors: [https://github.com/rubocop/rubocop RuboCop] for .rb files and [https://github.com/Shopify/erb-lint ERB Lint] for template (.erb) files. Reviewdog filters the output of the linters so that only lines that were changed in the pull request are flagged for code style violations.
 
 For more information, see [[Reviewdog and RuboCop]].
 
+See [[Coding-Standards#previewing-reviewdog-comments|Previewing Reviewdog comments]] for running the Reviewdog checks locally.
+
 = Brakeman Scan =
 
 This workflow runs [https://brakemanscanner.org/ Brakeman], a static analysis security vulnerability tool for Ruby on Rails applications. It attempts to flag new security vulnerabilities in pull requests.
 
-For more information, see [[Brakeman]].
+For more information and running Brakeman locally, see [[Brakeman]].
 
 = Pull Request Labeler =
 
