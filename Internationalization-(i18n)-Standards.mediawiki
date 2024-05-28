@@ -176,7 +176,6 @@ def admin_hidden_work_notification(creation_id, user_id)
   I18n.with_locale(@user.preference.locale.iso) do
     mail(
       to: @user.email,
-      # i18n-tasks-use t('user_mailer.admin_hidden_work_notification.subject')
       subject: default_i18n_subject(app_name: ArchiveConfig.APP_SHORT_NAME)
     )
 end
@@ -187,8 +186,6 @@ user_mailer:
   admin_hidden_work_notification:
     subject: "[%{app_name}] Your work has been hidden by the Policy & Abuse team"
 ```
-
-The i18n-tasks-use comment is needed until the archive updates to a future version of the i18n-tasks gem that [https://github.com/glebm/i18n-tasks/issues/500 automatically detects] the use of the <code>default_i18n_subject</code> method.
 
 = Models =
 
