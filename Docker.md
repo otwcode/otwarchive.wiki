@@ -1,10 +1,11 @@
 [Docker](https://www.docker.com) is a container platform that makes it easier to start a development environment with all the required dependencies.
 
 ## Dependencies
-To start you only need to have _git_ and _docker_ installed. Everything else will be done via Docker itself.
+To start you only need to have `git`, `docker`, and `docker compose` installed. Everything else will be done via Docker itself.
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. [Install Docker](https://docs.docker.com/get-docker/)
+3. [Install Docker Compose](https://docs.docker.com/compose/install/)
 
 Note: If you do not install the Desktop version of Docker, such as with a Linux-based OS, make sure to also install Docker Compose.
 
@@ -76,19 +77,21 @@ In the commands below, note that the file paths, such as `spec/my_model_spec.rb:
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
-docker compose run --rm test bundle exec rspec spec/my_model_spec.rb:10
+# To run the specific test file spec/models/unsorted_tag_spec.rb
+docker compose run --rm web bundle exec rspec spec/models/unsorted_tag_spec.rb
 ```
 
 To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
 ```sh
-docker compose run --rm test bundle exec cucumber features/my_archive_process.feature:10
+# To run the specific test file features/tag_sets/tag_set.feature
+docker compose run --rm web bundle exec cucumber features/tag_sets/tag_set.feature
 ```
 
 ## Updating the application
 
 If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the containers:
 ```sh
-docker compose up --build --force-recreate --no-deps -d web test
+docker compose up --build --force-recreate --no-deps -d web
 ```
 
 ## Debugging with pry
