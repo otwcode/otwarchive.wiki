@@ -78,20 +78,20 @@ In the commands below, note that the file paths, such as `spec/my_model_spec.rb:
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
 # To run the specific test file spec/models/unsorted_tag_spec.rb
-docker compose run --rm web bundle exec rspec spec/models/unsorted_tag_spec.rb
+docker compose run --rm test bundle exec rspec spec/models/unsorted_tag_spec.rb
 ```
 
 To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Integration_Tests):
 ```sh
 # To run the specific test file features/tag_sets/tag_set.feature
-docker compose run --rm web bundle exec cucumber features/tag_sets/tag_set.feature
+docker compose run --rm test bundle exec cucumber features/tag_sets/tag_set.feature
 ```
 
 ## Updating the application
 
 If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the containers:
 ```sh
-docker compose up --build --force-recreate --no-deps -d web
+docker compose up --build --force-recreate --no-deps -d web test
 ```
 
 ## Debugging with pry
