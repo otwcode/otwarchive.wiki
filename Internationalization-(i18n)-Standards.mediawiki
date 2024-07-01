@@ -183,7 +183,7 @@ user_mailer:
     subject: "[%{app_name}] Your work has been hidden by the Policy & Abuse team"
 ```
 
-== Mailer Previews ==
+== Mailer previews ==
 
 When rewriting an email to use Rails I18n, it is helpful to add it to the [https://guides.rubyonrails.org/action_mailer_basics.html#previewing-emails mailer previews] to make visual inspection easier. You can find the existing previews in the [https://github.com/otwcode/otwarchive/tree/master/test/mailers/previews test/mailers/previews] folder and use them as examples. We do not require this for I18n PRs, but it is strongly recommended.
 
