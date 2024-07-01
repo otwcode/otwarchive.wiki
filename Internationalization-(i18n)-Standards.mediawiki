@@ -126,10 +126,6 @@ word_count:
 
 Additionally to the general guidelines, there are some guidelines for internationalization that are specific to mailers.
 
-== Mailer Previews ==
-
-When rewriting an email to use Rails I18n, it is helpful to add it to the [https://github.com/otwcode/otwarchive/tree/master/test/mailers/previews mailer previews] to make visual inspection easier. [https://github.com/otwcode/otwarchive/pull/4772/files#diff-d8b53226b54503d09fa4b5782c2c38e93990086b0876b62784af7e0c6896f3a8 Here is an example] from when we changed emails related to support and abuse tickets. We do not require this for I18n PRs, but it is highly recommended.
-
 == Styling work links and titles ==
 
 In HTML emails, use <code>style_creation_link(@work.title, work_url(@work))</code> to link to works. In text emails, format references to works as <code>"Work Title" (https://archiveofourown.org/works/000)</code>.
@@ -186,6 +182,19 @@ user_mailer:
   admin_hidden_work_notification:
     subject: "[%{app_name}] Your work has been hidden by the Policy & Abuse team"
 ```
+
+== Mailer Previews ==
+
+When rewriting an email to use Rails I18n, it is helpful to add it to the [https://guides.rubyonrails.org/action_mailer_basics.html#previewing-emails mailer previews] to make visual inspection easier. You can find the existing previews in the [https://github.com/otwcode/otwarchive/tree/master/test/mailers/previews test/mailers/previews] folder and use them as examples. We do not require this for I18n PRs, but it is strongly recommended.
+
+When adding a mailer preview, there are the following guidelines:
+* Give the preview method the same name as the mailer method, e.g. create <code>UserMailerPreview.change_email</code> for <code>UserMailer.change_email</code>.
+* If the email has variants:
+** If there are finite variants, e.g. different subscription types like Work and Chapter for the subscription email, create separate methods for each variant and tack the variant onto the end of the preview method name, e.g. <code>batch_subscription_notification_work</code> for the Work variant of <code>batch_subscription_notification</code>.
+** If there are infinite variants, e.g. amount of guest kudos in a kudos email, use [https://www.bigbinary.com/blog/rails-5-2-allows-passing-request-params-to-action-mailer-previews URL parameters] instead.
+* Make sure the <code>I18n.with_locale</code> call for the email is outside of the mailer class. Instead it should be where <code>deliver</code>/<code>deliver_later</code> is called on the mailer. Otherwise the locale dropdown in the preview will not have any effect. See [https://github.com/otwcode/otwarchive/pull/4292 #4292] for an example of moving <code>with_locale</code> to the correct spot.
+
+
 
 = Models =
 
