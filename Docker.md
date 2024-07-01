@@ -46,8 +46,6 @@ If you're on Linux and the version of the archive that shows up on localhost see
 sudo chown -R $USER:$USER .
 ```
 
-If you run into a `cp: illegal option --b` on macOS, try installing `coreutils` with Homebrew (`brew install coreutils`) and updating `./script/docker/init.sh` with `gcp` instead of `cp`.
-
 ## Starting the application
 After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
 ```sh
