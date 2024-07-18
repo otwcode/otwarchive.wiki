@@ -71,7 +71,7 @@ To create your search indexes (and fill them with data), you'll need to [start t
 
 ## Running tests
 
-In the commands below, note that the file paths, such as `spec/my_model_spec.rb:10`, are examples. You will have to put in the correct file path to the tests you would like to run. If you would like to run all of the tests, use `spec` for RSpec tests and `features` for Cucumber tests.
+In the commands below, note that the file paths, such as `spec/models/unsorted_tag_spec.rb`, are examples. You will have to put in the correct file path to the tests you would like to run. If you would like to run all of the tests, use `spec` for RSpec tests and `features` for Cucumber tests.
 
 To run [RSpec tests](https://github.com/otwcode/otwarchive/wiki/Automated-Testing#Unit_Tests):
 ```sh
