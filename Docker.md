@@ -105,5 +105,5 @@ The following steps are a summary of https://medium.com/gogox-technology/debuggi
     # ... rest of the file ...
 ```
 2. After those changes, start the application with `docker compose up -d web`. If you already started the app, make sure to bring it down and up again.
-3. Once the container is running, find its id using `docker container ls` and plug it into `docker attach <container_id>`.
+3. Once the container is running, attach to it with `docker compose attach web`.
 4. Add breakpoints with `require 'pry'; binding.pry` in the code. Once you hit the breakpoint, the terminal attached to the container will display a `pry` prompt ready for commands.
