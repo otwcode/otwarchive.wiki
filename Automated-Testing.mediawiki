@@ -53,7 +53,7 @@ Our test suite can take a very long time to run even on fast computers, so when 
 
 However, when you only need to run a few tests, it can be more convenient to do that on your own computer.
 
-The following instructions will help you get your tests running on a local install. '''If you are using Docker''', you can [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the container of the main app] since it has the code directory mounted already and all the right dependencies installed.
+The following instructions will help you get your tests running on a local install. '''If you are using Docker''', you should [https://github.com/otwcode/otwarchive/wiki/Docker#running-tests run the tests inside the test container] since it has the code directory mounted already and all the right dependencies installed.
 
 == Prepare the database ==
 
