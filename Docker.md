@@ -94,16 +94,6 @@ docker compose up --build --force-recreate --no-deps -d web test
 
 ## Debugging with pry
 
-The following steps are a summary of https://medium.com/gogox-technology/debugging-rails-app-with-docker-compose-39a3767962f4.
-
-1. Update `docker-compose.yml` to add 2 new lines:
-```yaml
-  # within the services dict
-  web:
-    stdin_open: true # new
-    tty: true # new
-    # ... rest of the file ...
-```
-2. After those changes, start the application with `docker compose up -d web`. If you already started the app, make sure to bring it down and up again.
-3. Once the container is running, attach to it with `docker compose attach web`.
-4. Add breakpoints with `require 'pry'; binding.pry` in the code. Once you hit the breakpoint, the terminal attached to the container will display a `pry` prompt ready for commands.
+1. If you haven't yet, start the application with `docker compose up -d web`.
+2. Once the container is running, attach to it with `docker compose attach web`.
+3. Add breakpoints with `require 'pry'; binding.pry` in the code. Once you hit the breakpoint, the terminal attached to the container will display a `pry` prompt ready for [commands](https://github.com/deivid-rodriguez/pry-byebug?tab=readme-ov-file#commands).
