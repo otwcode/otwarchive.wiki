@@ -1,4 +1,4 @@
-If you're using Vagrant or a local development environment, you will be starting off with minimal development data. Here are some tips for creating data on your development environment.
+If you're using Docker or a local development environment, you will be starting off with minimal development data. Here are some tips for creating data on your development environment.
 
 # Creating users
 
