@@ -87,9 +87,18 @@ docker compose run --rm test bundle exec cucumber features/tag_sets/tag_set.feat
 
 ## Updating the application
 
-If there have been changes to the `Dockerfile` setup (e.g. new gem updates), you'll need to rebuild the containers:
+If there have been changes to the `Dockerfile` setup (e.g. gem, Ruby updates), you'll need to rebuild the containers:
 ```sh
 docker compose up --build --force-recreate --no-deps -d web test
+```
+
+If there have been changes that added database migrations, you need to the run the migrations for the dev db:
+```sh
+docker compose run --rm web bundle exec rails db:migrate
+```
+And the test db:
+```sh
+docker compose run --rm test bundle exec rails db:migrate
 ```
 
 ## Debugging with pry
