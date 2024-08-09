@@ -45,6 +45,8 @@ The script triggers an email with a temporary password. If you can access the em
 
 Please note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
 
+An admin account with the "superadmin" role has access to all admin functions.
+
 # More information
 
 The [Archive of Our Own FAQs](http://archiveofourown.org/faq) may be helpful when creating other types of data through your dev environment's interface.
