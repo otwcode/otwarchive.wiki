@@ -20,7 +20,7 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 | *QA* | The code for the issue has been deployed to our staging environment and is waiting to be tested by the Archive QA&T team. | Manually | AD&T |
 | *Ready for Release* | The code for the issue has been verified by the Archive QA&T team and it is waiting to be deployed to the live Archive. | Manually | QA&T |
 | *Broken on Test* | The code for this issue has failed QA and needs additional action from the original developer. (If the developer is unavailable, a new coder may be assigned.) | Manually | QA&T |
-| *Broken on Test-SPR* | A pull request has been submitted to address the issue that caused the code to fail QA. The pull request is waiting to be reviewed by other developers, merged by AD&T, and set back to QA by the QA&T lead. | The creation of a pull request mentioning the issue when it has Broken on Test status | Developer (Automatic) | 
+| *Broken on Test-SPR* | A pull request has been submitted to address the issue that caused the code to fail QA. The pull request is waiting to be reviewed by other developers, merged by AD&T, and set back to QA by the QA&T lead. | The creation of a pull request mentioning the issue, if the issue currently has Broken on Test status | Developer (automatic) | 
 | *Deployed* | The code has been deployed and is now part of the Archive. This status also closes the issue with the resolution "Deployed to Beta." | Manually | AD&T | 
 
 ### Additional statuses
