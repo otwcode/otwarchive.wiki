@@ -206,5 +206,3 @@ To update your database after you have pulled changes from git, run:
 rake12.3.3 db:migrate
 rake12.3.3 after 
 ```
-
-Further tips and tricks can be found at [[Install notes]]
