@@ -71,9 +71,9 @@ This can be useful to remove most of the skin related queries from the debug log
 
 # Resque - Elasticsearch indexes, reading history and more
 
-Pages likes work indexes for users and tags are powered by Elasticsearch. If the Elasticsearch indexes are empty, these pages will also be empty.
+Pages likes work indexes for users and tags are powered by Elasticsearch. If the Elasticsearch indexes are empty, these pages will also be empty. The Elasticsearch indexes are filled by delayed jobs that are queued and then executed by a Resque worker.
 
-The Elasticsearch indexes are filled by delayed jobs that are queued for the Resque worker. Start the Resque worker, this is a blocking command that needs to keep running, so use a second shell window to run the command:
+To fill the Elasticsearch indexes and run various other background jobs, you need to start the Resque worker. This is a blocking command that needs to keep running, so use a second shell window to run the command:
 
     RAILS_ENV=development QUEUE=* bundle exec rake environment resque:work
 
