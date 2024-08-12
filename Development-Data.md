@@ -69,7 +69,7 @@ To cache the default skin and any skin featured in the skin chooser in the foote
 
 This can be useful to remove most of the skin related queries from the debug logs.
 
-# Resque - Elasticsearch indexes, history and more
+# Resque - Elasticsearch indexes, reading history and more
 
 Pages likes work indexes for users and tags are powered by Elasticsearch. If the Elasticsearch indexes are empty, these pages will also be empty.
 
@@ -81,10 +81,10 @@ To run this and the following commands with Docker, get a shell inside the conta
 
 Then run the tasks from [search.rake](https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake):
 
-  bundle exec rake search:index_tags
-  bundle exec rake search:index_works
-  bundle exec rake search:index_pseuds
-  bundle exec rake search:index_bookmarks
+    bundle exec rake search:index_tags
+    bundle exec rake search:index_works
+    bundle exec rake search:index_pseuds
+    bundle exec rake search:index_bookmarks
 
 The Resque worker will run the queued index updates and also other delayed jobs like mails queued with `deliver_later` or challenge matching. 
 
