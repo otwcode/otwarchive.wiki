@@ -88,7 +88,7 @@ Then run the tasks from [search.rake](https://github.com/otwcode/otwarchive/blob
 
 The Resque worker will run the queued index updates and also other delayed jobs like mails queued with `deliver_later` or challenge matching. 
 
-To make sure your Elasticsearch indexes get updated (e.g. when you create a new work), you'll need to start the Resque Scheduler. It queues jobs for the worker, such as updating the reading history and regular indexing of new works, bookmarks and so on, see [resque_schedule.yml](https://github.com/otwcode/otwarchive/blob/master/config/resque_schedule.yml). Starting the Resque Scheduler is a blocking command that needs to keep running, so use a second shell window to run the command:
+To make sure your Elasticsearch indexes get updated (e.g. when you create a new work), you need to start the Resque Scheduler in addition to the worker. It queues jobs for the worker, such as updating the reading history and regular indexing of new works, bookmarks and so on, see [resque_schedule.yml](https://github.com/otwcode/otwarchive/blob/master/config/resque_schedule.yml). Starting the Resque Scheduler is a blocking command that needs to keep running, so use a second shell window to run the command:
 
     bundle exec rake resque:scheduler
 
