@@ -71,7 +71,7 @@ Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Developme
 
 ## Creating Elasticsearch indexes
 
-To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/OS-X-Setup#user-content-12_Create_Elasticsearch_indexes).
+To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/Development-Data#resque---elasticsearch-indexes-reading-history-and-more).
 
 ## Running tests
 
