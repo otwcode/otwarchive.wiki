@@ -1,23 +1,5 @@
-== Extra installation tips and tricks ==
+See [[Development Data]] for up-to-date tips and tricks and further install information.
 
-=== General config ===
+'''This page has been archived internally, please contact the email listed at the bottom of the page if you need to access the archived contents.'''
 
-In the config/ folder create a file called local.yml to customize the application if/as necessary for your system. This file will overwrite anything in config/config.yml. As an example, in order for your application to send email, you may want to enter the following lines (change myusername and mypassword to your gmail account). Be careful where you then send emails to, however - most of the email addresses are fake, but you wouldn't want to spam people (or yourself, with all the delivery failure notifications)! A quick way to turn it off temporarily is to comment out the 'PERFORM_DELIVERIES: true' line and restart your server.
 
- SMTP_SERVER: smtp.gmail.com
- SMTP_USER: myusername
- SMTP_PASSWORD: mypassword
- SMTP_PORT: 587
- SMTP_AUTHENTICATION: plain
- 
- RETURN_ADDRESS: myusername@gmail.com
- ERROR_ADDRESS: myusername@gmail.com
- 
- APP_URL: 'http://localhost:3000'
- PERFORM_DELIVERIES: true
-
-=== Icons ===
-If you want to be able to upload user icons locally, you will need to install [http://www.imagemagick.org/script/binary-releases.php ImageMagick]. You may need to reboot after installing.
-
-Note: You can install ImageMagick on Ubuntu/Debian Linux distributions by running the command
-sudo apt-get install imagemagick
