@@ -16,8 +16,6 @@ git clone https://github.com/YOURGITHUB/otwarchive.git
 git remote add upstream https://github.com/otwcode/otwarchive.git
 ```
 
-**Attention:** For Windows you should set git parameter `core.autocrlf` to `input`, otherwise you will get `\r\n` linebreaks and it will break some scripts!
-
 For security, you should modify the default database password before starting your local environment, unless you trust your firewall and everyone on your local network.
 
 1. In `config/docker/database.yml`, change the default DB password ("change_me").
