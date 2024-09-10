@@ -37,7 +37,7 @@ This will pull and build all required Docker images, copy all the required confi
 
 When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
-Note that if you are using windows, make sure you check out the repository with LF endings, not CRLF. CRFL endings will cause the initialization script to fail. 
+Note that if you are using Windows, make sure you check out the repository with LF endings, not CRLF. CRLF endings will cause the initialization script to fail. 
 
 ## Troubleshooting
 
