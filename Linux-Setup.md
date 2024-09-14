@@ -22,17 +22,17 @@ You will see what files will be downloaded, it will take a while until the whole
 
 ## Getting the required software to run the archive
 
-Now for the interesting part: Getting the archive to run on our own machine! We will need a full Ruby >= 2.6 and MySQL >= 5.0 setup, as well as some additional libraries.
+Now for the interesting part: Getting the archive to run on our own machine! We will need a full Ruby >= 3.1 and MySQL >= 5.0 setup, as well as some additional libraries.
 
 **Note**: unless you know what you are doing, use current versions of Ruby (specified in Gemfile) and MySQL (search the wiki for the newest supported version). If you use too old or too new versions of Ruby and MySQL, you might end up with incompatible dependencies and schema errors.
 
 The following packages need to be installed (as root):
 
 ```
-aptitude install git ruby2.6 ruby2.6-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
+aptitude install git ruby3.1 ruby3.1-dev mysql-server libmysqld-dev libmysqlclient-dev libxml2-dev libxslt-dev redis-server
 ```
 
-(If your distribution's default Ruby version is 2.6 or higher, you can omit the version number and go with whatever your distribution provides. On Ubuntu Xenial however, 2.3 is the default and you might not be able to uninstall it if other installed programs depend on it. In this case, you have to be careful always to use the right Ruby version, i.e. >= 2.6)
+(If your distribution's default Ruby version is 3.1 or higher, you can omit the version number and go with whatever your distribution provides. On Ubuntu Xenial however, 2.3 is the default and you might not be able to uninstall it if other installed programs depend on it. In this case, you have to be careful always to use the right Ruby version, i.e. >= 3.1)
 
 (If for some reason your Linux distribution doesn't provide a suitable Ruby version, it might be possible to use a 3rd party repository (this was last tested with the Brightbox one), or you'll have to compile Ruby yourself, see _Appendix: Compiling Ruby_.)
 
@@ -41,7 +41,7 @@ It should ask you for a password you want to use for the MySQL root (not to be c
 The Rails framework will not be installed via the Linux package management, but via Ruby's package management, `gem`. Still as root, type
 
 ```
-gem2.6 install rails bundler
+gem3.1 install rails bundler
 ```
 
 (Again, you can omit the version number if your default Ruby version is the right one.)
@@ -49,8 +49,8 @@ gem2.6 install rails bundler
 You might want to create links pointing to the rails and bundler executables, e.g.
 
 ```
-ln -s /var/lib/gems/2.6.5/gems/rails-3.0.3/bin/rails /usr/bin/rails
-ln -s /var/lib/gems/2.6.5/gems/bundler-1.17.3/bin/bundle /usr/bin/bundle
+ln -s /var/lib/gems/3.1.4/gems/rails-3.0.3/bin/rails /usr/bin/rails
+ln -s /var/lib/gems/3.1.4/gems/bundler-1.17.3/bin/bundle /usr/bin/bundle
 ```
 
 Adjust the path names to your rails and bundler version number.
@@ -58,7 +58,7 @@ Adjust the path names to your rails and bundler version number.
 (If your default Ruby version is not the right one, you will have to adjust those two files: The first line should then read
 
 ```
-#!/usr/bin/env ruby2.6.5
+#!/usr/bin/env ruby3.1.4
 ```
 
 instead of
@@ -124,7 +124,7 @@ rails runner script/create_admin.rb
 (If you are not using the default Ruby version, you need to edit `script/create_admin.rb` beforehand so that the first line points to the right ruby executable:
 
 ```
-#!/usr/bin/env ruby2.6.5
+#!/usr/bin/env ruby3.1.4
 ```
 )
 
