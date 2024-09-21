@@ -20,6 +20,8 @@ Do not use the <code>default</code> option when calling the <code>t()</code> met
 
 Some locations in the code use the legacy <code>ts</code> helper, which ''looks'' like a translation helper but is not one. Instead, use the Rails built-in <code>t()</code> helper as documented here.
 
+Avoid reusing the exact same locale across different contexts. Translators may want to translate text fragments differently depending on context, even when the text fragments are the same in English. That is only possible when different locale keys are used for each occurrence. There are exceptions to this, for example the [https://github.com/otwcode/otwarchive/blob/f607097eacad333ee18fc92d3578026802f801e0/config/locales/mailers/en.yml#L70-L76 mailer greetings] are designed to be reusable without issues.
+
 == Locale key names ==
 
 Locale key names should be descriptive, avoid numbered keys like <code>part1</code> or <code>para1</code>. Furthermore, Translation finds it helpful for variable names in keys to closely correspond with the key for the text the variable represents.
