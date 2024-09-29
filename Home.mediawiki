@@ -2,10 +2,11 @@ Hello, and thank you for your interest in contributing to the otwarchive project
 
 You are very welcome to submit drive-by pull requests for the AO3 software. In addition to our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines], you can find our [[Commit Policy]] and [[Coding Standards]] on this wiki. Please note that we have a backlog of approved issues and verified bugs in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 project on Jira] and fixes for these will be given priority over pull requests for features which are not on [https://archiveofourown.org/admin_posts/295 our roadmap].
 
-We recommend using our [[Docker]] development environment or [[Gitpod]] to work on the Archive, but we also provide instructions for installing the otwarchive software on the OS of your choice:
+We recommend using a container based development environment to work on the Archive:
+* set up [[Docker]] locally,
+* or use the cloud-based [[Gitpod]].
 
-* [[OS X Setup|Set up the Archive on macOS using Homebrew]] 
-* [[Linux Setup|Set up the Archive on Linux]]
+However, we also provide instructions for directly installing the otwarchive software on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
 We also offer web-based development environments to official OTW volunteers. Open positions will be listed on the [http://transformativeworks.org/how-you-can-help/volunteer Volunteer page at the Organization for Transformative Works' website].
 
