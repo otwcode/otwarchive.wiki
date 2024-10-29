@@ -37,8 +37,6 @@ This will pull and build all required Docker images, copy all the required confi
 
 When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
-Note that if you are using Windows, make sure you check out the repository with LF endings, not CRLF. CRLF endings will cause the initialization script to fail. 
-
 ## Troubleshooting
 
 If you cannot access your archive there, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker compose up -d web` may appear to succeed while skipping critical steps.
