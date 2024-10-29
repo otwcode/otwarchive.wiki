@@ -1,6 +1,6 @@
 = Set up the software =
 
-First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our local [[Docker|Docker development environment]] or with [[Gitpod]] in the cloud. However, experienced developers can also install and run the software directly on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
+First, you'll need to set up a copy of the otwarchive software. The recommended way to do this is with our local [[Docker|Docker development environment]] or with [[Gitpod]] in the cloud. However, experienced developers can also install and run the software directly on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
 = Download and configure a text editor =
 
@@ -36,6 +36,10 @@ If you're new to Ruby on Rails -- or if your skills are a little rusty -- there 
 * [http://chris.beams.io/posts/git-commit/ How to Write a Git Commit Message]
 * [http://github.com/blog/1943-how-to-write-the-perfect-pull-request How To Write the Perfect Pull Request] (And Review!)
 
+= Find an issue to work on =
+
+We have a set of tickets in Jira [https://otwarchive.atlassian.net/issues/?filter=13119 reserved for first time coders]. Feel free to pick up one of those if you'd like an issue that will let you focus on setting up the development environment instead of getting into the nitty gritty of the codebase. You can also freely browse the [https://otwarchive.atlassian.net/issues/?filter=10800 open, unassigned issues] or pick from the smaller list of [[Issues seeking coders]].
+
 = Submitting code =
 
-If you're ready to write and submit some code, don't forget to adhere to our [[coding standards]] and review our [[commit policy]] and [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines].
+If you're ready to write and submit some code, don't forget to adhere to our [[coding standards|code style standards]] and review our [[commit policy]] and [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines].
