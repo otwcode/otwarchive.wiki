@@ -37,6 +37,8 @@ This will pull and build all required Docker images, copy all the required confi
 
 When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
+Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
+
 ## Troubleshooting
 
 If you cannot access your archive there, you will likely end up needing to re-run the init script after fixing the issue--simply running `docker compose up -d web` may appear to succeed while skipping critical steps.
@@ -48,8 +50,8 @@ If you're on Linux and the version of the archive that shows up on localhost see
 sudo chown -R $USER:$USER .
 ```
 
-## Starting the application
-After the one-off initialization tasks have been run, on subsequent starts you can open your shell and use the following:
+## Routine docker workflow
+After the one-off initialization tasks have been run, to start up the container open your shell and use the following command:
 ```sh
 docker compose up -d web
 ```
@@ -65,7 +67,9 @@ Or get a shell inside the container and execute commands as you would normally:
 docker compose exec web bash
 ```
 
-Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating admin and user accounts in your development environment.
+You can use `docker compose ps` to see the currently running containers and `docker compose logs web` to see the logs of the web container.
+
+To stop docker again, execute `docker compose --profile dev down`.
 
 ## Creating Elasticsearch indexes
 
@@ -86,6 +90,8 @@ To run [Cucumber tests](https://github.com/otwcode/otwarchive/wiki/Automated-Tes
 # To run the specific test file features/tag_sets/tag_set.feature
 docker compose run --rm test bundle exec cucumber features/tag_sets/tag_set.feature
 ```
+
+To stop the containers for the testing profile, execute `docker compose --profile test down`.
 
 ## Updating the application
 
