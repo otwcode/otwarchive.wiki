@@ -1,8 +1,6 @@
 = Set up the software =
 
-First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our [[Docker|Docker development environment]], but experienced developers can also install and run the software locally:
-* [[OS X Setup|Set up the Archive on OS X using Homebrew]] 
-* [[Linux Setup|Set up the Archive on Linux]]
+First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our local [[Docker|Docker development environment]] or with [[Gitpod]] in the cloud. However, experienced developers can also install and run the software locally on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
 = Download and configure a text editor =
 
@@ -21,7 +19,7 @@ Change the settings/preferences to:
 * convert all tabs to spaces
 * make tabs 2 spaces wide
 * use UTF-8 encoding (without byte-order mark, if that is offered as an option)
-* use UNIX end-of-line characters
+* use UNIX end-of-line characters (LF)
 
 = Learn Ruby and Git =
 
