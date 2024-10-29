@@ -21,7 +21,7 @@ For security, you should modify the default database password before starting yo
 1. In `config/docker/database.yml`, change the default DB password ("change_me").
 2. In `docker-compose.yml`, change the MySQL root password to the same value (also default "change_me").
 
-## Initializing Docker Compose
+## Initializing Docker Compose and the application
 In the shell of your choice, navigate to the repository root and run the initialization script.
 
 For Unix-like systems such as Linux or macOS:
@@ -50,7 +50,7 @@ If you're on Linux and the version of the archive that shows up on localhost see
 sudo chown -R $USER:$USER .
 ```
 
-## Routine docker workflow
+## Routine Docker workflow
 After the one-off initialization tasks have been run, to start up the container open your shell and use the following command:
 ```sh
 docker compose up -d web
