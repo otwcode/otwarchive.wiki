@@ -1,6 +1,6 @@
 = Set up the software =
 
-First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our local [[Docker|Docker development environment]] or with [[Gitpod]] in the cloud. However, experienced developers can also install and run the software locally on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
+First, you'll need to set up a copy of the otwarchive software. The easiest way to do this is with our local [[Docker|Docker development environment]] or with [[Gitpod]] in the cloud. However, experienced developers can also install and run the software directly on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
 = Download and configure a text editor =
 
@@ -27,14 +27,11 @@ If you're new to Ruby on Rails -- or if your skills are a little rusty -- there 
 
 * [https://ruby.github.io/TryRuby/ Try Ruby]
 * [https://www.codecademy.com/learn/learn-ruby Codecademy: Ruby]
-* [http://www.codecademy.com/en/glossary/ruby Codecademy: Ruby Glossary]
-* [http://guides.rubyonrails.org/getting_started.html Getting Started with Rails]
-* [http://railsforzombies.org/ Rails for Zombies]
-* [http://github.com/styleguide/ruby Ruby Style Guide]
+* [https://www.codecademy.com/en/glossary/ruby Codecademy: Ruby Glossary]
+* [https://guides.rubyonrails.org/index.html Official Rails Guides]
 
 <p>There are also a variety of resources that can help you familiarize (or re-familiarize!) yourself with Git:</p>
 
-* [http://cheat.errtheblog.com/s/git Git Cheatsheet]
 * [http://pcottle.github.io/learnGitBranching/ Learn Git Branching]
 * [http://chris.beams.io/posts/git-commit/ How to Write a Git Commit Message]
 * [http://github.com/blog/1943-how-to-write-the-perfect-pull-request How To Write the Perfect Pull Request] (And Review!)
