@@ -8,6 +8,7 @@
 ** [[Development-Data|Creating Development Data]]
 * Writing and Tracking Code
 ** [[Issue Tracking with Jira]]
+*** [[Issues seeking coders]]
 ** [[Coding Standards]]
 *** [[Internationalization (i18n) Standards|Internationalization Standards]]
 ** [[Commit Policy]]
