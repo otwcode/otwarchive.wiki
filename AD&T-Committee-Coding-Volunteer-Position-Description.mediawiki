@@ -69,7 +69,7 @@ Coding volunteers should be self-motivated and have a genuine desire to work wit
   <li><b>Tools</b>
     <ul>
       <li><b>[https://otwarchive.atlassian.net Jira]</b> for bug tracking</li>
-      <li><b>Docker, webdev, or local installations</b> for development</li>
+      <li><b>Docker or local installations</b> for development</li>
       <li><b>[https://github.com GitHub]</b> for version control and code documentation</li>
       <li><b>Slack</b> and <b>Google Groups</b> for discussion</li>
       <li><b>Mediawiki</b> for internal documentation</li>
