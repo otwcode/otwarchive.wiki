@@ -23,12 +23,7 @@ Before you can start coding, you need to choose something to work on! We track o
 # Open up a shell window on your computer
 #* Mac: Terminal, Windows: Git Shell, Linux: shell
 # Navigate to your otwarchive folder: <code>cd ~/Some/Folder/on/Your/Computer/otwarchive</code>
-#* If you're using a webdev, you'll need to log in and then navigate to the directory:
-#** <code>ssh [yourname]@[yourname].archiveofourown.org</code>
-#** <code>cd ~/app/current</code>
 # In the text editor of your choice, open the file(s) you want to edit
-
-If you're using a webdev and you get a "Bad gateway" error, restart your unicorns: <code>start_my_unicorns</code>
 
 <p>If you need to run background jobs (for instance, delivering mail or running challenge matching), you will need to start up Resque. It will need to keep running, so open a second shell window and start the queue: <code>QUEUE=* bundle exec rake environment resque:work</code></p>
 
@@ -72,19 +67,7 @@ Note: To [https://docs.github.com/en/pull-requests/collaborating-with-pull-reque
 
 === bundle install ===
 
-This will update all the gems and plugins the Archive is using with changes made since the last time you updated. 
-
-
-==== Updating Ruby ====
-
-If you run bundle install on webdev and get an error saying <code>Your Ruby version is 2.a.b, but your Gemfile specified 2.x.y</code>, you will need to update Ruby:
-
-* <code>reset_rvm</code>
-* <code>cd ~/app/current</code>
-* <code>gem install bundler</code>
-* <code>bundle install</code>
-* <code>start_my_unicorns</code>
-** When http://dev.archiveofourown.org lists the Status of your webdev's dev-app01 and Backend as UP, you will be able to access your webdev
+This will update all the gems and plugins the Archive is using with changes made since the last time you updated.
 
 
 === bundle exec rake db:migrate ===
