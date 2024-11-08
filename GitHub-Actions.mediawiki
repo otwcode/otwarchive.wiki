@@ -27,3 +27,7 @@ For more information and running Brakeman locally, see [[Brakeman]].
 This workflow applies the "Awaiting Review" label to new pull requests. Furthermore, when a pull request with the "Reviewed: Action Needed" label gets new commits, this workflow updates the label to "Coder Has Actioned Review".
 
 This workflow also applies some topic specific pull request labels automatically, such as "Scope: Tests Only" and "Has Migrations".
+
+= Check Phrase exports =
+
+These workflows only apply to pull requests our Translation team makes by exporting updates to the locale files from Phrase. 
