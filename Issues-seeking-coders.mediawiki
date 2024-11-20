@@ -16,6 +16,20 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6543 AO3-6543]:''' Allow admins with certain roles to delete individual chapters of works
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' Allow certain admins to change usernames to generic names
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
+
 == Assigned ==
 These issues have been claimed.
 
