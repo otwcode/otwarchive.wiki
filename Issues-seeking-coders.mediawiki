@@ -22,7 +22,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' Allow certain admins to change usernames to generic names
+'''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' If a user has roles the admin is not authorized to add, that role is removed when updating authorized roles
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
 
