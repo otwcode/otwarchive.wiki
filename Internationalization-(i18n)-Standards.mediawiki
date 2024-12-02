@@ -193,7 +193,9 @@ When adding a mailer preview, there are the following guidelines:
 * Give the preview method the same name as the mailer method, e.g. create <code>UserMailerPreview.change_email</code> for <code>UserMailer.change_email</code>.
 * If the email has variants:
 ** If there are finite variants, e.g. different subscription types like Work and Chapter for the subscription email, create separate methods for each variant and tack the variant onto the end of the preview method name, e.g. <code>batch_subscription_notification_work</code> for the Work variant of <code>batch_subscription_notification</code>.
-** If there are infinite variants, e.g. amount of guest kudos in a kudos email, use [https://www.bigbinary.com/blog/rails-5-2-allows-passing-request-params-to-action-mailer-previews URL parameters] instead. Because previews are only accessible in local dev and in the staging environment and will mostly be used by scripts, input validation is not a major concern.
+** If there are infinite variants, e.g. amount of guest kudos in a kudos email, use [https://www.bigbinary.com/blog/rails-5-2-allows-passing-request-params-to-action-mailer-previews URL parameters] instead.
+*** Because previews are only accessible in local dev and in the staging environment and will mostly be used by scripts, input validation is not a major concern.
+*** However, the URL parameters are strings. So when using URL parameters as numbers (e.g. for pluralization), make sure to convert them to a number (e.g. with <code>to_i</code>) before passing them to the mailer.
 * Make sure the <code>I18n.with_locale</code> call for the email is outside of the mailer class. Instead it should be where <code>deliver</code>/<code>deliver_later</code> is called on the mailer. Otherwise the locale dropdown in the preview will not have any effect. See [https://github.com/otwcode/otwarchive/pull/4875 #4875] for an example of moving <code>with_locale</code> to the correct spot.
 
 = Models =
