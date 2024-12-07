@@ -28,8 +28,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
-
 == Assigned ==
 These issues have been claimed.
 
@@ -48,6 +46,8 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
 
 == Done ==
 These issues have been resolved and deployed 🎉 
