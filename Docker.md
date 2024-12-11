@@ -12,8 +12,8 @@ Note: If you do not install the Desktop version of Docker, such as with a Linux-
 ## Getting the code
 [Fork the repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository) and then clone it and set up the original repository as a remote:
 ```sh
-git clone https://github.com/YOURGITHUB/otwarchive.git
-git remote add upstream https://github.com/otwcode/otwarchive.git
+git clone git@github.com:YOURGITHUB/otwarchive.git
+git remote add upstream git@github.com:otwcode/otwarchive.git
 ```
 
 For security, you should modify the default database password before starting your local environment, unless you trust your firewall and everyone on your local network.
