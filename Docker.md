@@ -10,7 +10,7 @@ To start you only need to have `git`, `docker`, and `docker compose` installed. 
 Note: If you do not install the Desktop version of Docker, such as with a Linux-based OS, make sure to also install Docker Compose.
 
 ## Getting the code
-[Fork the repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository) and then clone it and set up the original repository as a remote:
+[Fork the repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository) and then [clone it](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-ssh-urls) and set up the original repository as a remote:
 ```sh
 git clone git@github.com:YOURGITHUB/otwarchive.git
 git remote add upstream git@github.com:otwcode/otwarchive.git
