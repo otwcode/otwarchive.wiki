@@ -20,8 +20,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6543 AO3-6543]:''' Allow admins with certain roles to delete individual chapters of works
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' If a user has roles the admin is not authorized to add, that role is removed when updating authorized roles
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
@@ -32,6 +30,8 @@ These issues have been claimed.
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
