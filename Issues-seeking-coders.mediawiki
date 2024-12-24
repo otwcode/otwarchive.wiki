@@ -10,6 +10,10 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request.
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
@@ -24,10 +28,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 == Assigned ==
 These issues have been claimed.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
