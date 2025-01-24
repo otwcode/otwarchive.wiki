@@ -8,6 +8,4 @@ We recommend using a container based development environment to work on the Arch
 
 However, we also provide instructions for directly installing the otwarchive software on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
-We also offer web-based development environments to official OTW volunteers. Open positions will be listed on the [http://transformativeworks.org/how-you-can-help/volunteer Volunteer page at the Organization for Transformative Works' website].
-
-This wiki is publicly editable! Improvements are welcome to any page that does not include a note saying, "Please do not edit this page unless you are an official volunteer."
+This wiki is publicly editable! Improvements are welcome to any page that does not include a note saying, "Please do not edit this page unless you are an official volunteer." Open positions to become an official volunteer will be listed on the [http://transformativeworks.org/how-you-can-help/volunteer Volunteer page at the Organization for Transformative Works' website].
