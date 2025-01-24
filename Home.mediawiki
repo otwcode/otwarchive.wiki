@@ -1,6 +1,6 @@
 Hello, and thank you for your interest in contributing to the otwarchive project!
 
-You are very welcome to submit drive-by pull requests for issues described in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 issue tracker]. In addition to our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md Contributing Guidelines], you can find our [[Commit Policy]] and [[Coding Standards]] on this wiki.
+You are very welcome to submit drive-by pull requests for issues described in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 issue tracker]. Please see our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md#contributing-code Contributing Guidelines] for further information. You can find our [[Commit Policy]] and [[Coding Standards]] on this wiki.
 
 We recommend using a container based development environment to work on the Archive:
 * set up [[Docker]] locally,
