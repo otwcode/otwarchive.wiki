@@ -46,6 +46,10 @@ where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint
 
 Refer to [http://sarken.github.io/docs/front_end_coding/coding-standards Front End Coding Standards] for help formatting CSS and HTML.
 
+=== JavaScript ===
+
+When editing a JavaScript file that has a minified version (<code>*.min.js</code>), manually update the minified file using a tool of your choice, such as [https://github.com/mishoo/UglifyJS UglifyJS] ([https://github.com/otwcode/otwarchive/pull/2923 example]).
+
 === Translations ===
 
 Refer to the [[Internationalization (i18n) Standards]].
