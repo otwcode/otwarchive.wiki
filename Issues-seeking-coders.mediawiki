@@ -29,25 +29,16 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 == Assigned ==
 These issues have been claimed.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
-
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5578 AO3-5578]:''' Migrate from Paperclip to Active Storage
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
-'''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
+'''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -74,37 +65,44 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-5497 AO3-5497]:''' Add URL parameter to bypass TOS prompt<br/>
 '''More info:''' This will require some coordination with Systems and Docs to deploy, but it's something we'd like to do in the near future. The code change itself should be fairly low difficulty.
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5578 AO3-5578]:''' Migrate from Paperclip to Active Storage
+
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
-
-'''[https://otwarchive.atlassian.net/browse/AO3-5986 AO3-5986]:''' Create an "official" role for user accounts to make them distinguishable in comments<br/>
-'''More info:''' This blocks the in-progress issue AO3-6327.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6013 AO3-6013]:''' Record date of wrangler's last wrangling activity<br/>
-'''More info:''' This would help with Tag Wrangling supervisors' workloads.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6017 AO3-6017]:''' Notification emails for comments left using pseuds include pseud but not username of commenter
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5922 AO3-5922]:''' Index comments on email<br/>
 '''More info:''' This will be less important, but still helpful, if AO3-6165 is implemented first.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5941 AO3-5941]:''' Index audits on IP address
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5986 AO3-5986]:''' Create an "official" role for user accounts to make them distinguishable in comments<br/>
+'''More info:''' This blocks the in-progress issue AO3-6327.
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6000 AO3-6000]:''' Rename fields on guest comment form to reduce chances of browser autofilling non-fannish names
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6013 AO3-6013]:''' Record date of wrangler's last wrangling activity<br/>
+'''More info:''' This would help with Tag Wrangling supervisors' workloads.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6017 AO3-6017]:''' Notification emails for comments left using pseuds include pseud but not username of commenter
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6065 AO3-6065]:''' Create task to add Not Rated tag to works with no rating<br/>
 '''More info:''' This is blocking the issue for limiting how many tags a work can have.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6093 AO3-6093]:''' Automatically apply tags to news post translations
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6146 AO3-6146]:''' Limit how often a person can change their username
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6153 AO3-6153]:''' Limit the number of tags that can be used on works
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
+'''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
 '''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156]:''' Allow admins to edit user profiles<br/>
-'''More info:''' This is best worked on by official volunteers, as it is likely to require coordination with another committee and access to sensitive information.
+'''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
+'''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6323 AO3-6323]:''' Add user ID to comments
 
@@ -112,15 +110,17 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6513 AO3-6513]:''' Allow archivists to add works directly to collections without creator approval
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
+'''[https://otwarchive.atlassian.net/browse/AO3-6608 AO3-6608]:''' Delete icon alt and comment text when deleting icon
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions<br/>
 '''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5522 AO3-5522]:''' Limit the number of password resets
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6608 AO3-6608]:''' Delete icon alt and comment text when deleting icon
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
