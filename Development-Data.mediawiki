@@ -27,7 +27,7 @@ setting.last_updated_by = 1
 setting.save
 ```
 
-A "Create an Account!" link should now appear on your local site's homepage, or you can visit the new user path directly: /signup.
+A "Create an Account!" link should now appear on your local site's homepage, or you can visit the new user path directly: /signup. A default user account "testuser" with password "testuser" is accessible as well.
 
 = Creating admins =
 
@@ -54,7 +54,7 @@ admin.save
 
 Please note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
 
-An admin account with the "superadmin" role has access to all admin functions.
+An admin account with the "superadmin" role has access to all admin functions. A default admin account "testadmin" with password "testadmin" is accessible as well.
 
 = Useful rake tasks =
 
