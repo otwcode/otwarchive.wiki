@@ -26,6 +26,10 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters. ''This issue has starter code up for adoption.''
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
+
 == Assigned ==
 These issues have been claimed.
 
