@@ -11,7 +11,7 @@
 *** [[Issues seeking coders]]
 ** [[Coding Standards]]
 *** [[Internationalization (i18n) Standards|Internationalization Standards]]
-*** [[Developing mailers|Tips for developing mails]]
+*** [[Developing mailers|Tips for developing mailers]]
 ** [[Commit Policy]]
 ** [[Migrations]]
 * [[Automated Testing]]
