@@ -87,7 +87,7 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 Tests can fail intermittently, particularly when run on CI services. If any tests fail frequently enough, we'll document them here. Feel free to make issues and submit pull requests for these if you have the proper Jira permissions and an issue isn't already listed.
 
-Various tests in [https://github.com/otwcode/otwarchive/actions/runs/13216277254/job/36895912469 spec/controllers/api/v2/api_bookmarks_spec.rb].
+Currently there are no known flaky tests.
 
 = Pending Tests =
 
