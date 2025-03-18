@@ -29,16 +29,14 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 == Assigned ==
 These issues have been claimed.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters. ''This issue has starter code up for adoption.''
-
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters. ''This issue has starter code up for adoption.''
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
 
@@ -105,6 +103,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6165 AO3-6165]:''' If a guest comment's email is on the banned list, do not send comment reply notifications<br/>
 '''More info:''' This issues generates frequent support tickets and eat up both Support and AD&T volunteer time that could be better used.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6204 AO3-6204]:''' Allow certain admins to remove non-default orphan pseuds from orphaned works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
 '''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
