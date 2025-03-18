@@ -87,7 +87,7 @@ You should also check out [https://github.com/otwcode/otwarchive/wiki/Codecov Co
 
 Tests can fail intermittently, particularly when run on CI services. If any tests fail frequently enough, we'll document them here. Feel free to make issues and submit pull requests for these if you have the proper Jira permissions and an issue isn't already listed.
 
-Currently there are no known flaky tests.
+A variety of cucumber tests that have Javascript enabled, especially in `features/search` and `features/works`, are failing randomly for various random reasons.
 
 = Pending Tests =
 
