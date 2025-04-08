@@ -5,7 +5,7 @@ Refer to the [[Internationalization-(i18n)-Standards|Internationalization (i18n)
 
 In text mails, don't indent the erb tags for code style. The indentation is not stripped and will end up in the final mail.
 
-When using Ruby to format HTML, prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/TagHelper.html TagHelper], e.g. <code>tag.em</code> over writing out HTML tags in strings. Prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/OutputSafetyHelper.html OutputSafetyHelper] like <code>to_sentence</code> over calling <code>html_safe</code> manually.
+When using Ruby to format HTML, prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/TagHelper.html TagHelper], e.g. <code>tag.em</code>, over writing out HTML tags in strings. Prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/OutputSafetyHelper.html OutputSafetyHelper] like <code>to_sentence</code> over calling <code>html_safe</code> manually.
 
 == RSpec mailer tests ==
 The RSpec tests for mailers are most useful for checking basic assumptions when creating a new mail, such as whether it is a multipart mail. The existing tests in [https://github.com/otwcode/otwarchive/blob/master/spec/mailers/user_mailer_spec.rb user_mailer_spec.rb] show uses of the [https://github.com/otwcode/otwarchive/blob/master/spec/support/shared_examples/mailer_shared_examples.rb shared examples for mailers] as well as various other checks:
