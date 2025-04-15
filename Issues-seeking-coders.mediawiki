@@ -27,18 +27,14 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 == Assigned ==
 These issues have been claimed.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
-
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -127,6 +123,10 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6622 AO3-6622]:''' Decrease margins on definition lists in FAQs
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6672 AO3-6672]:''' Allow certain admins to change usernames to generic names
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
