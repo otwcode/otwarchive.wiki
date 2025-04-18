@@ -14,8 +14,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6136 AO3-6136]:''' Using a reset password email to change password doesn't create a log item for user admin page
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6543 AO3-6543]:''' Allow admins with certain roles to delete individual chapters of works
@@ -31,6 +29,8 @@ These issues have been claimed.
 These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6136 AO3-6136]:''' Using a reset password email to change password doesn't create a log item for user admin page
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
 
