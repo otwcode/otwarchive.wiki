@@ -7,12 +7,32 @@ Looking for an issue for your first pull request? We have [https://otwarchive.at
 == To Do ==
 Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
+'''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
+
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the six linked issues to work on. Each should have its own pull request.
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
+
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
+'''[https://otwarchive.atlassian.net/browse/AO3-5913 AO3-5913]:''' First login after account activation gives message "Your account has already been activated."
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6273 AO3-6273]:''' Word count blank when posting from draft
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6282 AO3-6282]:''' Allow gift exchange moderators to cancel potential match and assignment generation
+
+'''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6415 AO3-6415]:''' Reorganize My Assignments page
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
 
@@ -21,6 +41,10 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' If a user has roles the admin is not authorized to add, that role is removed when updating authorized roles
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
 
 == Assigned ==
 These issues have been claimed.
