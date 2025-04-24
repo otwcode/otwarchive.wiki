@@ -1,6 +1,6 @@
 Coders are free to work on any [https://otwarchive.atlassian.net/issues/?filter=10800 open and unassigned issue in our issue tracker], but sometimes it's easier to choose from a smaller list.
 
-Looking for an issue for your first pull request? We have [https://otwarchive.atlassian.net/issues/?filter=13119 issues reserved for first timers].
+Looking for an issue for your first pull request? We have [https://otwarchive.atlassian.net/issues/?filter=13119 issues reserved for first timers]. Not your first pull request anymore, but still looking for something relatively straightforward? We also have [https://otwarchive.atlassian.net/issues/?filter=10800&jql=project%20%3D%20AO3%20AND%20status%20%3D%20%22To%20Do%22%20AND%20assignee%20IN%20%28empty%29%20AND%20%22difficulty%5Bdropdown%5D%22%20%3D%20Easy issues with "Easy" Difficulty].
 
 '''Please do not edit this page unless you are an official volunteer.'''
 
