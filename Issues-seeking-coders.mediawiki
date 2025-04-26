@@ -38,8 +38,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6543 AO3-6543]:''' Allow admins with certain roles to delete individual chapters of works
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' If a user has roles the admin is not authorized to add, that role is removed when updating authorized roles
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6757 AO3-6757]:''' When a comment is hidden by an admin replace any embedded images with links
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
@@ -56,9 +54,10 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6136 AO3-6136]:''' Using a reset password email to change password doesn't create a log item for user admin page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6627 AO3-6627]:''' If a user has roles the admin is not authorized to add, that role is removed when updating authorized roles
+
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -134,6 +133,9 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6323 AO3-6323]:''' Add user ID to comments
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6325 AO3-6325]:''' Add user ID to bookmarks
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
+
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
 
