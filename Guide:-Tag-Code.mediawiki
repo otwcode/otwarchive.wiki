@@ -2,15 +2,17 @@
 
 = Key concepts =
 
-* '''Canonical''' tags are the tags that appear in filters or in the autocomplete.
-*  '''Synonyms''', or syns, are tags that mean the same thing as a canonical tag. For example, "AU" is a syn of the canonical tag "Alternate Universe." In the database, the "AU" tag's merger_id will refer to the id of the "Alternate Universe" tag.
+* '''Canonical''' tags are the tags that appear in filters or in the autocomplete. A canonical tag can have many synonyms.
+*  '''Synonyms''', or syns, are non-canonical tags that mean the same thing as a canonical tag. For example, "AU" is a syn of the canonical tag "Alternate Universe." In the database, the "AU" tag's merger_id will refer to the id of the "Alternate Universe" tag. A syn has exactly one canonical tag.
 * '''Metatags''' are umbrella tags. For example, "Alternate Universe" is a metatag of "Alternate Universe - High School" and "Alternate Universe - Vampire."
 * '''Subtags''' are the tags that fall under a metatag's umbrella. In our example, "Alternate Universe - High School" and "Alternate Universe - Vampire" are subtags of "Alternate Universe."
+
+Metatags and subtags must be canonical and of the same type as their sub/meta tags.
 
 
 = Taggings =
 
-Taggings connect works, bookmarks, and external works to the exact tags the user entered when creating the item, regardless of whether the tag is a canonical, synonym, or neither. 
+Taggings connect works, bookmarks, and external works to the exact tags the user entered when creating the item ('''taggable'''), regardless of whether the tag is a canonical, synonym, or neither. 
 
 Posting a work with the tags "AU" and "Alternate Universe - Vampire" will produce taggings for both of those tags.
 
@@ -34,4 +36,4 @@ Although series do not have taggings or filter taggings, they do have filters, w
 
 = CommonTaggings =
 
-Common taggings represent a parent-child relationship. Wranglers add these relationships manually, e.g. by sorting a character tag into a fandom, which makes the fandom the parent (<code>filterable</code>) and the character tag the child (<code>common_tag</code>).
+Common taggings represent a parent-child relationship. Wranglers add these relationships manually, for example by sorting a character tag into a fandom, which makes the fandom the parent ('''filterable''') and the character tag the child ('''common_tag''').
