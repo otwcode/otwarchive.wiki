@@ -34,4 +34,4 @@ Although series do not have taggings or filter taggings, they do have filters, w
 
 = CommonTaggings =
 
-Common taggings represent a parent-child relationship. Wranglers add these relationships manually, e.g. by sorting a character tag into a fandom, which makes the fandom the parent (`filterable`) and the character tag the child (`common_tag`).
+Common taggings represent a parent-child relationship. Wranglers add these relationships manually, e.g. by sorting a character tag into a fandom, which makes the fandom the parent (<code>filterable</code>) and the character tag the child (<code>common_tag</code>).
