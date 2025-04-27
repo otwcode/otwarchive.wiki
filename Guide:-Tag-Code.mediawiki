@@ -23,7 +23,6 @@ Filter taggings also connect items to any metatags related to their taggings. Po
 
 Filter taggings that are not inherited are referred to as '''direct filter taggings'''.
 
-
 = Helpful methods =
 
 These methods will find the filters for a work, external work, or series: 
@@ -32,3 +31,7 @@ These methods will find the filters for a work, external work, or series:
 * <code>object.direct_filters</code> provides direct filters.
 
 Although series do not have taggings or filter taggings, they do have filters, which come from their works.
+
+= CommonTaggings =
+
+Common taggings represent a parent-child relationship. Wranglers add these relationships manually, e.g. by sorting a character tag into a fandom, which makes the fandom the parent (`filterable`) and the character tag the child (`common_tag`).
