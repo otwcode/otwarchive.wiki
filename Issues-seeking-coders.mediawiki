@@ -24,8 +24,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6282 AO3-6282]:''' Allow gift exchange moderators to cancel potential match and assignment generation
 
-'''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
@@ -42,6 +40,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 == Assigned ==
 These issues have been claimed.
+
+'''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
