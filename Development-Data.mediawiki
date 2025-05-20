@@ -4,7 +4,7 @@ All the instructions on this page assume that you already have a running local a
 
 = User and admin accounts =
 
-By default, a user account with login "testuser" and password "testuser" exists and has a few works.
+By default, a user account with login "testuser" and password "testuser" exists in your local development environment and has a few works.
 
 A default admin account "admin-testadmin" with password "testadmin" is accessible as well. Note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
 
