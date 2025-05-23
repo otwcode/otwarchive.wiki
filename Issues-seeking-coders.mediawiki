@@ -18,8 +18,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5913 AO3-5913]:''' First login after account activation gives message "Your account has already been activated."
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6282 AO3-6282]:''' Allow gift exchange moderators to cancel potential match and assignment generation
@@ -47,6 +45,8 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
 
