@@ -28,7 +28,7 @@ Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions 
   rbenv rehash
   ruby -v
 
-If <code>ruby -v</code> does not return the Ruby version you have set, you may still need to [https://gorails.com/setup/osx/10.14-mojave#ruby add rbenv to bash].
+If <code>ruby -v</code> does not return Ruby version 3.2.7, try quitting and restarting your terminal. If that dooesn't work, you may still need to [https://gorails.com/setup/osx/10.14-mojave#ruby add rbenv to bash].
 
 == 3. Install, start, and configure prerequisites ==
 
