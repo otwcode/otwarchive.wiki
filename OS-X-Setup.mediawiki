@@ -34,6 +34,14 @@ If <code>ruby -v</code> does not return Ruby version 3.2.7, try quitting and res
 
  brew install git imagemagick redis mysql@5.7
 
+If you're getting 
+ 
+  Error: mysql@5.7 has been disabled because it is not supported upstream! It was disabled on 2024-08-01.
+
+you may need to 
+
+  brew link mysql@5.7 --force
+
 Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" to your package install list.
 
 In the output will be two [https://docs.brew.sh/Formula-Cookbook#caveats caveat blocks] containing additional information on setting up Redis and MySQL. A version of that information is included here, but instructions can vary from version to version, so '''make sure to follow the directions from your console'''.
