@@ -277,13 +277,17 @@ We use the [https://github.com/glebm/i18n-tasks i18n-tasks gem] to help us manag
 
 Before submitting a pull request with i18n changes, it's a good idea to run the specs that check for missing keys and unused translations and ensure the English locale file is normalized: 
 
+```
  RAILS_ENV=test bundle exec rspec spec/lib/i18n/i18n_tasks_spec.rb
+```
 
 You can also run the associated tasks before running the tests:
 
+```
  bundle exec i18n-tasks missing -l en -t used,plural # Check en.yml for missing keys
  bundle exec i18n-tasks unused -l en # Check en.yml for unused keys
  bundle exec i18n-tasks normalize -l en # Normalize formatting of en.yml
+```
 
 When using Docker, the tasks should be run in the testing container. To do that, get a shell in the testing container with <code>docker compose exec test bash</code> and then run the commands above. Alternatively, you can run them directly from your normal shell with <code>docker compose run --rm test bundle exec i18n-tasks normalize -l en</code>. 
 
