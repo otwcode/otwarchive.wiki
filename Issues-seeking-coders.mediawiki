@@ -9,9 +9,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
-'''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
@@ -40,15 +37,14 @@ These issues have been claimed.
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6273 AO3-6273]:''' Word count blank when posting from draft
+'''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
+'''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
 
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6060 AO3-6060]:''' Tag comments are emailed to and appear in the inbox of users who are no longer wranglers
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -123,6 +119,8 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6232 AO3-6232]:''' Include IP address, referrer URL, and title of public site skin in support tickets<br/>
 '''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6273 AO3-6273]:''' Word count blank when posting from draft
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6323 AO3-6323]:''' Add user ID to comments
@@ -130,7 +128,6 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6325 AO3-6325]:''' Add user ID to bookmarks
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
-
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
 
@@ -153,5 +150,7 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6792 AO3-6792]:''' Admins with the support and policy_and_abuse roles should be able to edit languages
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
