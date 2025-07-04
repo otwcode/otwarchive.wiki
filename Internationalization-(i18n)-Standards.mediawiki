@@ -50,7 +50,7 @@ long_sentence_html: Long sentence with a <strong>highlighted</strong> word in th
 
 === Asterisk indicating required form fields ===
 
-The asterisk (<code>*</code>) used to mark fields that are required in forms, e.g. <code>Archive Warnings*</code> should not be translated, so it should not be included in the locale file.
+The asterisk (<code>*</code>) used to mark fields that are required in forms, e.g. <code>Archive Warnings*</code> should not be translated, so it should not be included in the locale file. The same goes for the asterisk in the <code>* Required information</code> text.
 
 == Variable interpolation ==
 
