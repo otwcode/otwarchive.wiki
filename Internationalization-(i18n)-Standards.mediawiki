@@ -28,7 +28,7 @@ Locale key names should be descriptive, avoid numbered keys like <code>part1</co
 
 == HTML in translations ==
 
-Keep all HTML in the view files. Newlines and any HTML like paragraph tags (<code><p></code>) or links and urls should be in not the locale files. This will reduce the risk of encountering issues with an email's markup when the locale files are automatically updated.
+Keep all HTML in the view files. Newlines and any HTML like paragraph tags (<code><p></code>) or links and urls should be in not the locale files. This will reduce the risk of encountering issues with an email's or page's markup when the locale files are automatically updated.
 
 Very rarely it is not possible to pull the HTML out of the translation string. In that case, the locale key needs to be marked as [https://guides.rubyonrails.org/i18n.html#using-safe-html-translations HTML safe] by using the <code>html</code> suffix. Do ''not'' use the <code>html_safe</code> method for this.
 
@@ -47,6 +47,10 @@ long_sentence_html: Long sentence with a <strong>highlighted</strong> word in th
 <p><strong>A sentence, all of it is highlighted.</strong></p>
 <p>Long sentence with a <strong>highlighted</strong> word in the middle.</p>
 ```
+
+=== Asterisk indicating required form fields ===
+
+The asterisk (<code>*</code>) used to mark fields that are required in forms, e.g. <code>Archive Warnings*</code> should not be translated, so it should not be included in the locale file.
 
 == Variable interpolation ==
 
