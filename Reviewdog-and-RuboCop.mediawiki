@@ -1,6 +1,14 @@
 We use [[GitHub-Actions|GitHub Actions]] to run [https://github.com/rubocop/rubocop RuboCop] with [https://github.com/reviewdog/reviewdog Reviewdog] ([https://github.com/reviewdog/action-rubocop reviewdog/action-rubocop]) on all pull requests. RuboCop is a linter that checks for code style errors and other things.
 
-Rubocop can also be run locally with <code>bundle exec rubocop path/to/file.rb</code>.
+Rubocop can also be run locally as follows:
+```bash
+bundle exec rubocop path/to/file.rb
+```
+
+If you are using Docker, run this command instead:
+```bash
+docker compose run --rm test bundle exec rubocop path/to/file.rb
+```
 
 == Custom cops ==
 
