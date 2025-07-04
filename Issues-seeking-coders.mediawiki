@@ -27,7 +27,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6543 AO3-6543]:''' Allow admins with certain roles to delete individual chapters of works
+'''[https://otwarchive.atlassian.net/browse/AO3-6833 AO3-6833]:''' Set channel and record user agent for PAC and Support tickets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
 
