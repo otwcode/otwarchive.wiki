@@ -37,7 +37,8 @@ This will pull and build all required Docker images, copy all the required confi
 
 When the script has finished, you should be able to access your archive by visiting http://localhost:3000/ in the browser of your choice.
 
-User "testuser" with password "testuser" and user "admin-testadmin" with password "testadmin" are provided for convenience. Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating additional admin and user accounts in your development environment. **Always ensure you're not using the development database in production.**
+User "testuser" with password "testuser" is provided for convenience. The admin "admin-testadmin" with password "testadmin" is also available, however note that the "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.  
+Refer to [Development Data](https://github.com/otwcode/otwarchive/wiki/Development-Data) for creating additional admin and user accounts in your development environment. **Always ensure you're not using the development database in production.**
 
 ## Troubleshooting
 
