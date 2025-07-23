@@ -21,17 +21,23 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
 
 = Commit Steps =
 
-* Make sure master is up-to-date first.
-   git checkout master 
-   git pull upstream master
-
-* Merge your branch with master. Resolve any conflicts.
-   git checkout your_branch_name
-   git merge master
-
-* Run all tests on your branch before submitting a pull request. 
-   bundle exec cucumber features
-   bundle exec rspec spec
+<ul>
+    <li>
+        <p>Make sure master is up-to-date first.</p>
+        <pre>git checkout master
+git pull upstream master</pre>
+    </li>
+    <li>
+        <p>Merge your branch with master. Resolve any conflicts.</p>
+        <pre>git checkout your_branch_name
+git merge master</pre>
+    </li>
+    <li>
+        <p>Run all tests on your branch before submitting a pull request.</p>
+        <pre>bundle exec cucumber features
+bundle exec rspec spec</pre>
+    </li>
+</ul>
 
 * Follow the steps in [https://github.com/otwcode/otwarchive/wiki/AO3-Coding%3A-Your-First-Pull-Request#submitting-a-pull-request "Submitting a pull request"] and [https://github.com/otwcode/otwarchive/wiki/AO3-Coding:-Your-First-Pull-Request#after-submitting-your-pull-request "After submitting a pull request"] on the [[AO3 Coding: Your First Pull Request]] page.
 
