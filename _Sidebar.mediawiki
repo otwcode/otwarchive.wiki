@@ -22,7 +22,7 @@
 * Architecture
 ** [[Guide: Tag Code|Tag Code]]
 
-For [[AD&T Committee Coding Volunteer Position Description|Official Volunteers]]
+For [[AD&T Committee Software Developer Position Description|Official Volunteers]]
 * [[Getting Started Guide]]
 ** Getting Set Up
 ** [[AO3 Coding: Your First Pull Request|Your First Pull Request]]
