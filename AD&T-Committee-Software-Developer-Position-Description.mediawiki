@@ -55,5 +55,3 @@ Candidates are encouraged to apply even if they do not meet all of the requireme
 New volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat. During the training period, volunteers are expected to participate in chat with the rest of the committee at least once a week for informal, ongoing support while they familiarize themselves with the otwarchive code base and AD&T committee processes.
 
 '''Date of Position Description Review:''' annually at the end of term
-[[Category:Accessibility, Design, & Technology Committee Position Descriptions]]
-[[Category:OTW Position Descriptions]]
