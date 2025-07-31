@@ -2,7 +2,9 @@ We use [CodeShip](https://codeship.com) to deploy code to our staging environmen
 
 # Workflow 
 
-When an AD&T Senior Volunteer merges multiple pull requests at the same time, they will typically log in to CodeShip and cancel all builds except the one that is currently running and the most recent. This minimizes the number of deploys, which speeds up the process and makes Slack less noisy.
+If multiple pull requests are merged at the same time, CodeShip will automatically skip all builds except the one that is currently running and the most recent. This minimizes the number of deploys, which speeds up the process and makes Slack less noisy.
+
+If you want to manually cancel a particular build, you can do so on the CodeShip website.
 
 1. [Log in to CodeShip](https://app.codeship.com).
 
