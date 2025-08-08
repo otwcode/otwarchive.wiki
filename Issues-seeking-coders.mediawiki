@@ -40,8 +40,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
-
 == Done ==
 These issues have been resolved and deployed 🎉 
 
@@ -152,5 +150,7 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6799 AO3-6799]:''' Updating the support/PAC forms to use use a new field for the URL of the current/buggy page, so we can store more characters
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6807 AO3-6807]:''' More informative error in signup form when something other than a URL is entered in the URL field
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
