@@ -26,7 +26,7 @@ mysqldump --no-data --routines --skip-comments --result-file=structure.sql otwar
 
 then manually:
 
-* remove [https://stackoverflow.com/questions/2210719/out-of-sync-auto-increment-values-in-development-structure-sql-from-rails-mysql AUTO_INCREMENT values];
+* remove [https://stackoverflow.com/questions/2210719/out-of-sync-auto-increment-values-in-development-structure-sql-from-rails-mysql <code>AUTO_INCREMENT</code> values];
 * append a dump of the schema_migrations table, generated from <code>bundle exec rails r "puts ActiveRecord::Base.connection.dump_schema_information"</code>.
 
 The resulting output will be similar to that of <code>bundle exec rake db:structure:dump</code> (which we can't use because we've started provisioning app and database servers differently, and app servers [https://otwarchive.atlassian.net/browse/AO3-5928 no longer have <code>mysqldump</code> available]).
@@ -56,6 +56,6 @@ Notes:
 
 == Dropping columns ==
 
-When dropping a column, it's important to add it to [https://api.rubyonrails.org/classes/ActiveRecord/ModelSchema/ClassMethods.html#method-i-ignored_columns-3D ignored_columns]. This prevents Rails from including the column in the schema cache, which would lead to errors after running the migration.
+When dropping a column, it's important to add it to the model's [https://api.rubyonrails.org/classes/ActiveRecord/ModelSchema/ClassMethods.html#method-i-ignored_columns-3D <code>ignored_columns</code>]. This prevents Rails from including the column in the schema cache, which would lead to errors after running the migration.
 
-The column can be removed from ignored_columns in a later release.
+The column can be removed from <code>ignored_columns</code> in a later release.
