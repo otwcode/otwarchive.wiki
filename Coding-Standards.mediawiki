@@ -44,7 +44,7 @@ where [https://github.com/otwcode/otwarchive/blob/master/.erb-lint.yml .erb-lint
 
 === Front end ===
 
-Refer to [http://sarken.github.io/docs/front_end_coding/coding-standards Front End Coding Standards] for help formatting CSS and HTML.
+Refer to [https://otwcode.github.io/docs/coding-standards Front End Coding Standards] for help formatting CSS and HTML.
 
 === JavaScript ===
 
@@ -95,10 +95,10 @@ end
 
 == Database standards ==
 
-See also the [[Migrations]] page.
+Also refer to the [[Migrations]] page.
 
 * All database access should go through Rails and the ActiveRecord models it uses, unless raw SQL is absolutely required.
-* A Rails ActiveRecord model corresponds to a table in the database. Every model name should be a singular noun (e.g. "User" or "Work"), and the corresponding table in the database should be a plural noun (e.g. "users" or "works"). Use the automatic Rails generators and they will handle this for you! 
+* A Rails ActiveRecord model corresponds to a table in the database. Every model name should be a singular noun (e.g. "User" or "Work"), and the corresponding table in the database should be a plural noun (e.g. "users" or "works"). Use the [https://guides.rubyonrails.org/active_record_migrations.html#generating-migration-files automatic Rails generators] and they will handle this for you! 
 * We will generally use the term "model" here since you'll be working primarily in Rails. You only need to think about tables if you actually have to manually do work on the database through MySQL. 
 * Tables which exist solely to join two other tables together are named for the concept or for both tables (an underscore separates words, only the last word should be plural). Mostly you will not need to create these kinds of tables yourself because Rails hides them from you invisibly using the <code>has_many</code>, <code>has_one</code>, and <code>belongs_to</code> types of relationships. 
 * Every table will have a numeric column named <code>id</code> as its primary key. 
