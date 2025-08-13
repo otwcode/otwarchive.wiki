@@ -12,6 +12,7 @@
 ** [[Coding Standards]]
 *** [[Internationalization (i18n) Standards|Internationalization Standards]]
 *** [[Developing mailers|Tips for developing mailers]]
+*** [[https://otwcode.github.io/docs/coding-standards Front End Standards]]
 ** [[Commit Policy]]
 ** [[Migrations]]
 * [[Automated Testing]]
@@ -21,6 +22,7 @@
 ** [[GitHub Actions]]
 * Architecture
 ** [[Guide: Tag Code|Tag Code]]
+** [https://otwcode.github.io/docs/ Front End]
 
 For [[AD&T Committee Software Developer Position Description|Official Volunteers]]
 * [[Getting Started Guide]]
