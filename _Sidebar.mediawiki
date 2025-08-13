@@ -12,7 +12,7 @@
 ** [[Coding Standards]]
 *** [[Internationalization (i18n) Standards|Internationalization Standards]]
 *** [[Developing mailers|Tips for developing mailers]]
-*** [[https://otwcode.github.io/docs/coding-standards Front End Standards]]
+*** [https://otwcode.github.io/docs/coding-standards Front End Standards]
 ** [[Commit Policy]]
 ** [[Migrations]]
 * [[Automated Testing]]
