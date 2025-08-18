@@ -29,8 +29,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6733 AO3-6733]:''' Make the over-reporting period for work and user URLs configurable
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6427 AO3-6427]:''' Limit which URLs are accepted for abuse reports
-
 == Assigned ==
 These issues have been claimed.
 
