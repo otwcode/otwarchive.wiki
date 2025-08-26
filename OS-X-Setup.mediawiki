@@ -21,7 +21,7 @@ These instructions will assume you're using rbenv. To install rbenv using Homebr
 
   brew install rbenv rbenv-gemset openssl
 
-Follow the [https://github.com/rbenv/rbenv#homebrew-on-macos setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 3.2.7:
+Follow the [https://github.com/rbenv/rbenv?tab=readme-ov-file#homebrew setup instructions on the rbenv page] to get it into your shell environment. Then run rbenv to install Ruby 3.2.7:
 
   rbenv install 3.2.7
   rbenv global 3.2.7
@@ -32,21 +32,13 @@ If <code>ruby -v</code> does not return Ruby version 3.2.7, try quitting and res
 
 == 3. Install, start, and configure prerequisites ==
 
- brew install git imagemagick redis mysql@5.7
-
-If you're getting 
- 
-  Error: mysql@5.7 has been disabled because it is not supported upstream! It was disabled on 2024-08-01.
-
-you may need to 
-
-  brew link mysql@5.7 --force
+ brew install git imagemagick redis mariadb@10.6
 
 Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" to your package install list.
 
-In the output will be two [https://docs.brew.sh/Formula-Cookbook#caveats caveat blocks] containing additional information on setting up Redis and MySQL. A version of that information is included here, but instructions can vary from version to version, so '''make sure to follow the directions from your console'''.
+In the output will be two [https://docs.brew.sh/Formula-Cookbook#caveats caveat blocks] containing additional information on setting up Redis and MariaDB. A version of that information is included in the following sections, but instructions can vary from version to version, so '''make sure to follow the directions from your console'''.
 
-Follow the brew startup instructions for Redis by copying and pasting the desired command from the caveat.
+=== Redis ===
 
  ==> Caveats  
  To have launchd start redis now and restart at login:
@@ -54,48 +46,56 @@ Follow the brew startup instructions for Redis by copying and pasting the desire
  Or, if you don't want/need a background service you can just run:
    /opt/homebrew/opt/redis/bin/redis-server /opt/homebrew/etc/redis.conf
 
-Because we're on an alternate version of MySQL, we'll need to force a symlink before we can follow the other setup instructions:
+Follow the brew startup instructions for Redis by copying and pasting the desired command from the caveat.
 
-  brew link mysql@5.7 --force
-
-Then run <code>mysql_secure_installation</code> and follow the instructions for setting up MySQL databases. MySQL is the most annoying of the packages you have to deal with here, but the brew instructions work. Make a note of the user name and password you've used to set up MySQL. You'll need it to configure your database.
+=== MariaDB ===
 
 <pre>
- ==> Caveats
- We've installed your MySQL database without a root password. To secure it run:
-   mysql_secure_installation
-  
- MySQL is configured to only allow connections from localhost by default
-  
- To connect run:
-   mysql -uroot
-  
- mysql@5.7 is keg-only, which means it was not symlinked into /opt/homebrew,
- because this is an alternate version of another formula.
-  
- If you need to have mysql@5.7 first in your PATH, run:
-   echo 'export PATH="/opt/homebrew/opt/mysql@5.7/bin:$PATH"' >> ~/.zshrc
-  
- For compilers to find mysql@5.7 you may need to set:
-   export LDFLAGS="-L/opt/homebrew/opt/mysql@5.7/lib"
-   export CPPFLAGS="-I/opt/homebrew/opt/mysql@5.7/include"
-  
- For pkg-config to find mysql@5.7 you may need to set:
-   export PKG_CONFIG_PATH="/opt/homebrew/opt/mysql@5.7/lib/pkgconfig"
+==> Caveats
+==> mariadb@10.6
+A "/etc/my.cnf" from another install may interfere with a Homebrew-built
+server starting up correctly.
 
- To have launchd start mysql@5.7 now and restart at login:
-   brew services start mysql@5.7
- Or, if you don't want/need a background service you can just run:
-   /opt/homebrew/opt/mysql@5.7/bin/mysqld_safe --datadir\=/opt/homebrew/var/mysql
+MySQL is configured to only allow connections from localhost by default
+
+mariadb@10.6 is keg-only, which means it was not symlinked into /opt/homebrew,
+because this is an alternate version of another formula.
+
+If you need to have mariadb@10.6 first in your PATH, run:
+  echo 'export PATH="/opt/homebrew/opt/mariadb@10.6/bin:$PATH"' >> ~/.zshrc
+
+For compilers to find mariadb@10.6 you may need to set:
+  export LDFLAGS="-L/opt/homebrew/opt/mariadb@10.6/lib"
+  export CPPFLAGS="-I/opt/homebrew/opt/mariadb@10.6/include"
+
+For pkg-config to find mariadb@10.6 you may need to set:
+  export PKG_CONFIG_PATH="/opt/homebrew/opt/mariadb@10.6/lib/pkgconfig"
+
+To start mariadb@10.6 now and restart at login:
+  brew services start mariadb@10.6
+Or, if you don't want/need a background service you can just run:
+  /opt/homebrew/opt/mariadb@10.6/bin/mysqld_safe --datadir\=/opt/homebrew/var/mysql
 </pre>
+
+Because we're on an alternate version of MariaDB, we'll need create a symlink before we can follow the other setup instructions:
+
+  brew link mariadb@10.6
+
+Now you can start MariaDB:
+
+  brew services start mariadb@10.6
+
+Then run <code>mariadb-secure-installation</code> and follow the instructions for setting up your database. Make a note of the user name and password you've used. You'll need it to configure your database.
+
+=== Elasticsearch ===
 
 You'll also need to install and start Elasticsearch. Unfortunately, [https://github.com/elastic/homebrew-tap/pull/126#issuecomment-1059264078 Elasticsearch no longer supports Homebrew], so we'll need to take a different approach.
 
-# [https://www.elastic.co/downloads/past-releases/elasticsearch-7-17-1 Download Elasticsearch 7.17.1] from the Elasticsearch website, unzip it, and drag the elasticsearch-7.17.1 folder somewhere easy to find, e.g., your Documents folder.
+# [https://www.elastic.co/downloads/past-releases/elasticsearch-8-18-1 Download Elasticsearch 8.18.1] from the Elasticsearch website, unzip it, and drag the elasticsearch-8.18.1 folder somewhere easy to find, e.g., your Documents folder.
 # Download Java 8 from [https://java.com java.com] and install it.
-# In the console, navigate to your Elasticsearch bin folder, e.g., <code>cd Documents/elasticsearch-7.17.1/bin</code>
+# In the console, navigate to your Elasticsearch bin folder, e.g., <code>cd Documents/elasticsearch-8.18.1/bin</code>
 # Start Elasticsearch: <code>./elasticsearch</code>
-#* You might need to [https://disable-gatekeeper.github.io/ disable Gatekeeper] if you run into [https://github.com/elastic/elasticsearch/issues/49664 errors like these].
+#* You might need to [https://disable-gatekeeper.github.io/ disable Gatekeeper] if you run into [https://github.com/elastic/elasticsearch/issues/49664 errors like these]. While you're in Privacy & Settings to confirm your choice, make sure to allow jdk. Then you will be able to rerun <code>./elasticsearch</code> successfully.
 #* You can [https://mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/ set $JAVA_HOME] if it complains about that.
 
 
@@ -120,15 +120,11 @@ You add the original repository as a remote so you can track changes made to off
   rbenv rehash
   bundle install
 
-If you find that <code>bundle install</code> fails when installing the [https://github.com/brianmario/mysql2 Mysql2 gem], you may have installed a newer and incompatible version of MySQL, such as version 8.x. You can check your version with <code>mysql -V</code>. 
-
-If your MySQL version is correct, you may have to [https://github.com/brianmario/mysql2/issues/1005#issuecomment-433219580 configure Bundler to use Homebrew's openssl directory when installing MySQL2].
-
 == 6. Configure MySQL ==
 
   cp config/database.example config/database.yml
 
-Edit the <code>database.yml</code> file and give it the MySQL username and password combo you used earlier. Test that your setup is working by running the rake task to build the database tables:
+Edit the <code>database.yml</code> file and give it the username and password combo you used when setting up MariaDB. Test that your setup is working by running the rake task to build the database tables:
 
   bundle exec rake db:create:all
 
@@ -314,3 +310,9 @@ collation: utf8mb4_unicode_ci
 http://web.archive.org/web/20181012170535/https://railsmachine.com/articles/2017/05/19/converting-a-rails-database-to-utf8mb4.html Converting a Rails database to Utf8mb4 without downtime or data loss]". The migration has a bug ([https://otwarchive.atlassian.net/browse/AO3-5611 AO3-5611]), so you need to replace both instances of <code>column.default.blank?</code> with <code>column.default.nil?</code>. Then run <code>ConvertDatabaseToUtf8mb4</code>.
 
 '''4.''' Repeat the previous step for your test database. To check if your test database is converted correctly, you can run [https://github.com/otwcode/otwarchive/blob/ad1309719ff258510a5c208ce735a06c1a77d202/features/works/work_create.feature#L11-L27 the test to create a work with emojis in its title and content].
+
+== Running rails server after switching from MySQL to MariaDB ==
+
+If you've switched your existing Homebrew setup from mysql@5.7 to mariadb@10.6 and are getting errors when running `rails server`, you may need to restore your mysql2 gem to its original state: 
+
+  gem pristine mysql2
