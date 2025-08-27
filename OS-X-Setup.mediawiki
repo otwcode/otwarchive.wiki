@@ -211,6 +211,10 @@ To make sure your indexes get updated (e.g., when you create a new work), you'll
  RAILS_ENV=development QUEUE=* bundle exec rake environment resque:work
  bundle exec rake resque:scheduler
 
+Now is also a good time to load autocomplete data:
+
+  bundle exec rake autocomplete:load_data
+
 == 13. Get a nicer URL ==
 
 Now that you know you have a working install, you can install [https://github.com/puma/puma-dev Puma-dev] and use prettier URLs like http://otwarchive.test/. Recommended for anybody working on more than one rack app project at a time.
