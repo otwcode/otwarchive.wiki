@@ -8,10 +8,9 @@
 
 '''Reports to:''' AD&T Committee Chair(s), AD&T Committee Senior Volunteers
 
-'''Minimum time Requirements:''' 
+'''Minimum Participation Requirements:''' 
 
 * One (1) pull request per month for an issue of at least medium difficulty and priority
-
 * Starting three (3) months after training is complete, two (2) pull request reviews per month (if there are unreviewed pull requests available)
 * Testing one (1) Jira issue during release QA (except in cases where there are not enough issues in the release)
 
@@ -54,4 +53,4 @@ Candidates are encouraged to apply even if they do not meet all of the requireme
 
 New volunteers will be trained in the tools and procedures for their role, through both tutorial-based self-study and one-on-one guidance in chat. During the training period, volunteers are expected to participate in chat with the rest of the committee at least once a week for informal, ongoing support while they familiarize themselves with the otwarchive code base and AD&T committee processes.
 
-'''Date of Position Description Review:''' annually at the end of term
+'''Date of Position Description Review:''' Annually at the end of term
