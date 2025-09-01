@@ -1,4 +1,4 @@
-Issues affecting the development of the Archive of Our Own software are tracked in [Jira](https://otwarchive.atlassian.net).
+Issues affecting the development of the Archive of Our Own software are tracked in [Jira](https://otwarchive.atlassian.net/projects/AO3/issues).
 
 ## Jira concepts
 | Term | Description |
@@ -14,7 +14,7 @@ Issues affecting the development of the Archive of Our Own software are tracked 
 | Status | Meaning | Triggered by | Who puts an issue into this state |
 |------|-------------|------------|-----------------------|
 | *To Do* | The issue has been approved for work and is waiting for someone to work on it. | The creation of a new issue in Jira | AD&T |
-| *In Progress* | The issue has been picked up by a developer and is being worked on. | The creation of a new branch for the issue or commits being made with its issue number, once the issue has an Assignee | Developer |
+| *In Progress* | The issue has been picked up by a developer and is being worked on. | Manually | Developer |
 | *In Review* | A pull request has been submitted for this issue and is waiting to be [reviewed by developers and merged by AD&T](https://github.com/otwcode/otwarchive/wiki/Commit-Policy#merging). | The creation of a pull request mentioning this issue | Developer (automatic) |
 | *Merged* | The pull request has been reviewed and merged into the Archive code base and is waiting for the AD&T QA supervisor to confirm it has been deployed to our staging environment and is ready for testing. | The merging of the pull request mentioning this issue | AD&T (automatic) |
 | *QA* | The code for the issue has been deployed to our staging environment and is waiting to be tested by the Archive QA team. | Manually | AD&T |
