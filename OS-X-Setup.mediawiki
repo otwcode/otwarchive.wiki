@@ -32,21 +32,37 @@ If <code>ruby -v</code> does not return Ruby version 3.2.7, try quitting and res
 
 == 3. Install, start, and configure prerequisites ==
 
- brew install git imagemagick redis mariadb@10.6
+ brew install git imagemagick redis@6.2 mariadb@10.6
 
 Note: If you intend to allow downloads (ePub, PDF, etc) from your archive, you will need to add "calibre" to your package install list.
 
-In the output will be two [https://docs.brew.sh/Formula-Cookbook#caveats caveat blocks] containing additional information on setting up Redis and MariaDB. A version of that information is included in the following sections, but instructions can vary from version to version, so '''make sure to follow the directions from your console'''.
+In the output will be two [https://docs.brew.sh/Formula-Cookbook#caveats caveat blocks] containing additional information on setting up Redis and MariaDB. A version of that information is included in the following sections, but '''make sure to follow the directions from your console'''.
 
 === Redis ===
 
- ==> Caveats  
- To have launchd start redis now and restart at login:
-   brew services start redis
- Or, if you don't want/need a background service you can just run:
-   /opt/homebrew/opt/redis/bin/redis-server /opt/homebrew/etc/redis.conf
+We use Redis 3.2, which is no longer available for Homebrew, and our Redis setup for Cucumber tests is not compatible with the latest version of Redis. Fortunately, redis@6.2 works instead.
 
-Follow the brew startup instructions for Redis by copying and pasting the desired command from the caveat.
+<pre>
+==> Caveats
+redis@6.2 is keg-only, which means it was not symlinked into /opt/homebrew,
+because this is an alternate version of another formula.
+
+If you need to have redis@6.2 first in your PATH, run:
+  echo 'export PATH="/opt/homebrew/opt/redis@6.2/bin:$PATH"' >> ~/.zshrc
+
+To start redis@6.2 now and restart at login:
+  brew services start redis@6.2
+Or, if you don't want/need a background service you can just run:
+  /opt/homebrew/opt/redis@6.2/bin/redis-server /opt/homebrew/etc/redis.conf
+</pre>
+
+Because we're on an alternate version of Redis, we'll need create a symlink before we can follow the other setup instructions:
+
+  brew link redis@6.2
+
+Note that this is '''not''' the same version of Redis currently used by otwarchive. That version is no longer available for Homebrew, so we're using the oldest available version.
+
+Once you've created the symlink, follow the brew startup instructions for Redis by copying and pasting the desired command from the caveat.
 
 === MariaDB ===
 
