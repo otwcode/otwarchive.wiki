@@ -60,8 +60,6 @@ Because we're on an alternate version of Redis, we'll need create a symlink befo
 
   brew link redis@6.2
 
-Note that this is '''not''' the same version of Redis currently used by otwarchive. That version is no longer available for Homebrew, so we're using the oldest available version.
-
 Once you've created the symlink, follow the brew startup instructions for Redis by copying and pasting the desired command from the caveat.
 
 === MariaDB ===
