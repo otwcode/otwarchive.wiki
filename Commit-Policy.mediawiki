@@ -2,7 +2,7 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
 
 = Scary Legal Stuff = 
 
-* Please be aware that any code you commit to our projects becomes the property of the OTW and will be licensed under [https://www.gnu.org/licenses/old-licenses/gpl-2.0.html The GNU General Public License]). No take-backs. :) Don't commit code if you're not willing for it to be shared forever! 
+* Please be aware that any code you commit to our projects becomes the property of the OTW and will be licensed under [https://www.gnu.org/licenses/old-licenses/gpl-2.0.html The GNU General Public License]. No take-backs. :) Don't commit code if you're not willing for it to be shared forever! 
 * Never commit code you didn't write yourself or code that doesn't have a suitable license.
 ** If you are adding code written by someone else (for instance a third-party Rails plugin), it must have been released under a license that is the same or *more* permissive than our own license. Please do specify in your commit message how the plugin is licensed.
 ** Do not submit code written by AI tools like GitHub Copilot or GitLab Duo; we will not accept pull requests that contain AI-generated code. 
