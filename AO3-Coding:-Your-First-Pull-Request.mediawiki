@@ -82,7 +82,7 @@ This command creates the branch called '''AO3-1234''' and makes it your current 
 * ''Always'' include the Jira issue ID for your branch name (e.g. AO3-1234, AO3-1234_short_description)
 * If you just need to switch to an existing branch named AO3-1234, you can use <code>git checkout AO3-1234</code>
 
-'''NEVER NEVER NEVER commit changes to the ''master'' branch!''' ''Always'' commit your code to a separate branch. If you accidentally do commit changes to '''master''', ask an AD&T staffer or other senior coder to help you undo it. 
+'''Do not commit changes to the ''master'' branch!''' ''Always'' commit your code to a separate branch. If you accidentally do commit changes to '''master''', ask an AD&T senior volunteer or other senior coder to help you undo it.
 
 
 === Work and save ===
