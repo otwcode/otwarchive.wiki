@@ -3,7 +3,7 @@ Developing mails and mailers can be challenging because they're difficult to tes
 == Formatting and styling mails ==
 Refer to the [[Internationalization-(i18n)-Standards|Internationalization (i18n) Standards]] page for all information about formatting and styling translatable text in mailers.
 
-In text mails, don't indent the erb tags for code style. The indentation is not stripped and will end up in the final mail.
+In text mails, don't indent the erb tags for code style. The indentation is not stripped and will end up in the final mail. The ERB tag <code><%-</code> strips whitespace in front of it and <code>-%></code> strips whitespace behind it, so these tags can be used to prevent unwanted newlines.
 
 When using Ruby to format HTML, prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/TagHelper.html TagHelper], e.g. <code>tag.em</code>, over writing out HTML tags in strings. Prefer methods from the [https://api.rubyonrails.org/classes/ActionView/Helpers/OutputSafetyHelper.html OutputSafetyHelper] like <code>to_sentence</code> over calling <code>html_safe</code> manually.
 
