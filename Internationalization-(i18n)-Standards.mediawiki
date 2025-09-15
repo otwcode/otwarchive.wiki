@@ -35,17 +35,18 @@ Very rarely it is not possible to pull the HTML out of the translation string. I
 ```erb
 <!-- View file like index.html.erb -->
 <p><strong><%= t(".completely_highlighted_sentence") %></strong></p>
-<p><%= t(".long_sentence_html") %></p>
+<p><%= t(".long_sentence_html", negation_bold: tag.strong(t(".negation"))) %></p>
 ```
 ```yml
 # Locale file like config/locales/views/en.yml
 completely_highlighted_sentence: A sentence, all of it is highlighted.
-long_sentence_html: Long sentence with a <strong>highlighted</strong> word in the middle.
+long_sentence_html: Long sentence with %{negation_bold} HTML tags in the locale file.
+negation: no
 ```
 ```html
 <!-- Result -->
 <p><strong>A sentence, all of it is highlighted.</strong></p>
-<p>Long sentence with a <strong>highlighted</strong> word in the middle.</p>
+<p>Long sentence with <strong>no</strong> HTML tags in the locale file.</p>
 ```
 
 === Asterisk indicating required form fields ===
@@ -130,6 +131,8 @@ word_count:
 
 Additionally to the general guidelines, there are some guidelines for internationalization that are specific to mailers.
 
+Unless otherwise specified, styling in mailers should use the methods from [https://github.com/otwcode/otwarchive/blob/master/app/helpers/mailer_helper.rb mailer_helper.rb] such as <code>style_link</code> and <code>style_bold</code>.
+
 == Styling work links and titles ==
 
 In HTML emails, use <code>style_creation_link(@work.title, work_url(@work))</code> to link to works. In text emails, format references to works as <code>"Work Title" (https://archiveofourown.org/works/000)</code>.
@@ -145,7 +148,6 @@ If a word like "collection" or "challenge" follows the collection title, exclude
 == HTML and text versions of keys ==
 
 In mailers, separate html and text email version of the mailer keys by adding <code>.text</code>/<code>.html</code> at the end.
-
 
 ```erb
 <!-- app/views/user_mailer/claim_notification.html.erb -->
