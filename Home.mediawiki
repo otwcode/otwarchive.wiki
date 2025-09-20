@@ -8,7 +8,7 @@ You are very welcome to submit drive-by pull requests for issues described in ou
 
 We recommend using a container based development environment to work on the Archive:
 * Set up [[Docker]] locally
-* Or use the cloud-based [[Gitpod]]
+* Or use the cloud-based [[Ona (formerly Gitpod]]
 
 However, we also provide instructions for directly installing the otwarchive software on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
