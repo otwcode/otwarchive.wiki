@@ -20,7 +20,7 @@ Do not use the <code>default</code> option when calling the <code>t()</code> met
 
 Some locations in the code use the legacy <code>ts</code> helper, which ''looks'' like a translation helper but is not one. Instead, use the Rails built-in <code>t()</code> helper as documented here.
 
-Avoid reusing the exact same locale across different contexts. Translators may want to translate text fragments differently depending on context, even when the text fragments are the same in English. That is only possible when different locale keys are used for each occurrence. There are exceptions to this, for example the [https://github.com/otwcode/otwarchive/blob/f607097eacad333ee18fc92d3578026802f801e0/config/locales/mailers/en.yml#L70-L76 mailer greetings] are designed to be reusable without issues.
+Avoid reusing the exact same locale across different contexts. Translators may want to translate text fragments differently depending on context, even when the text fragments are the same in English. That is only possible when different locale keys are used for each occurrence. There are exceptions to this, for example the [https://github.com/otwcode/otwarchive/blob/ccf97ec8099f4dc5ac94c009ead8903ba6fd5178/config/locales/mailers/en.yml#L207-L215 mailer greetings] are designed to be reusable without issues. When the string contains "AO3", replace it with the <code>%{app_name}</code> variable and set that to <code>ArchiveConfig.APP_SHORT_NAME</code> instead of using AO3 directly. 
 
 == Locale key names ==
 
