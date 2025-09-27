@@ -142,6 +142,7 @@ bundle exec rake search:index_works
 bundle exec rake search:index_pseuds
 bundle exec rake search:index_bookmarks 
 bundle exec rake search:index_admin_users
+bundle exec rake search:index_collections
 ```
 
 The Resque worker will run the queued index updates and also other delayed jobs like mails queued with <code>deliver_later</code> or challenge matching. 
