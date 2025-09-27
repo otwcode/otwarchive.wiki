@@ -14,7 +14,7 @@
 * Starting three (3) months after training is complete, two (2) pull request reviews per month (if there are unreviewed pull requests available)
 * Testing one (1) Jira issue during release QA (except in cases where there are not enough issues in the release)
 
-'''Term:''' 1 year<br>
+<p>'''Term:''' 1 year</p>
 
 '''Role Overview:''' Software development volunteers work on the [https://github.com/otwcode/otwarchive/ otwarchive software], which powers the Archive of Our Own (AO3). This involves writing code for features and bug fixes in alignment with priorities established by Chairs and Senior Volunteers, as well as performing QA on new otwarchive releases, reviewing open pull requests, assisting in writing [https://archiveofourown.org/admin_posts?tag=1 release notes], and maintaining committee documentation.
 
@@ -47,7 +47,7 @@ Helpful, but not required:
 * Experience with frontend development in HTML5, CSS, and jQuery
 * Understanding of how to use GitHub and Jira
 
-Candidates are encouraged to apply even if they do not meet all of the requirements above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can’t currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].<br>
+<p>Candidates are encouraged to apply even if they do not meet all of the requirements above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can’t currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].</p>
 
 '''Training Requirements:'''
 
