@@ -51,7 +51,7 @@ bundle exec rspec spec</pre>
 
 = Merging =
 
-Our code reviewers with merge permissions are ariana-paris, Bilka2, bingeling, brianjaustin, CristinaRO, neuroalien, redsummernight, sarken, scottsds, shalott, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
+Our code reviewers with merge permissions are ariana-paris, Bilka2, bingeling, brianjaustin, CristinaRO, neuroalien, redsummernight, sarken, scottsds, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
 
 = Stalled Pull Requests and Jira Issues =
 If a pull requests has had its label set to "Reviewed: Action Needed" for over a year with no action by the coder, code reviewers with merge permissions may adopt the PR (with credit) without prior notification.
