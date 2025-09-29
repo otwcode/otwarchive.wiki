@@ -30,4 +30,14 @@ This workflow also applies some topic specific pull request labels automatically
 
 = Check Phrase exports =
 
-These workflows only apply to pull requests our Translation team makes by exporting updates to the locale files from Phrase. 
+These workflows only apply to pull requests our Translation team makes by exporting updates to the locale files from Phrase.
+
+= Deploy AO3 =
+
+This workflow can be manually executed by [[Commit-Policy#merging|AD&T Senior Volunteers with merge permissions]] to deploy the current code to Staging. To run the workflow:
+* Go to the [https://github.com/otwcode/otwarchive/actions/workflows/deploy.yml workflow's page]
+* Click on the "Run workflow" dropdown
+** Make sure it's set to use the workflow from <code>Branch: master</code> and the environment to deploy to is <code>staging</code>
+* Click the green "Run workflow" button
+
+For an overview of the current and past staging deploys, use the [https://github.com/otwcode/otwarchive/deployments/staging deployments page].
