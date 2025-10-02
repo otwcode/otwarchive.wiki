@@ -19,7 +19,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6282 AO3-6282]:''' Allow gift exchange moderators to cancel potential match and assignment generation
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it<br/>'''Note:''' Due to the potential for merge conflicts, this is blocked by [https://otwarchive.atlassian.net/browse/AO3-6026 moving collections to Elasticsearch].
+'''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
 
@@ -28,9 +28,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6733 AO3-6733]:''' Make the over-reporting period for work and user URLs configurable
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
-'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
-
-'''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 == Assigned ==
@@ -47,6 +44,9 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-6415 AO3-6415]:''' Reorganize My Assignments page
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
+
+'''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
+'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 == Done ==
 These issues have been resolved and deployed 🎉 
