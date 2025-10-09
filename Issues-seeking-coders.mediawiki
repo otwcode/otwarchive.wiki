@@ -41,12 +41,7 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6415 AO3-6415]:''' Reorganize My Assignments page
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
-
-'''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
-'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -133,6 +128,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6388 AO3-6388]:''' Add confirmation email when a user changes the email on their account
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6415 AO3-6415]:''' Reorganize My Assignments page
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6488 AO3-6488]:''' 504 gateway timeout when editing orphaned work due to slow challenge assignment query
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6502 AO3-6502]:''' Blocked users should not be able to give gift works to blocker
@@ -162,3 +159,6 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
+
+'''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
+'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
