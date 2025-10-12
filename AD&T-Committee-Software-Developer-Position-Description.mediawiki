@@ -36,7 +36,7 @@ Required:
 * Experience with a server-side programming language (e.g. Java, Python, or Ruby)
 * Motivation to learn unfamiliar technologies through self-study and mentorship from fellow committee members
 * Familiarity with AO3 or other archives that deploy the otwarchive software
-* Must not be a current member of more than two other OTW committees or currently in training for another OTW committee
+* Must not be a current member of more than two other OTW committees (or currently in training for another OTW committee at the time of application and induction)
 
 Helpful, but not required:
 
