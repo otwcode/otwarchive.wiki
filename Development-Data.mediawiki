@@ -24,6 +24,8 @@ By default, the following users exist in your development environment:
 | testsuspended || testuser || Suspended for 100 years
 |}
 
+Note that accounts with the "Archivist" role can't leave kudos.
+
 The following admins exist as well.
 
 '''Note:''' The "Log In" option at the top of every page will not allow you to log in to an admin account. Instead, go to the admin login path and use the form there: /admin/login.
@@ -133,9 +135,9 @@ To fill the Elasticsearch indexes and run various other background jobs, you nee
 RAILS_ENV=development QUEUE=* bundle exec rake environment resque:work
 ```
 
-To run this and the following commands with Docker, get a shell inside the container with <code>docker compose exec web bash</code> first and then execute the commands.
+If you are using Docker or [[Ona (formerly Gitpod)]], the workers should already be running in a separate workers container and should have filled the Elasticsearch indexes when you ran the init script.
 
-Then run the tasks from [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
+If the indexes are empty, you can create and fill them with the tasks from [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 ```bash
 bundle exec rake search:index_tags
 bundle exec rake search:index_works
@@ -145,12 +147,14 @@ bundle exec rake search:index_admin_users
 bundle exec rake search:index_collections
 ```
 
-The Resque worker will run the queued index updates and also other delayed jobs like mails queued with <code>deliver_later</code> or challenge matching. 
+The Resque workers will run the queued index updates and also other delayed jobs like mails queued with <code>deliver_later</code> or challenge matching. 
 
 To make sure your Elasticsearch indexes get updated (e.g. when you create a new work), you need to start the Resque Scheduler in addition to the worker. It queues jobs for the worker, such as updating the reading history and regular indexing of new works, bookmarks and so on, refer to [https://github.com/otwcode/otwarchive/blob/master/config/resque_schedule.yml resque_schedule.yml]. Starting the Resque Scheduler is a blocking command that needs to keep running, so use a second shell window to run the command:
 ```bash
 bundle exec rake resque:scheduler
 ```
+
+To run this command with Docker, get a shell inside the container with <code>docker compose exec web bash</code> first and then execute the command.
 
 = Editing local configuration =
 
