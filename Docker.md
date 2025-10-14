@@ -73,9 +73,9 @@ You can use `docker compose ps` to see the currently running containers and `doc
 
 To stop docker again, execute `docker compose --profile dev down`.
 
-## Creating Elasticsearch indexes
+## Running scheduled tasks and keeping Elasticsearch indexes up-to-date
 
-To create your search indexes (and fill them with data), you'll need to [start the background workers](https://github.com/otwcode/otwarchive/wiki/Development-Data#resque---elasticsearch-indexes-reading-history-and-more).
+Starting the web container automatically starts the background workers in a separate container called "workers". The init script creates the search indexes and queues jobs to fill them, so if the workers are running the indexes will automatically be filled with the initial data. Afterwards, if you want to keep the indexes up-to-date and run other scheduled tasks, the workers need to be running and you'll need to [start the Resque scheduler](https://github.com/otwcode/otwarchive/wiki/Development-Data#resque---elasticsearch-indexes-reading-history-and-more).
 
 ## Running tests
 
@@ -99,7 +99,7 @@ To stop the containers for the testing profile, execute `docker compose --profil
 
 If there have been changes to the `Dockerfile` setup (e.g. gem, Ruby updates), you'll need to rebuild the containers:
 ```sh
-docker compose up --build --force-recreate --no-deps -d web test
+docker compose up --build --force-recreate --no-deps -d web workers test
 ```
 
 If there have been changes that added database migrations, you need to the run the migrations for the dev db:
