@@ -25,8 +25,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6833 AO3-6833]:''' Set channel and record user agent for PAC and Support tickets
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6733 AO3-6733]:''' Make the over-reporting period for work and user URLs configurable
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
@@ -42,6 +40,8 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6733 AO3-6733]:''' Make the over-reporting period for work and user URLs configurable
 
 == Done ==
 These issues have been resolved and deployed 🎉 
