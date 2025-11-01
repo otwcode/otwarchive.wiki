@@ -56,6 +56,6 @@ Our code reviewers with merge permissions are ariana-paris, Bilka2, bingeling, b
 = Stalled Pull Requests and Jira Issues =
 If a pull request has had its label set to "Reviewed: Action Needed" for over a year with no action by the coder, official AD&T volunteers may adopt the PR (with credit) without prior notification.
 
-If a Jira issue has been in the "To Do" or "In Progress" status for over a year without a submitted pull request, official AD&T volunteers may set the issue to back unassigned without prior notification so that it can be picked up by another coder.
+If a Jira issue has been in the "To Do" or "In Progress" status for over a year without a submitted pull request, official AD&T volunteers may set the issue back to unassigned without prior notification so that it can be picked up by another coder.
 
 We may also do these (with notification) if an existing issue is high priority or becomes high priority.
