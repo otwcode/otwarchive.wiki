@@ -49,7 +49,7 @@ bundle exec rspec spec</pre>
 * If you are fixing or changing something without an issue, open one so that your change can be tested and tracked.
 * If your changes include a migration, refer to the [[Migrations]] guide.
 * Don't force-push to your branch after it has been reviewed. Prefer merging over rebasing for already pushed code.
-** Pull requests are squashed when they are merged by AD&T, so any amount of commits on the branch (including merge commits) will still only show up as a single commit in the history on master.
+** Pull requests are squashed when they are merged by AD&T, so any amount of commits on the branch (including merge commits) will still only show up as a single commit in the history on <code>master</code>.
 
 = Merging =
 
