@@ -28,12 +28,12 @@ Please make sure to also read our [https://github.com/otwcode/otwarchive/blob/ma
 git pull upstream master</pre>
     </li>
     <li>
-        <p>Merge your branch with master. Resolve any conflicts.</p>
+        <p>Merge master into your branch. Resolve any conflicts.</p>
         <pre>git checkout your_branch_name
 git merge master</pre>
     </li>
     <li>
-        <p>Run all tests on your branch before submitting a pull request.</p>
+        <p>Run all relevant tests on your branch before submitting a pull request.</p>
         <pre>bundle exec cucumber features
 bundle exec rspec spec</pre>
     </li>
@@ -48,6 +48,8 @@ bundle exec rspec spec</pre>
 * Merge with the master branch frequently to catch any conflicts early
 * If you are fixing or changing something without an issue, open one so that your change can be tested and tracked.
 * If your changes include a migration, refer to the [[Migrations]] guide.
+* Don't force-push to your branch after it has been reviewed. Prefer merging over rebasing for already pushed code.
+** Pull requests are squashed when they are merged by AD&T, so any amount of commits on the branch (including merge commits) will still only show up as a single commit in the history on master.
 
 = Merging =
 
