@@ -24,9 +24,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6787 AO3-6787]:''' Add task to reset word count on works created before prior word count fix task was run.<br />
-This will fix some older works in languages with non-Latin scripts (e.g. Chinese) having incorrect word counts.
-
 == Assigned ==
 These issues have been claimed.
 
