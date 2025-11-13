@@ -15,7 +15,7 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6282 AO3-6282]:''' Allow gift exchange moderators to cancel potential match and assignment generation
+'''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
