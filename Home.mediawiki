@@ -2,7 +2,7 @@
 
 Hello, and thank you for your interest in contributing to the otwarchive project!
 
-You are very welcome to submit drive-by pull requests for issues described in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 issue tracker]. Please see our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md#contributing-code Contributing Guidelines] for further information. You can find our [[Commit Policy]] and [[Coding Standards]] on this wiki. Code reviews and discussion of anybody else's code is also always welcome - we can all learn more - but please remember to keep it constructive.
+You are very welcome to submit drive-by pull requests for issues described in our [https://otwarchive.atlassian.net/projects/AO3/issues AO3 issue tracker]. Please refer to our [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md#contributing-code Contributing Guidelines] for further information. You can find our [[Commit Policy]] and [[Coding Standards]] on this wiki. Code reviews and discussion of anybody else's code is also always welcome - we can all learn more - but please remember to keep it constructive.
 
 == Getting started ==
 
