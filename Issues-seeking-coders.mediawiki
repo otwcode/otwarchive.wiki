@@ -35,10 +35,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to edit "Show my email address to other people" preference or to access Preferences page
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6833 AO3-6833]:''' Set channel and record user agent for PAC and Support tickets
-
 == Done ==
 These issues have been resolved and deployed 🎉 
 
@@ -134,6 +130,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6513 AO3-6513]:''' Allow archivists to add works directly to collections without creator approval
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6542 AO3-6542]:''' Allow admins with certain roles to access Preferences page
+
 '''[https://otwarchive.atlassian.net/browse/AO3-6565 AO3-6565]:''' Move admin user search to Elasticsearch and add ability to search past emails and usernames
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6587 AO3-6587]:''' Allow inclusion of the # in Ticket ID field when editing a profile or pseud
@@ -159,6 +157,8 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-6818 AO3-6818]:''' When an email is blocked from guest comments, also block it from requesting invitations
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6830 AO3-6830]:''' Include creator ID(s) on abuse reports
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6833 AO3-6833]:''' Set channel and record user agent for PAC and Support tickets
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
