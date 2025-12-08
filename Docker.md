@@ -75,7 +75,9 @@ To stop docker again, execute `docker compose --profile dev down`.
 
 ## Running scheduled tasks and keeping Elasticsearch indexes up-to-date
 
-Starting the web container automatically starts the background workers in a separate container called "workers". The init script creates the search indexes and queues jobs to fill them, so if the workers are running the indexes will automatically be filled with the initial data. Afterwards, if you want to keep the indexes up-to-date and run other scheduled tasks, the workers need to be running and you'll need to [start the Resque scheduler](https://github.com/otwcode/otwarchive/wiki/Development-Data#resque---elasticsearch-indexes-reading-history-and-more).
+Starting the web container automatically starts the background workers and their scheduler in a separate container called "resque". The init script creates the search indexes and queues jobs to fill them, so if the workers are running the indexes will automatically be filled with the initial data.
+
+Afterwards, to keep the indexes up-to-date and run other scheduled tasks, the [workers and scheduler](https://github.com/otwcode/otwarchive/wiki/Development-Data#resque---elasticsearch-indexes-reading-history-and-more) will also need to be running. This means the resque container needs to be running, which should happen automatically when starting the web container. If you are modifying code that is run by the workers (e.g. elasticsearch indexing), you'll need to restart the resque container with `docker compose restart resque` to update the workers with the newest code.
 
 ## Running tests
 
