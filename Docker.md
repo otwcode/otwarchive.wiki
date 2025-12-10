@@ -101,7 +101,7 @@ To stop the containers for the testing profile, execute `docker compose --profil
 
 If there have been changes to the `Dockerfile` setup (e.g. gem, Ruby updates), you'll need to rebuild the containers:
 ```sh
-docker compose up --build --force-recreate --no-deps -d web workers test
+docker compose up --build --force-recreate --no-deps -d web test
 ```
 
 If there have been changes that added database migrations, you need to the run the migrations for the dev db:
