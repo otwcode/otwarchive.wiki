@@ -108,9 +108,10 @@ You'll also need to install and start Elasticsearch. Unfortunately, [https://git
 # [https://www.elastic.co/downloads/past-releases/elasticsearch-8-18-1 Download Elasticsearch 8.18.1] from the Elasticsearch website, unzip it, and drag the elasticsearch-8.18.1 folder somewhere easy to find, e.g., your Documents folder.
 # Download Java 8 from [https://java.com java.com] and install it.
 # In the console, navigate to your Elasticsearch bin folder, e.g., <code>cd Documents/elasticsearch-8.18.1/bin</code>
-# Start Elasticsearch: <code>./elasticsearch</code>
+# Start Elasticsearch: <code>./elasticsearch</code> <!-- should this recommend `-Expack.security.enabled=false`? I do not know. I think it's not problematic, but I do not know elasticsearch or cybersecurity well. supposedly others do without this flag just fine (how?) -->
 #* You might need to [https://disable-gatekeeper.github.io/ disable Gatekeeper] if you run into [https://github.com/elastic/elasticsearch/issues/49664 errors like these]. While you're in Privacy & Settings to confirm your choice, make sure to allow jdk. Then you will be able to rerun <code>./elasticsearch</code> successfully.
 #* You can [https://mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/ set $JAVA_HOME] if it complains about that.
+#* You can add <code>-Expack.security.enabled=false</code> to your elasticsearch invocation if you see warnings like: <code>received plaintext http traffic on an https channel, closing connection</code> and errors from empty responses. See the docs [https://www.elastic.co/guide/en/elasticsearch/reference/8.6/security-settings.html#general-security-settings here].
 
 
 == 4. Get the source code ==
