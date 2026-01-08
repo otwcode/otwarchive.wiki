@@ -17,9 +17,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
-'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
-
 == Assigned ==
 These issues have been claimed.
 
@@ -34,6 +31,9 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
 
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
+'''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 == Done ==
 These issues have been resolved and deployed 🎉 
