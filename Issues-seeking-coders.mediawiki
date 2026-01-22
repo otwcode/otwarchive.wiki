@@ -30,8 +30,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
 
-'''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
@@ -113,6 +111,8 @@ These issues have been resolved and deployed 🎉
 '''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6273 AO3-6273]:''' Word count blank when posting from draft
+
+'''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6312 AO3-6312]:''' Add preference to prevent guests from replying to your comments on news posts and other users' works
 
