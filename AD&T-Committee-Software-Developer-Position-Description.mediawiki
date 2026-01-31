@@ -47,7 +47,7 @@ Helpful, but not required:
 * Experience with frontend development in HTML5, CSS, and jQuery
 * Understanding of how to use GitHub and Jira
 
-<p>Candidates are encouraged to apply even if they do not meet all of the requirements above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can’t currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].</p>
+<p>Candidates are encouraged to apply even if they do not meet all of the requirements above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can't currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].</p>
 
 '''Training Requirements:'''
 
