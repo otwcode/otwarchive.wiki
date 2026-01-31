@@ -31,7 +31,7 @@
 Required:
 
 * At least 18 years of age
-* A minimum of two (2) pull requests – at least one for an issue with medium or higher difficulty – submitted to the [https://github.com/otwcode/otwarchive/ otwarchive GitHub repository] and deployed to production prior to applying for the software developer position ''(Please note: this requirement only applies to external candidates)''
+* '''A minimum of two (2) pull requests – at least one for an issue with medium or higher difficulty – submitted to the [https://github.com/otwcode/otwarchive/ otwarchive GitHub repository] and deployed to production prior to applying for the software developer position'''
 * Prior experience developing web applications
 * Experience with a server-side programming language (e.g. Java, Python, or Ruby)
 * Motivation to learn unfamiliar technologies through self-study and mentorship from fellow committee members
