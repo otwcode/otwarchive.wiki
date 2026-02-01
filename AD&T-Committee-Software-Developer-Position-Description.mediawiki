@@ -33,21 +33,19 @@ Required:
 * At least 18 years of age
 * '''A minimum of two (2) pull requests – at least one for an issue with medium or higher difficulty – submitted to the [https://github.com/otwcode/otwarchive/ otwarchive GitHub repository] and deployed to production prior to applying for the software developer position'''
 * Prior experience developing web applications
-* Experience with a server-side programming language (e.g. Java, Python, or Ruby)
 * Motivation to learn unfamiliar technologies through self-study and mentorship from fellow committee members
 * Familiarity with AO3 or other archives that deploy the otwarchive software
 * Must not be a current member of more than two other OTW committees (or currently in training for another OTW committee at the time of application and induction)
 
 Helpful, but not required:
 
-* Experience with Ruby and Ruby on Rails
 * Understanding and familiarity with databases, both relational (MySQL/MariaDB) and non-relational (Redis and Elasticsearch)
 * Knowledge of automated testing frameworks (RSpec and Cucumber)
 * Experience with Docker for local development
 * Experience with frontend development in HTML5, CSS, and jQuery
 * Understanding of how to use GitHub and Jira
 
-<p>Candidates are encouraged to apply even if they do not meet all of the requirements above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can't currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].</p>
+<p>Candidates are encouraged to apply even if they do not meet all of the requirements in the "Helpful, but not required" section above. If you wish to gain more experience with any of the technologies listed, do not yet meet our age requirement, or can't currently commit to the time expectations described above, you can still participate in AO3 development as an [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md otwarchive contributor].</p>
 
 '''Training Requirements:'''
 
