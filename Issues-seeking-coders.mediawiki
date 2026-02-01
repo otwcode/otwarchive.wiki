@@ -17,6 +17,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
+'''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
+
 == Assigned ==
 These issues have been claimed.
 
