@@ -32,6 +32,7 @@ Required:
 
 * At least 18 years of age
 * '''A minimum of two (2) pull requests – at least one for an issue with medium or higher difficulty – submitted to the [https://github.com/otwcode/otwarchive/ otwarchive GitHub repository] and deployed to production prior to applying for the software developer position'''
+* Experience with Ruby on Rails
 * Prior experience developing web applications
 * Motivation to learn unfamiliar technologies through self-study and mentorship from fellow committee members
 * Familiarity with AO3 or other archives that deploy the otwarchive software
