@@ -1,4 +1,4 @@
-'''Note:''' This is the third part of a four-part tutorial aimed at [[AD&T Committee Software Developer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and it may include links to internal documentation and references to tools (e.g. Slack) that are only accessible to official volunteers.
+'''Note:''' This is part of a tutorial formerly aimed at [[AD&T Committee Software Developer Position Description|AD&T Software Developer Volunteers]]. Since the creation of this tutorial, the training documentation for the official volunteer role has been overhauled to assume basic knowledge of the code contribution process, as submitted pull requests are part of the requirements for the role. However, this older tutorial is preserved here in case it may be helpful to contributors. Some of the information it may be outdated.
 
 '''Please do not edit this page unless you are an official volunteer.''' Instead, contact AD&T using the email address on the bottom of this page to suggest changes. 
 
@@ -188,13 +188,8 @@ There are far too many Git commands for us to look at them all here, but between
 * [https://github.com/defunkt/hub hub helper - introduce git to github]
 * [http://jonas.nitro.dk/tig/ tig - like gitk for ncurses]
 
-'''Senior stuff'''
+'''More advanced stuff'''
 
 * [http://think-like-a-git.net/epic.html Think like a git]
 * [http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/ git-flow] (based on [http://nvie.com/git-model nvie.com/git-model])
 * [https://ohshitgit.com Oh Shit, Git!?!] for when you screwed up
-
-
-== What now? ==
-
-Once you are comfortable with using Git, let's move on to [https://wiki.transformativeworks.org/mediawiki/JIRA Jira].
