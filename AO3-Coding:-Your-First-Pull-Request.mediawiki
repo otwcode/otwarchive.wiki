@@ -1,16 +1,16 @@
-'''Note:''' This is the second part of a four-part tutorial aimed at [[AD&T Committee Software Developer Position Description|AD&T Coding Volunteers]]. Not all of the information will apply to contributors who are not official volunteers, and it may include links to internal documentation and references to tools (e.g. Slack) that are only accessible to official volunteers. 
+'''Note:''' This is part of a tutorial formerly aimed at [[AD&T Committee Software Developer Position Description|AD&T Software Developer Volunteers]]. Since the creation of this tutorial, the training documentation for the official volunteer role has been overhauled to assume basic knowledge of the code contribution process, as submitted pull requests are part of the requirements for the role. However, this older tutorial is preserved here in case it may be helpful to contributors. Some of the information it may be outdated. 
 
 '''Please do not edit this page unless you are an official volunteer.''' Instead, contact AD&T using the email address on the bottom of this page to suggest changes. 
 
-This page will guide you through the process of using Git to make and submit changes to the Archive code base using the [https://help.github.com/articles/about-collaborative-development-models/ "fork and pull" development model]. It assumes you are already set up with Jira, GitHub, and a development environment, per the instructions in [https://wiki.transformativeworks.org/mediawiki/AO3_Coding:_Getting_Set_Up AO3 Coding: Getting Set Up]. 
+This page will guide you through the process of using Git to make and submit changes to the Archive code base using the [https://help.github.com/articles/about-collaborative-development-models/ "fork and pull" development model]. It assumes you are already set up with Jira, GitHub, and a development environment, per the [https://github.com/otwcode/otwarchive/blob/master/CONTRIBUTING.md#contributing-code general contribution workflow]. 
 
 
 == Find an issue to work on ==
 
-Before you can start coding, you need to choose something to work on! We track our bugs and features in our [https://otwarchive.atlassian.net/projects/AO3/issues/ Jira issues database], which we'll discuss in depth in [https://wiki.transformativeworks.org/mediawiki/JIRA part four of this training tutorial].
+Before you can start coding, you need to choose something to work on! We track our bugs and features in our [https://otwarchive.atlassian.net/projects/AO3/issues/ Jira issues database], which is further documented on the [[Issue Tracking with Jira]] page.
 
-# Find an [https://otwarchive.atlassian.net/issues/?filter=10800 open, unassigned issue] you want to work on, either by browsing that list or asking in the #ao3-adt-public Slack channel
-#* If you choose an issue from the list, check in Slack to make sure it's a good issue to work on (especially if it's one of your first)
+# Find an [https://otwarchive.atlassian.net/issues/?filter=10800 open, unassigned issue] you want to work on by browsing that list
+#* You can also find a smaller list of issues to work on the [[Issues seeking coders]] page
 # Assign yourself to the issue using the '''Assign to me''' option in the '''Assignee''' field
 # Select '''In Progress''' from the options at the top of the issue
 #* This will automatically update the issue's Status [[AO3 Coding: Your First Pull Request#After submitting your pull request|after you submit your pull request]]
@@ -183,8 +183,8 @@ Now that your GitHub repository includes the branch with your changes, you'll cr
 # Go to your otwarchive fork on GitHub, i.e. <code><nowiki>http://github.com/[your GitHub name]/otwarchive</nowiki></code>. 
 # Select the branch you created for this issue and follow [https://help.github.com/articles/creating-a-pull-request/ GitHub's instructions to create a pull request].  
 #* '''Be sure to mention the issue number and a short description in the title of the pull request.''' The issue number will be filled in automatically if you named your branch AO3-1234. The title is included as a comment later, and it can help future work if this is descriptive.
-#* '''Include a link to the Jira issue you worked on in the comment area of your pull request''' to make life easier for the reviewers and who will merge your code and the testers who will test it.
-#* '''Set the GitHub label to "Awaiting Review"''' so our reviewers know it's ready and can find it easily, if you have permissions.
+#* '''Follow the instructions in the pull request template''' to add the Jira issue link, testing instructions (if they are not already outlined in the Jira issue), and more.
+#* The GitHub workflows will automatically set the GitHub label to "Awaiting Review"''' once you submit the pull request, so our reviewers know it's ready and can find it easily.
 
 If you've already opened a pull request and find something in it that needs to be changed, don't worry! You can go back to work on the same branch you've been using, [[AO3 Coding: Your First Pull Request#git commit -m AO3-1234 short message|commit your changes]], and then [[AO3 Coding: Your First Pull Request#git push origin AO3-1234|push them up to GitHub]]. Your pull request will be automatically updated with a note about your new commit.
 
@@ -194,23 +194,20 @@ If you've already opened a pull request and find something in it that needs to b
 # The '''Status''' of the corresponding Jira issue will automatically update to '''In Review''' within an hour of your pull request submission
 #* If it doesn't, choose '''Pull Request Submitted...''' from the '''Workflow''' dropdown, which will change the issue Status to In Review
 #** If Pull request submitted... is not an option, you will need to choose '''Started work''' first -- ''then'' the proper option will appear
-# Add the following information to the Jira issue:
-## '''A comment for the [https://wiki.transformativeworks.org/mediawiki/Category:QA_Volunteers_(Watchers%27_Council) Quality Assurance & Testing team]''', including numbered steps on how they can verify the issue is fixed or find the new feature you have added (if this is not already outlined in the issue-text itself)
-## '''A comment for the release notes''', explaining briefly and in simple terms what you have done
 # One of the other coders will review your pull request by leaving comments on GitHub
 #* If it needs more fixes, they will point out what needs work and label the pull '''Reviewed: Action Needed'''
 #* If it's ready to be merged, they will label the pull '''Reviewed: Ready to Merge'''
-#* If you make any fixes, after you push them, remove the Reviewed: Action Needed label and apply the '''Coder Has Actioned Review''' label, if you have permissions
+#* If you make any fixes, after you push them, the GitHub workflows will automatically remove the Reviewed: Action Needed label and apply the '''Coder Has Actioned Review''' label
 # Once your code is ready, a senior coder will merge it and the Jira Status will automatically be updated to '''Merged'''
 #* Please refer to the [https://github.com/otwcode/otwarchive/wiki/Commit-policy#merging "Merging" on our Commit Policy page] for a list of coders with merge permissions
-# QA&T will check to make sure that the issue is really solved and update the Status
+# The QA team will check to make sure that the issue is really solved and update the Status
 #* If they mark it '''Ready for Release''', it is good to go to the real Archive! \o/ 
 #* If they mark it '''Broken on Test''', you have more work to do:
 #** If you can fix it, submit a new pull request
 #*** On the Jira issue, choose '''Pull request submitted''' from the '''Workflow''' dropdown. This sets the issue Status to '''Broken on Test-SPR''' so our reviewers will give it priority
 #*** You can also apply the '''Priority: High - Broken on Test''' label on GitHub to make sure you get the reviewers' attention, if you have permissions
-#** If you can't fix it, please make sure AD&T staff knows so they can help
-#** If you can fix it, but not in time for the current deploy, let AD&T and QA&T know and they'll decide whether to deploy it as-is or roll it back
+#** If you can't fix it, please make sure AD&T knows so they can help or take over. For example, you can comment on the Jira issue.
+#** If you can fix it, but not in time for the current deploy, let AD&T know and they'll decide whether to deploy it as-is or roll it back
 
 
 
@@ -223,7 +220,7 @@ To summarize, when submitting a pull request:
 * The commit messages should include the issue number
 * The pull request title should include the issue number and a brief description
 * The pull request comment should include a link to the issue on Jira
-* The pull request should be labeled Awaiting Review (if you have permissions to set labels)
+* The pull request should be labeled Awaiting Review
 * The Jira issue Status should be In Review
 
 Code reviewers generally won't reject a pull request just because it's missing some of the information discussed in this tutorial, but they might ask you to add it or remind you to include it next time. (Drive-by code review and discussion of anybody else's code is always welcome -- we can all learn more -- but please remember to keep it constructive.) 
@@ -244,5 +241,3 @@ For in-depth explanations and troubleshooting hints, refer to the next part of t
 == Automated testing ==
 
 Refer to the [[Automated Testing]]. 
-
-For much more background, please refer to [https://wiki.transformativeworks.org/mediawiki/Introduction_to_Testing Introduction to Testing].
