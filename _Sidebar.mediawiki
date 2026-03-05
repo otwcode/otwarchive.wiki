@@ -23,10 +23,9 @@
 * Architecture
 ** [[Guide: Tag Code|Tag Code]]
 ** [https://otwcode.github.io/docs/ Front End]
-
-For [[AD&T Committee Software Developer Position Description|Official Volunteers]]
-* [[Getting Started Guide]]
-** Getting Set Up
+* Tutorials
+** [[Getting Started Guide]]
 ** [[AO3 Coding: Your First Pull Request|Your First Pull Request]]
 ** [[AO3 Coding: More About Git|More About Git]]
-** Jira
+
+[[AD&T Committee Software Developer Position Description|Official Volunteer Position Description]]
