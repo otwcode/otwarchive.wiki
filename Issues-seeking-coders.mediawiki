@@ -17,8 +17,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
-'''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
-
 == Assigned ==
 These issues have been claimed.
 
@@ -31,6 +29,8 @@ These issues have been claimed and pull requested. Thank you!
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
+
+'''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
 
 == Done ==
 These issues have been resolved and deployed 🎉 
