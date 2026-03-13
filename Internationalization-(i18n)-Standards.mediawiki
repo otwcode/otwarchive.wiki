@@ -26,6 +26,13 @@ Avoid reusing the exact same locale across different contexts. Translators may w
 
 Locale key names should be descriptive, avoid numbered keys like <code>part1</code> or <code>para1</code>. Furthermore, Translation finds it helpful for variable names in keys to closely correspond with the key for the text the variable represents.
 
+=== Standard key names ===
+
+There are a few places we have standardized key names:
+
+* `page_heading` for the `<h2>` element at the top of every page
+* `page_title` for the browser page title, usually set as `@page_subtitle` in a controller
+
 == HTML in translations ==
 
 Keep all HTML in the view files. Newlines and any HTML like paragraph tags (<code><p></code>) or links and urls should be in not the locale files. This will reduce the risk of encountering issues with an email's or page's markup when the locale files are automatically updated.
