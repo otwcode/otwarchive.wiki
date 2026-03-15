@@ -154,9 +154,9 @@ To make sure your Elasticsearch indexes get updated (e.g. when you create a new 
 bundle exec rake resque:scheduler
 ```
 
-If you are using Docker or Ona (formerly Gitpod), then the scheduler should already be running in the resque container.
+If you are using Docker or Codespaces, then the scheduler should already be running in the resque container.
 
-If you are using Docker or Ona (formerly Gitpod), and modifying code that is run by the workers (e.g. elasticsearch indexing), you'll need to restart the resque container with `docker compose restart resque` to update the workers with the newest code.
+If you are using Docker or Codespaces, and modifying code that is run by the workers (e.g. elasticsearch indexing), you'll need to restart the resque container with `docker compose restart resque` to update the workers with the newest code.
 
 = Editing local configuration =
 
