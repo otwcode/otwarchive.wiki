@@ -2,7 +2,7 @@
 * [[Home]]
 * Set Up Instructions
 ** [[Docker]] (All platforms)
-** [[Ona (formerly Gitpod)]] (Cloud-based development)
+** [[Codespaces]] (Cloud-based development)
 ** [[Linux Setup|Linux]]
 ** [[OS X Setup|OS X]]
 ** [[Development-Data|Creating Development Data]]
