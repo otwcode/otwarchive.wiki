@@ -135,7 +135,7 @@ To fill the Elasticsearch indexes and run various other background jobs, you nee
 RAILS_ENV=development QUEUE=* bundle exec rake environment resque:work
 ```
 
-If you are using [[Docker]] or [[Ona (formerly Gitpod)]], the workers should already be running in a separate resque container and should have filled the Elasticsearch indexes when you ran the init script.
+If you are using [[Docker]] or [[Codespaces]], the workers should already be running in a separate resque container and should have filled the Elasticsearch indexes when you ran the init script.
 
 If the indexes are empty, you can create and fill them with the tasks from [https://github.com/otwcode/otwarchive/blob/master/lib/tasks/search.rake search.rake]:
 ```bash
