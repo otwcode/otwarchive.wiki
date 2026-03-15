@@ -1,6 +1,6 @@
 = Set up the software =
 
-First, you'll need to set up a copy of the otwarchive software. The recommended way to do this is with our local [[Docker|Docker development environment]] or with [[Ona (formerly Gitpod)]] in the cloud. However, experienced developers can also install and run the software directly on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
+First, you'll need to set up a copy of the otwarchive software. The recommended way to do this is with our local [[Docker|Docker development environment]] or with [[Codespaces]] in the cloud. However, experienced developers can also install and run the software directly on [[OS X Setup|macOS]] and [[Linux Setup|Linux]].
 
 = Download and configure a text editor =
 
