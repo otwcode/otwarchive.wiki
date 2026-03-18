@@ -30,8 +30,8 @@ Locale key names should be descriptive, avoid numbered keys like <code>part1</co
 
 There are a few places we have standardized key names:
 
-* `page_heading` for the `<h2>` element at the top of every page
-* `page_title` for the browser page title, usually set as `@page_subtitle` in a controller
+* <code>page_heading</code> for the <code><h2></code> element at the top of every page
+* <code>page_title</code> for the browser page title, usually set as <code>@page_subtitle</code> in a controller
 
 == HTML in translations ==
 
