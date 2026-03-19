@@ -7,7 +7,11 @@ Looking for an issue for your first pull request? We have [https://otwarchive.at
 == To Do ==
 Issues that are up for grabs -– if you see one you like, please feel free to assign it to yourself on Jira and dive right in!
 
+'''[https://otwarchive.atlassian.net/browse/AO3-3601 AO3-3601]:''' Deleting a pseud and choosing "Transfer these bookmarks to the default pseud" does not update default pseud's bookmark index
+
 '''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4693 AO3-4693]:''' Collection: Can't delete if the collection has a challenge
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
 
@@ -16,6 +20,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 '''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6960 AO3-6960]:''' Admin post drafts and previews
 
 == Assigned ==
 These issues have been claimed.
