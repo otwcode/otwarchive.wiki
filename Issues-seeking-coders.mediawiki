@@ -36,8 +36,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
 
-'''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
-
 == Done ==
 These issues have been resolved and deployed 🎉 
 
@@ -170,3 +168,5 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
