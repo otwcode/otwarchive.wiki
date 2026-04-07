@@ -11,8 +11,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-4693 AO3-4693]:''' Collection: Can't delete if the collection has a challenge
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
@@ -30,6 +28,8 @@ These issues have been claimed.
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4693 AO3-4693]:''' Collection: Can't delete if the collection has a challenge
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
