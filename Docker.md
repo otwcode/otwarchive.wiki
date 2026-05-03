@@ -104,7 +104,7 @@ If there have been changes to the `Dockerfile` setup (e.g. gem, Ruby updates), y
 docker compose up --build --force-recreate --no-deps -d web resque test
 ```
 
-If there have been changes that added database migrations, you need to the run the migrations for the dev db:
+If there have been changes that added database migrations, you'll need to run the migrations for the dev db:
 ```sh
 docker compose run --rm web bundle exec rails db:migrate
 ```
