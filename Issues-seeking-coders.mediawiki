@@ -27,8 +27,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
 
-'''[https://otwarchive.atlassian.net/browse/AO3-4693 AO3-4693]:''' Collection: Can't delete if the collection has a challenge
-
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
 
@@ -45,6 +43,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4595 AO3-4595]:''' Give certain admins the ability to remove pseud icons and update pseud descriptions<br/>
 '''More info:''' It may be helpful to refer to [https://otwarchive.atlassian.net/browse/AO3-6156 AO3-6156] for this, as similar behavior is already in place for user profiles.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-4693 AO3-4693]:''' Collection: Can't delete if the collection has a challenge
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4728 AO3-4728]:''' Deleting a subscribable object doesn't always destroy its associations, causing subscription pages to throw an Error 500<br/>
 '''More info:''' We had a pull requested workaround that added a rescue to the index and attempts to troubleshoot a user's subscriptions if the page errors, but we'd really prefer to fix the root of the problem.
