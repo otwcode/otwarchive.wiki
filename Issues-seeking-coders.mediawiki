@@ -13,17 +13,15 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6960 AO3-6960]:''' Admin post drafts and previews
-
 == Assigned ==
 These issues have been claimed.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6960 AO3-6960]:''' Admin post drafts and previews
+
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
-
-'''[https://otwarchive.atlassian.net/browse/AO3-3601 AO3-3601]:''' Deleting a pseud and choosing "Transfer these bookmarks to the default pseud" does not update default pseud's bookmark index
 
 '''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
 
@@ -38,6 +36,8 @@ These issues have been claimed and pull requested. Thank you!
 These issues have been resolved and deployed 🎉 
 
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
+
+'''[https://otwarchive.atlassian.net/browse/AO3-3601 AO3-3601]:''' Deleting a pseud and choosing "Transfer these bookmarks to the default pseud" does not update default pseud's bookmark index
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
 
