@@ -9,6 +9,8 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5827 AO3-5827]:''' Fix inconsistencies in "Series Updated" dates
 
+'''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
+
 '''[https://otwarchive.atlassian.net/browse/AO3-7444 AO3-7444]:''' Strip punctuation from guest names before comparing against banned usernames list
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7445 AO3-7445]:''' Check guest names against specific existing accounts
@@ -16,9 +18,6 @@ Issues that are up for grabs -– if you see one you like, please feel free to a
 == Assigned ==
 These issues have been claimed.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-6396 AO3-6396]:''' Editing a series that has works in different pseuds affects the pseuds on the works
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
 == In Review ==
 These issues have been claimed and pull requested. Thank you!
@@ -28,7 +27,7 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
+'''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
@@ -40,6 +39,8 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-2380 AO3-2380]:''' Autocomplete tag suggestions should not rely on user input matching the tag's diacritics, e.g. A should return results for Â and vice versa
 
 '''[https://otwarchive.atlassian.net/browse/AO3-3601 AO3-3601]:''' Deleting a pseud and choosing "Transfer these bookmarks to the default pseud" does not update default pseud's bookmark index
+
+'''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
 
 '''[https://otwarchive.atlassian.net/browse/AO3-4313 AO3-4313]:''' Chapter by Chapter mode gives 500 error when a work's chapters are reordered to make a draft chapter the first chapter
 
@@ -73,6 +74,8 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5713 AO3-5713]:''' Challenges: "Tag set fandom only?" option doesn't work
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5913 AO3-5913]:''' First login after account activation gives message "Your account has already been activated."
 
@@ -116,6 +119,8 @@ These issues have been resolved and deployed 🎉
 '''More info:''' This requires coordination with the Support committee, who will need to set up fields in their ticket tracker and provide the coder with the field names.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6273 AO3-6273]:''' Word count blank when posting from draft
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
 
 '''[https://otwarchive.atlassian.net/issues/AO3-6303 AO3-6303]:''' Blurbs for partially restricted series include tags from restricted works when logged out
 
@@ -172,7 +177,3 @@ These issues have been resolved and deployed 🎉
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
-
-'''[https://otwarchive.atlassian.net/browse/AO3-3764 AO3-3764]:''' No way to see all Tag Set nominations awaiting review if there are too many to fit on one page
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6277 AO3-6277]:''' Confusing email and page when gift exchange matching results in no potential matches
