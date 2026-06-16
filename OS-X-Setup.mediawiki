@@ -204,7 +204,6 @@ You can now visit [http://localhost:3000/ http://localhost:3000/] in your browse
 == 11. Seed your database and load the site styles ==
 
   bundle exec rake db:otwseed
-  bundle exec rake work:missing_stat_counters
   bundle exec rake skins:load_site_skins
 
 You may also wish to [[Development Data|create additional admin and user accounts]].
