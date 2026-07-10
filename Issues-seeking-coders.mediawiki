@@ -26,13 +26,9 @@ These issues have been claimed and pull requested. Thank you!
 '''[https://otwarchive.atlassian.net/browse/AO3-5051 AO3-5051]:''' Changes to pseud or username do not update all user creations<br/>
 '''More info:''' These issues generate frequent support tickets and eat up both Support and AD&T volunteer time that could be better used. This is an epic, so please feel free to pick any of the seven linked issues to work on. Each should have its own pull request.
 
-'''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
-
 '''[https://otwarchive.atlassian.net/browse/AO3-6272 AO3-6272]:''' Chapter count set to 0/1 when posting from draft or preview
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
-
-'''[https://otwarchive.atlassian.net/browse/AO3-6960 AO3-6960]:''' Admin post drafts and previews
 
 == Done ==
 These issues have been resolved and deployed 🎉 
@@ -73,6 +69,8 @@ These issues have been resolved and deployed 🎉
 '''[https://otwarchive.atlassian.net/browse/AO3-5578 AO3-5578]:''' Migrate from Paperclip to Active Storage
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5601 AO3-5601]:''' Use download writer to create HTML files included in deleted work emails
+
+'''[https://otwarchive.atlassian.net/browse/AO3-5696 AO3-5696]:''' When orphan_account is a co-creator on a multi-chapter work, subscription emails are sent when the other co-creator posts a chapter that does not list orphan_account as a creator
 
 '''[https://otwarchive.atlassian.net/browse/AO3-5712 AO3-5712]:''' Challenges: "Fandom only?" option includes TagSetAssociations from unrelated tag sets
 
@@ -173,6 +171,8 @@ These issues have been resolved and deployed 🎉
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6869 AO3-6869]:''' iOS: improper alignment of footnotes on Abuse form<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
+
+'''[https://otwarchive.atlassian.net/browse/AO3-6960 AO3-6960]:''' Admin post drafts and previews
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7005 AO3-7005]:''' Some buttons in iOS Safari have bold text<br/>
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
