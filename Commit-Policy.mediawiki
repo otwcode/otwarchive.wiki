@@ -61,3 +61,5 @@ If a pull request has had its label set to "Reviewed: Action Needed" for over a 
 If a Jira issue has been in the "To Do" or "In Progress" status for over a year without a submitted pull request, official AD&T volunteers may set the issue back to unassigned without prior notification so that it can be picked up by another coder.
 
 We may also do these (with notification) if an existing issue is high priority or becomes high priority.
+
+Contributors wishing to adopt a stalled issue or pull request should refer to the [https://github.com/otwcode/otwarchive/blob/master/CODE_OF_CONDUCT.md Code of Conduct].
