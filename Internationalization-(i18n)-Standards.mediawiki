@@ -32,6 +32,8 @@ There are a few places we have standardized key names:
 
 * <code>page_heading</code> for the <code><h2></code> element at the top of every page
 * <code>page_title</code> for the browser page title, usually set as <code>@page_subtitle</code> in a controller
+** <code>page_title.description</code> when there are multiple possible browser page titles for a single page
+* <code>navigation.description</code> for links and so on in a page's subnavigation
 
 == HTML in translations ==
 
