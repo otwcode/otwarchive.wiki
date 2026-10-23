@@ -204,7 +204,7 @@ When rewriting an email to use Rails I18n, please add [[Developing-mailers#user-
 
 = Models =
 
-See for the [https://guides.rubyonrails.org/i18n.html#translations-for-active-record-models Rails I18n guide] regarding translating model names and model attributes, e.g. using <code>human_attribute_name</code>.
+See the [https://guides.rubyonrails.org/i18n.html#active-record-models Rails I18n guide] regarding translating model names and model attributes, e.g. using <code>human_attribute_name</code>. Even though Rails can automatically derive English model and attribute names, they should still be explicitly added to the locale file. This ensures that our translators have a locale key to reference.
 
 Errors generated in models should also be internationalized. Rails provides translated default error messages for validations. These errors can be customized by providing translation keys or overriding translations, without calling the <code>t()</code> method directly. Usually, these errors are scoped to <code>activemodel.errors.models</code> in the locale file, see [https://guides.rubyonrails.org/i18n.html#error-message-scopes error message scopes].
 
