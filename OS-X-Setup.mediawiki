@@ -185,7 +185,14 @@ Put something like this into your <code>redis.yml</code>. Your db numbers might 
 
 == 9. Update your local config file ==
 
-Edit <code>config/local.yml</code> and add anything to it that you want to change from <code>config/config.yml</code>. The file must be present even if empty.
+Edit <code>config/local.yml</code> and copy the following from <code>config/docker/local.yml</code>:
+* <code>SESSION_KEY</code>
+* <code>SESSION_SECRET</code>
+* <code>ACTIVE_RECORD_ENCRYPTION_PRIMARY_KEY</code>
+* <code>ACTIVE_RECORD_ENCRYPTION_DETERMINISTIC_KEY</code>
+* <code>ACTIVE_RECORD_ENCRYPTION_KEY_DERIVATION_SALT</code>
+
+You can also add anything else that you want to change from <code>config/config.yml</code> to <code>config/local.yml</code>.
 
 == 10. Run the app ==
 
