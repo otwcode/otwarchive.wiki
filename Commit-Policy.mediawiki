@@ -52,7 +52,7 @@ bundle exec rspec spec</pre>
 
 = Merging =
 
-Our code reviewers with merge permissions are Bilka2, bingeling, brianjaustin, CristinaRO, marcus8448, neuroalien, redsummernight, sarken, scottsds, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
+Our code reviewers with merge permissions are Bilka2, bingeling, brianjaustin, CristinaRO, marcus8448, neuroalien, redsummernight, sarken, and zz9pzza. Drive-by code review and discussion of anybody else's code is always welcome - we can all learn more - but please remember to keep it constructive.
 
 = Stalled Pull Requests and Jira Issues =
 
