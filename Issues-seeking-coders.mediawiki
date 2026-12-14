@@ -24,8 +24,6 @@ These issues have been claimed and pull requested. Thank you!
 
 '''[https://otwarchive.atlassian.net/browse/AO3-6331 AO3-6331]:''' When a collection containing works is moved under a parent collection, the works don't go with it
 
-'''[https://otwarchive.atlassian.net/browse/AO3-7444 AO3-7444]:''' Strip punctuation from guest names before comparing against banned usernames list
-
 '''[https://otwarchive.atlassian.net/browse/AO3-7445 AO3-7445]:''' Check guest names against specific existing accounts
 
 == Done ==
@@ -178,3 +176,5 @@ These issues have been resolved and deployed 🎉
 '''Note:''' This issue only affects iOS/Safari, making it more difficult to reproduce in development.
 
 '''[https://otwarchive.atlassian.net/browse/AO3-7059 AO3-7059]:''' Warn on login if current password is insecure
+
+'''[https://otwarchive.atlassian.net/browse/AO3-7444 AO3-7444]:''' Strip punctuation from guest names before comparing against banned usernames list
